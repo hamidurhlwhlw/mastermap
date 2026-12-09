@@ -1,0 +1,2 @@
+const {createWorker}=require('tesseract.js');
+(async()=>{const w=await createWorker('ben+eng',1,{cachePath:__dirname}); for(const p of [3,11]) {const {data}=await w.recognize(`/home/user/research/mp3-page-${p}.png`); require('fs').writeFileSync(`/home/user/research/mp3-ocr-sample-${p}.json`,JSON.stringify({text:data.text,confidence:data.confidence},null,2)); console.log('page',p,'confidence',data.confidence,'chars',data.text.length,data.text.slice(0,300));}await w.terminate()})().catch(e=>{console.error(e);process.exit(1)});

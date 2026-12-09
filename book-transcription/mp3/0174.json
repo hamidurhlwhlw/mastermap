@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 174,
+  "text": "7. 1017 03 ব|(          van সি, য়রুদদার\n॥ ২৭াখক IRA ডয়িম      AE yan\n“area বাঙছালী' কায় রচিত GVA ববি CO                              উতর\nক. জ্বশোক ফিতর              *. দেবীপ্রসদ FRE\nপ. লীরদচন্দ্র চৌধুরী              ঘ. অতুল সুর\nBes\nEET ET ER THERA —    -\nral সালে টাঙ্গা্টল জেলায় জন্মগ্রহণ করেন!                        ন্‌\n১৯৭৮ সালে ঢাকায় মৃত্যুবরণ TR |                                     FN\n     \\\nক         ৭ আনোয়ার পাশা                    করনত\neFC           .\nry        + OTR শিকল       .                                     PE\n%      © Bye যাত্রীর পত্র (ভ্রমণকাহিনী)              TTT OT\nES R - _ —Tr—\nবিভিন্ন প্রতিঘোগপিতাগৃলকু Rem soars\nWin থা রচিত FEE কোনটি? 647 ধরন Pros rng: oy,\nকু, খোয়াৰ নামা           oR যাত্রী\nA, মোল্কা চরিত,                  ছু পদ্য নদীর মাঝি                        !\nTry যাত্রীর পরত ATER রচয়িতা কে? [FE HIER দার HAT | YTEy\n+, প্রিন্দিপাল ইব্রাহীম স্ব           x. কবি নসীমডউদ্দনীন\nপ. কাৰি গোপাম মোষ           qT, মুহম্মদ REE\nফোন নটেকটি প্রিিপাল, ইব্রাহিম খানের রচনা? [FTReR Ferd: 2০)\nফ. সান্ধাহান                       +, we\na, 3 দর্পদ                      ম. Tole খ্রাক্তর\nকোনটি ত্রাহি খায় a সয়? fear বিসিএস/ eves চালা? woh oor, দরে i\nWAR ৫ সঙ্গের FRET COWS ২০14/ জেলা 3 দমন FE ৯৪\nক, আনোয়ার পাপা               সখ. WRT WER পয               রী\nগ. FHA GN                  ৭. সোনার শিব                  কী\nTIE FE কন্যে' বন্দে আলী 'মিয়া রচিত HE ৷          &\npr\n",
+  "engineConfidence": 47,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 507,
+      "confidence": 47
+    },
+    {
+      "rotation": 90,
+      "bnChars": 9,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 19,
+      "confidence": 29
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:48:52.773Z"
+}

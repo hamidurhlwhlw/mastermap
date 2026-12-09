@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 410,
+  "text": "mp3 — wg,\nলে               0 Bo যান                           8\nbm পাও\nvag)             vanes\nও যাদের ens wi fim কৃষি AR নেহি, wom কি যলে? et btn\no                                       \"\nকু. নগ- চাষী            A. ¥5 FT\n«. সূ্মিহীন চাষা                  'ঘ. প্রান্তিক চাষী                          নে\n/ মাটির মত রংযার RRR                                  '\nক. মোটা                          ৭. যাটিয়া\nপ.মেটে              wf                  [—\n দার দুই হ্যত গ্যাশ চলে, তাকে কি বলে? Nerve one FoR fees diesঢল\nPTE GE বিণ WORT SOT ope WT চর্ম 2 ঘন] uh জজ Oo বর\nAR TR গাছ কাছ]                                                                                                    i\n* gus                           থ. XR তালী\nণ স্ব্যসাটী                  TT বাদক                    ET)\n¢ \"যেসন্লস্তত্যাচাৰই সয়ে যায়' এক কথায় কি হবে? Meer\n=. wR                         Ao. সর্বসহ্যকারী\n4. সহ্যন্সরী             ঘ. FTA                Ln\n© রাচয়িভার pray ws হাৰা প্রাচীন mgr লিপিবদ্ধ করতেন , তাদের wd হত. ein\nসঙ পচ্ষব\nক. GET             4 TER\nগা. লেখল                            © wet                               wr\n+ সঠিক উত্তর কোনটি? সির্কলচরজিপেদকানিপজাপফন\n৩. হয জব ইতর - প্লহ্ষাসা  খ. হয়ত হবে হে স্ক। র\noe ole = বু্বন        nm শাঙ্ছিয়ে চলে — FAT          .\n3. সিংর্নে ডাক = ক্যালুন                                         Ly\n. ’                                                 &\n&\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 375,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 17,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 44,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:38:49.651Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 107,
+  "text": "we 2 Twp\nET)\ngr ফিশ না মুসলমান নেমন লু\n.              তয় চেয়ে যেদি সঙ। আৰধা বাফ়লি'...................ড. ফুস্দ —\na ITER রবে ER, ETE সেবিদ্ধে 5 TIP. 1 নিবে নক্ছ\nএ সৰাধ LEE ELIE LCE নে -........................... চদ্দীদাঙ\nPERE CT. রানী সে থে - আমার কববলুমি ---:..  ___......... বিজেন্দুলল্ রম\nBATH পোলের «FR I\nবিষে wid 5m\nPic R I USSR —— পরদেশী ভদ্ছা রায়ান তরু\n(রা স্মন।\n& TELE করি, দেশের RMA,\nFRESE COMIN 1--.................-০১১০০০       . __ TRO\nছ খাশনালে বর লে ক সেই নয়\nলোকে ঘারে কড বলে মড্‌ সেই Eqn ক লে, ORFF এক\nBSE শোর লব এই কয় মাস ।\nকমার নূশায বারে নহলুদে যান।  -.... ------০০০০ কাদে TY, গলার 02\n\"Wher wT, মে লব করে পদদ\nWEE TRA Ln. বন SR, STE TON TT\nছ মত হালে লাঙ্গল ধর বয়\nশু ছ লাগলে মাযা বৃষ্টি বাজে\nচু        উল্টে কি য়ায় ki আকাশ):........ -.....:-::০:০০০০- পের মাচ, শেখ ফুলে পম\n1 ছ দসুল্লরহে দাও মাও\n=              a,         সুন্দর ছ্ক্ুবন                                   Ep.\n§         TE পুর ET SR TW nat mT\nE ছ  লোৰায় দা er cae jE WTS            . শেখ কানা ধিক\n3        THY মাঝে PR / IER AR -          q\nv\n&\n5\nRK\nS&S\n&\niS\n&\n&\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 398,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 18,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 33,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:33:37.182Z"
+}

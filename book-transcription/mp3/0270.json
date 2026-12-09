@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 270,
+  "text": "কক্ষ পা পাতা |\nক / wT পদের সঙ্গিবিচ্ছেদ গা ET\new          TT\n+ 0% + ওদল         . 6 ছ্বদ- উদন                    Bae,   |\n৫ Terran সন্বি বিচ্ছেদ কোনটি? de A fi mov Foren ofty\n= 37a + পতি         T বৃহৎ+ পতি\nগ.ষুষ্ঃ fe               ঘ. বৃহস্পত+ই                   মে\nFrei re AT উদাহরণ কোনটি? dm Sve দন ক দলা +1- 44)          য়\n7. fost                      Na\nof. FH                         =. Th                                  BR\now aba সন্ধি বিচ্ছেদ কোনটি? SAR PEOT RTH i a ig\nFw Ey of\nFE + রহ          থ. আহঃ ৭ রহ\nগ. আহঃ + ভয়          WE + আহ               Trey\n0 লন্দ£ এক বা একাধিক ofa একত্রিত we we নির্দিষ্ট od প্রকাশ কারে, ত্যকে ww am\nব্বকোর একক হল বদ্ধ |\nWm প্রেণী fim £ বিতিন্ন দৃষিকোণ থেকে শম্দের শ্রেণী বিজ্ঞগ হাতে sm\nকা TPE             শখ) IF                 গণ] FoF\n*                  z                     7\n+ fren offi ;\nছ) HPT পৃ : যে সব শব্দ RTE করা যা্ত না বা ভেঙে আলাদা করা যায় নয, CTS\nমৌলিক TE | যেমন : গোলাপ, নাক, লাল. তিল, ফ্কুল।\n«) সাধিত শব্দ; যে সব wert বিশ্লেষণ বরা হলে জালাদ: Ware শব্দ পাওয়া যয়,? য়\nসাহিত শন 40% সাধারণত একাধিক শে সস হয়ে কিংবা eT FELT\nfiw শব্দ গত am থাকে। Faw :\nHIV (টাদের মতো মুখ),            লীলাকাল (নীল যে আকাশ).                    ॥\nwm +উরি),                5% (P1435),\nwr |)               গ্রমিল (+f)\nশীতন (শীত+*)                         পৌরব (শুরুনস্ণ)\nনেয়ে (Tw) Tre                                          পোপ\nWie প্রতিমোগিততাযুলক পরীক্ষ্যব oad        হা\nগঠন অনুসারে শৃফ কয় প্রকার? ১০ বকর mmr EEL      <8\nক. fom              5%                RL\n.                © 6m              SY\n&\n",
+  "engineConfidence": 48,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 526,
+      "confidence": 48
+    },
+    {
+      "rotation": 90,
+      "bnChars": 17,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 31,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:09:17.291Z"
+}

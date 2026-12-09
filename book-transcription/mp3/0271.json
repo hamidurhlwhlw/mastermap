@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 271,
+  "text": "২৭৭                 -\nWe mm\n, we mfr 417 a Wen rt a ay\ntad                     1. fais\nLR\nLS ul বাহন! DA Vf TRA ary                                     Sin\nLp                        ¥. om\n4, স্বাধিত =               9. ofa                               Pe\ny এনা একাখিক হর্ণ মিলে কোনে অথ প্রকাশ করল তাকে কি TON ER\nol\nক পদ                     hd wef\nhE                                  |:\nf°   La fe বল ছয়, STR a TF                       Foe\nক বাক                       a, উপসর্গ\nEAL]               w, 270                সত্তর\n§ Ter মৌলিক Bema: con জি্ননপি্ায এও\nERLE                       Yai\nao                        go»                            [371]\n4 ffi গৃষ্টিকোণ সেকে বাংলা sm শব্দসমূহাকে FH শ্রেণীতে কস করা যায. fel\nSnir ও\n+.4 খে              whore\nTewan            1.0 BR              Tw\n1 কানশদকে rr করা যায় ল৷ Rr ee ir\n+ Gifs শব্দ                 x TG\n\". aff wa                  rw                  উত্তর: দ\nVel cater Wy ছেয়ে FOE RR TT lint\nক om             .        =, faz)\n)   hd                       চাকা                          Fak:\nhh ৮৯ কোনটি। মালি দিন এ পদ A TIER el\nগে              «4, শীতল                    কু\nbaa)             =m              ts\n&\nহে\nK\nও\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 204,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 25,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 42,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:09:24.842Z"
+}

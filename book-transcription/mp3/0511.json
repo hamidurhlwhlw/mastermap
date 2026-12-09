@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 511,
+  "text": "pe wea\nIs\n| Tt Tr ——— |\n|                         :                                 roger\nTR C1 dE AT STH WEA অপর as ছাড়য়ে পড়ে. সুদূরI\npet ও বিজন Ming em wT হথ্বে বিশৃ্স/৩/4 গতি সঞ্চলেত হিসেবে we\nqm | জ্ঞানের FFT FCC ক্ষেতে Ane বিশেষ Armen বয়েছে।                    ]\n4     \"অনুবাদে rT মূলত কিসের ওপর eer রা at Fv i o van she op\n1 :9॥|\n|         =. wm [ATR                  * EER\n4. SER bo Lana d             স্ব কাকা কডলাত                    উত্তরে\n? মনুবাদ কোন একরের হবে FOR ওপর বির করে? lier we free foe র তা AW\nfi Gn RIES]\n|      3, frurma ama              + WR ওপর\n1 বিলাসের ওপত্ত                   স্ব ome ওপর                             =n +\nক? জনুবাদের আর্থ ফি” (ar asi fro ATR TR পা PTR, do\n5 pen            খ. Wa                .\n|          গ. Faces                     wu, warden                              Str *\nbE aia TE jo fev rar A pT a\nT= উন্নতি                  স্বু জ্ঞান FE\nTRI ET                  © কনা রুনান                            ber: সা\n₹ কোন বিয়টি cam ক্ষেত্রে পরিনর্ভন UI না? Oe সদ gn fap wR\nww wage                                                    হার\nFm কাল                  «BINT অনয:\nA, <TR দে                    ঘ. পদণ্রুম                           কম  =  :\n++ 4192 ফথাটি কোন অর্থে ATE TER yor (Fv RE Sp VTE\nwhi\nফু, সম্পূর্তযে                      ২. সারাক্ষণ                               তরল *\nগ. oT শান্ত                    v gm IW\n'                                                                            caw ay wd ৫ আফা পাক\n২৪. \"14500030161 for এষ সঠিক Tm OF টি ফস,\n[La BL FEY\nক ব্রিচান                           পর পচ                                 [TK\n\"1 wa                                   hd                             weed দিখক নিয়ো” দক্ষ +০৭।\n.                         Jf দিদা\nক He was (3162 10 task TST acer\nক. সে die FTE            + আকে কাজের wy বা হয়েছিল       ves ©\nপ. তাকে a দেয়া হয়েছিল ৭. Sy wera কোনটি? El ld            A\n* ‘He fives fron hand to aout                                                SS\nলিমন gam ARLE লে শুধু দিনে খায়                                  &\n=, লে হাড় নি়ে সাত           ্                          কল ও\nA, লে দিন কানে দিদ নাস                                                   &\nঅ.সে পিনও wo রাতেও খায়                                             5\nরী       ০\nচাল/   i\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 468,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 41,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:46:53.441Z"
+}

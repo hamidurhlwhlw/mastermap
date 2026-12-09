@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 476,
+  "text": "mes 000 es\nTN ব্যাক\n[ore ee\na     :     ®                ;\nby : wrote সচ্চাবশের oe বিযাক্ষের জন্য বে fF rave 1 as ঘতি/ po\nম্মলো গদো pen fam চিত্র সুষ্ঠু we WEE Siwy বিদ্যাসাগর ।\nwn বাংলা free :\nটেক্সট বুঝ বোর্ড HHS মুনীর চৌধুরী রচিত ৯ম-১০ম cathe Aver em\nমত্ত ১২টি | SA TT ব্যাবনণ A ১১টি em ঘার।                 had\nAT TN AES sfomor ৪ টি বাবেদর শেছে বসে ।\nEs frie নাম                   23fe                      Fras. a. পরিমাণ\nকমা                        ।                 ১ (এক) খাতে 110 পম TRA 3\nমি কোলন               চ           - ১ সলাত দ্বিগুণ সময়\nদাড়ি (free)           '                এক সেকেন্ড ।\nfoam চিহ্ন        ক               &\nfan BF                 :                         FE\nকোলন             '               2\nকোলন ভ্যাস             -                      পে\nke)            -             a\npote Cl                -              AT প্রায়োজজস TE |\nTord বা লোপ ow       রণ           ' ভদ্র প্রায়োক্জন নেই।\nTer চিহ্ন                =                'এফ' উচ্চারণে বে HW পাগে।\nস্ব্াকেট (বদ্দনী-ডিফ)       O               CWT প্রয়োজন |\nil            ' আ্লমাৰ HOES নেই।\nn              WR ধয়োজন নেই।\nক কমা I (\n.       . a টা সুস্পষ্টতা খা অর্থ বিভাগ (TAA জন্য যেখানে ড় বিরতির হযোরন,\nরা             CTR কয়া 445 ছদ্ম ৷ যেয়ন: সুখ দেও, সুখ WA পরিশ্রমে ।\n            + পরস্পর AVETS ATW বিশেষ ৰা FRET পদ এক সঙ্গে বলে OTE পদটি ঘড়\nবাকি সবভলোর RR শসা FTA যেমন: করিয, রহিম ও wed ডিন EA\n* সামযোধণের পরে EW বসাতে TY | যেমন; ক্রিম, বাড়ি বাও।           ask\n+ স্মটিল বাণোর TdT ক্রুত্যেক COTA Wa কমা ৰসবে। CT রে\nএমেছিল . সে স্যার পুৰ পরিচিত |                                          .\n+ BERET পূর্বে (VOTHTIZ শেষে) TH TS TA । (TE কান বাগ; বি\n.  ১০ লিখতে বার ও মাসের পর FU AA | যেমন: ১০ই বৈশাখ, পদ\n১২৯৭ শল।                                                   হস\n+ বাড ক রাজার ERE WE কমা বসবে । দেষন: ৭৭, AIPA রোড, ভাঙা বে\n১ নামের পরে ft Wf মংবোদ্দিত হলে সেগুলোর BAT পারে ক্স\nযেষণ: TEA AAR রহমান (পম বি. এ, Trade LY     5°\n&\n",
+  "engineConfidence": 53,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 683,
+      "confidence": 53
+    },
+    {
+      "rotation": 90,
+      "bnChars": 33,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 25,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:44:14.684Z"
+}

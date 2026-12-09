@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 298,
+  "text": "[J    ¢           :            J                N         F            পা\noT      [4       4              .     \"            টন\n. ;                      2                        Y            KS            ৭,   .\noof                           ভাষার শব্দকে কয়টি ভাগে              N\nবাংলা                   ভাল\nb        ৩৪. RT sn তথা অফিসার-১৩]             wm N                                                                        i\npent ও                 খ. দুইটি                                                                                                                             5\npaid       © তিনটি         N                              :\nA AE          ভাষার THE পাচটি ভাগে ভাগ করা হয়েছে। ঘষা. লী ।                                                                            3\nol: lor Te oe, বিদেশি পৎ।                      =                                                                   £\nne দত!           শিক্ষা চবিদগ্তরের উচ্চমান সং!                                                                                                    8\n.          fs ০ উচ্চ /                           EE\n৫৫.  ৷           খ.্তাচু                              9      |                                                                                        £\nনত           ©. 51\nLf po সু অর্থ বন্দর, নামি অর্থ চেউ । সুনামি অর্থ বন্দরের ঢেই ha 1                                                                                                    3\nব্যাখ্যা:  পের কোনটি তাসেন শব্দ নয়? Jord TIT সাইফার YR    |                                                                                  :\nhad                4.55                                                               3\n7. gem                       Tat                                -\nT            -                   W\nPr গন eg we TY + TE আরবি পদ ।                             |\n৩৭. FAW পদ্দটি কোন তাধা খেকে এসেছে? [থানা TERE AREY\nক, আরবি          « maf                ।\nog                wv, ffs                     টয়\net: eltwT থেকে বাপো আাষ্কার সাত EAH TV cn, গুনাহ, CTY, m\nagree, ফেরেপাতা, বেহেশত, রোজা ari\n৩৮, কোনগুলো দেশী শব্দ? [হাউজ বিভিং ফাইন্যাল করপোরেশন fe!\nERR            «. cera, $m                ডন\nগ. fry, গতর               © 3m, হাত                      id\nTT : খোকা, চাঁশ্য দেশি পৃ । হত. TO তাসেম 19 fg, গতর অর্ধ TR\nডাত ড্র TV\n৩১. পর্তুগিজ BER শব্দ নয় কোনটি? [৭ম বেসরকারি Fre fare\nক. wn                 খ. আলমারি                      য়\nগ_ গদাম          ঘ. চাহিদ্য\nব্যখ্যা: শর্তুগি্ন শ্দ- SRY, আলমারি, গুদাম | TRE TE sf, পিখ।  i\n8৪০. \"WHIT কোন ERA শব্দা বিদুৎ, 57 ৪ভন মম ব্লযে সং   |\nক. ফারসি                   থ. আরবী                          ot!\nld          «EE\n5১. নিচের কোনটি ads পদ? fo বেসরকারিদিছকদিবঙ্ননযা |\nর্‌ ee         থ. ভবন             ড়\nTRE : কু      লি                      ঘ. গৃহিনী\nচেরা তৎসম ৷ ভবন, a, গৃহিনী SOT!\n=, 8  কোনটি তৎসম শব্দ? job বেসরকারি শিক্ষক AEol              .\nগ. বালতি          ভবন              La\nব্যাখ্যা: তৰ                               স্ব                                   রখ\n।     ;        , হরতাল          P)\nI                      EO, টাদ Sg শখ, বালুতি og TE. wm pea\n",
+  "engineConfidence": 48,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 42,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 225,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 652,
+      "confidence": 48
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:07:42.259Z"
+}

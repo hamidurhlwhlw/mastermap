@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 462,
+  "text": "জজ my,\nছু জলা           ঢল্স্েছে                    bi\nLC | স্দর    চু       il Pr\nho      Lia SN ৮. J SA\n|    wm we Tews\nইপ্দ্রয়        Ha       ,   =        SEER\nঈঘ ave ___    (বি\ni]     As         Tem LL   eo\nঢায ..          পেন\n কু]     ET     |\nএছ =\n.      রনি    1\nজান তা __                      লে\nউল্লার | ভরপুর        ; সত—=\n aad     চা —\n>=     LLC]         ! ভপস্থিত I\n wad        1 | EE       Ti Em   ]\nTug     Mz         [au]     wre |\nতে —\ney   .   we\nSd      FTE | Ex      এস\nদ্ধ    বিনীত্ব am   উল্লাহ | Seem |\nVa     ALL       WOT             TRyE       Cras\n‘    উচাটন    Ea)        |\n=                    হিতে জার\nদামের লো\nও পা       আজ পে ওযায\n damm\nএছিক    EEE          EE\nwr | আাবণিক    |  রা                  ,\n«AR     | TT         {en         an\noe Mo\nffs প্রতিযোগিত্তাসুন্পক tasers আাশ্রোক্তর\n4+ কোন শব্দটি সির RATE? oe oy wo লিঙ্ক” Ee fe ES\nEA oF            &    সত্তর\n« Xm            © we       ও\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 190,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 38,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 21,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:43:08.103Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 316,
+  "text": "৩২২\nবাল\nEE\nকট Sma কবলে কোনো খেহনে FAD\nTr pa দা তে চান\nচা   নে' NE uricএর!\nএ যো দন নে\nক কিছু গুরুতৃপূর্ণ সঙ্গাগর ৮\nCE CR CT EL\nনাতে           dl             rer | | স্ব\nfi         -দ্য lore jE TT\nTem        nem Me ET\nPal           rol ATS \"৪:\n=        খানম       _   চান         Ted TT\nবেদে                     বকেয়া                        Amin               TEC,\n—_——T সস\" সা                 নল সস কে\nod           TT          723m       aca\nস্ব         —+ ww      _আনদ্__ . পল _\nআগা      ERC (Ed      wT\non                 আন জে\niE      | ay   রা\n* TTPNTAG পং ও As শব্দ আছে ১\nECL IRE GL]       gn} fry A     5\nTHY      FFT        HEE     LATE     —\nকলকদ্দ্ব | FN           TT         !                    CL\nTF বঁছু ও nym omen ভি?\nTR      TH : বঙ্ধু Baim)\nWo EE                      ~\nfife  প্রতিবোগিতাম়পক পরীক্ষার acs\nক, বিশেষ নিয়মে fT Ey সদ লারা ৮০৫ নি ও তে TL দিল\nfa ECE\n*       rr নিপ্রীদ্ত শিঙ্গ Rly ures comp Boe Berge ৪ zee প্রীম pk লা             N\n= বিবি                                                              oF\nগ.ঞেলানা        .         . jahy                         sal *\n*    aldo সাধন ইং না TR কো Fon ?(৩৫তষ ia এ\nHy পার                        ৷\nশ. উপসগ যোগে           হু - =   &     gat?\nVT পদের স্ত্রীনাচঝ we ws, ১৫ তি গ তিল উপায়ে হয চে ২৬\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 301,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 41,
+      "confidence": 48
+    },
+    {
+      "rotation": 270,
+      "bnChars": 29,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:17:59.985Z"
+}

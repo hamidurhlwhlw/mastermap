@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 451,
+  "text": "woo  _ বাগীত্যাক্\nTren es আআ\n     oF, সে ও. AE BHT, Tet, A, The\n[Foal cal যা, এন               রা         ——\nEE জার    ~\nJL —\nবিভিন্ন প্রতিযোগিতামূলক পরীক্ষার dorm\n+ পায় REE শব্দ নেদনটি? (TRE TATE BE কারা HET আর FFT do)\nক. Th              শখ, ww\nগ. শরক্লি                        ম. অস্ত                              Baro\nVET TANG লব্দ কোনটি? Sot TH A Sit + মাল সা pele 4৫\nFOF             ৰ. Gem\n1. সুবর্ণ                       LR]                            =r '\n$x af হল mw Gn কমে WER 1\nFu              1 তম\nn=                        w or                           চরর:*\n4 Twn wwe HE করুন- feb দ্র aod dra\nচ ata) ast, wen     v inafed seid she\nশে. দায়, ৩টিনী, ad:        v qed Feat Ty         LL\n* সয়াধ্ক rom Seve ক৫। মকবিদরলাহসীক্ষঞ এ           i\nক, বামনা, am, aw, কামিনী  খ. AgE, উৎপল. ELIE\n৬ গন, বানি, em তরল স্ব, স্ষণপ্রলা, cet, চলল. Tees SRT\n\"TX কোন কলের লাম? Mo eT eR\n* কাঠাল              শ. আমড়া\n‘    তাল                      Wt                       ten +\nTT শমেয সমার্থক 1 কোনটি? aR fw pet                                |\nক. tid             ¥. রগন\nনা                           LLM]\nn. ভ্রলি               u wi                   pi     |\nTorn লযার্থক শক্দ নয় কোনটি? Kn di a নিন\" পাগল পা\nআদ )এ Ki FE দলা oF দক (চাকা মি) ৮                               . |\nFP                          u অবনী                            sr           |\noes              Ne\nI TE TE CE বাত ৬. ৬৮                  |\nবে _ maim wa, নিকেতন নাল, সত, ০০ রণ            রা\nলা [নিক মা       ।॥\n“Taf SF STATIS পরীক্ষার SC                          &\na ww সমার্থক লক্ষ CRAs Fee                          &\nক. maf                    ie                       [CUT\nnf                 x, wefd                          &\nক\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 358,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 20,
+      "confidence": 45
+    },
+    {
+      "rotation": 270,
+      "bnChars": 50,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:42:20.629Z"
+}

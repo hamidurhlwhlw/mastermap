@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 65,
+  "text": "লা সন দো ma\n« বিলেতে সাড়ে সাতশ দিন (হমণকাহিনী)\nছাই      + 'নিবিদ্নান ও বাংলা WR তরু\nমু সাদা          | + TMT TUTE I (Fm),\n+ সাহিত্তা ও সংস্কৃতি\n+ _তাষা ও সাহিত্ঃ\nযু নল তক | * SETA SCTE বাংল সাহিত্য দুল কিছ সহযোগে বচিং\nHWS Ig)\n| + মলীষা চুদা                      + যুসলি বাঙ্গালা wifey\n+ TA FT (FATEH ৭ বসে সু প্রকাৰ\nআআ  |=            লে 2\nga করিম সাহিত্য | * আরাকান রাজ্্যমডায় ৰাংলা সাহিতা (St এনামুল হক CWA}\nবিলারদ        «WEE (FETT AEE FR সম্পাদনা)\n+ সত্যনারাযনের পুথি                + Trae fre\nrR aw TE | বিজ্ঞান os রচনার ফল্য [Te |                      )\nHER            « TTR TER                  + রসে Towa রাজ্যে\n(বলিস SERRE) | + রহস্যের শেষ নেই                   + বিচারের নেলায্ত _._\nFACT ওমর | SI STEARNS ক্কার «বদের আল্লার (AW |\n+ সংস্কৃতির সংকট                            * সাংস্কৃতিক সাম্ল্রদাড়িক্া\nটন         + সাম্প্রদায়িকতা\nPAE      SYRTE জীবন , কৃষ্টি ও সংস্কৃতি তার SAR জালোচ্চন্জর বিফ ।\n— _ _(তমণাসস্কেত 0 +বয়াজ্পদে\n+ পারস্য প্রতিভা                     + বিদায় বন্দ\nTEER FECA | * নয়: জ্রাতিৰ সৃষ্ট হযরত মুহম্মদ ah ফলা wh RE,\n| Gerona aw FE Tem পদক AR\nআহে বেসন টের Jemma eww\nআহমদ hy               + >a সংস্কৃতি fom                    7 Twin ও Twn সাহিত্য\nচ১৯২১-২০০০)।        « বিচি fom\nTm me TI ই coef প্রকাশিত হয় ona AE\nফু হালদার _          + সংস্কৃতির ao                     লে\nফালি er zm        + প্রভাত চিক        + চনত চিন্তা _¢ দিশীঘঘচিক_\nকঃ লুৎফর রহমান | + মহৎ জীবন         TT wa a রত্ন\nDCP | yea we ae                        ——\nTapa           ৯ TIA AT                 লন ই\ncove | ewww ——— ।\nal: র         EF\nকে লা\nকী\n",
+  "engineConfidence": 47,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 615,
+      "confidence": 47
+    },
+    {
+      "rotation": 90,
+      "bnChars": 9,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 13,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:23:51.476Z"
+}

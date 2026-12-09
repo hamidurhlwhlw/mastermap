@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 63,
+  "text": "কড়ি তা Wenig\nভু চা\npes 35            RE is Laid                 edit বিলাল         or\nara        ETS a কবল      —\nবেন যুব আলী   + www এটি পুই পারে REF ATE শ্রম or এ qa\nউল্লেখছোপ;য বচনা : 2X FN ONT, parr. yaytam\n|                            ath: , মেশেদির\n[      _       « tm বাহিনী          « wht          x\naE GAT + FI FTE দণ্র           + Tf org? লীবনচরিক       -\n+ লোক FE\na          «TA ce)              CF TE ১৯৪৪১\nআহমেদ [১৮৯০        « স্মাসমালী oF 1১৯৬৭)       « \"FFA wwe\nwe) o_o দল\nwr           + ক্রেনা wed হাতকযা\nTe ঘোষেন      , ৯ কচ্রূপা                                  ঁ\nকনা দান মেহাম্দ  * গোলকাচন্দ্রেব ARE\nTE ATE + TET এ TEATS ভাষা\neT S—\nFifty fea fiers wis Soda\n“NEE ATH কার TG? a FEAR FR ATRCR LTC AG ol\n[IIE লেন              €. আবুল ফল্সল\nএ baw gE আল          সম. FU 15\nEo]                                                              Sam ”\nFE FEIT এর রচয়িতা কে? iano ছারা দক্ষক fre নন্দ +১১\n¥ শীত vem হাসেল        4 FW =o ইসলাম\nA ey (urs শহীদৃগ্াহ         ঘ. aT মমমুর TI               (1-0)\nশিতের কোনাট ar রচনা? 15 A চন চন SRE 1৮ ০\nক. ধীরে বহে ইল                Twa\nR. ETAT পলি                     8. TERE                            FY\nom ধরনের we /দ তাপে কুলে AKT ae oi এ\nউট Far              voE wks\n\"team             ৷ রদ 03               Lik\nAX TER IGA Ay oD FN |\noa ও নারী               দেযেসিস\nগ ঘণি এমন rar               q ET                     Lo\nসিযের ফোনটি ব্যস ger. so eer i rd dw al\nক.জ্রাহবনা'         1. তেইল নাব্য fon        ক\nXr                সু. PET                  hi\n&\n5\nKS\n&\n&\nSl\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 351,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 25,
+      "confidence": 44
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:23:29.660Z"
+}

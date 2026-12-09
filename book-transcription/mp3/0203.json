@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 203,
+  "text": "০৯                               ক\nবরপপ লই why\n॥ লা abodes\n5, গাতপ শের মারি                w        বাসা\no Ar ও oY             0. ITE কাই                         Kur 0\n4 Fem wir FGA ATA নায়- রঃ Fasy                              }\n3 তালি ER              T, DETR ITER\nগ. গোলায় মোত্তফা                   gn বসেন                           টবৰ:ঝ\nFrome ZF কোন ভাষায় (fe great লোকাল oF hw vg o of\n= Mehl              wef\nn, বলি                     ৭. ০৭                            =\n§ CTE প্রান্তরে ald ব১ছিত carried lofewm own (বোল! ১১০১\nFW AE De        X, ফররৰ aT\n9 বীর acc (mi        এ MOR 2d                  [T°\nSoA a TRAD TAT আলী আহসাল iv 34-38 4 > bath\nফা ep ——————\n* ১৯১১ জালে wera ene TE -\n‘Sd\n|\nবাংলা সাহিতো 'অবদান                 [i\na       + N22 FED THE                       + &i\nসক — rm পূর্ব বাংলা\nসে + ইন্পাস mg নাটক -        —_—\n০০২৬ সাহিত্যের Wes (ge arg খাছ vom ₹ 1\nwT * gm          )                 -         :\n১১ |                '\nig —L + লেক পাশ + 0 RET A ক সংগা LT\n # STI 4 STE সংনীতেন Aer SF |\n5 সোনার বাংলা' wes wa স্বতবিত্যনের wor new ren\nBeam সাত ।২৫ 551 মখো 1m ১০ চরণ জ্ঞাতীয় we fio <1)\n\\                            hp\nRE            ffs            it          পরীক্ষার CHT\nt      o— প্রা স্‌     A অনুবাদ WE কোন কবি! WAT ন্যাম\nব্য el\nচু N   N oo TTY cat       a Zw WP আহসান            চক «\n3                   TTR হক              স্ব. শামসুর TER                                \\\n?        or itr জাপার অুঘাদ করেন Frwy foe vow Ea AR\n-\n[1    LIE                                        ©\nBoul         v age afer                &\n'            ৭ রর চৌধুরী                         ones an সান                        Sr\nরণ\n&\nকী\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 332,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 14,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 27,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:55:49.571Z"
+}

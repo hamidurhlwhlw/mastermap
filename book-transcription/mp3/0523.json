@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 523,
+  "text": "Mey পা পাপ ০ _ বালানাক্র\nagp wf সলতে ফী my\noO TS 8 TY At hp\nগা. চড়া সুব                  ঘ. নরম সুর                       LL গ\nব্যাখ্যা: সপ্তসূরে কথাটি কাছে বোজায় চড়া সুর ক উচ্চ সুব। TE সপ্তসূর দাবা\nস্দীড়ের সাতটি (হণ, Ws | ANT, GR, HD, খৈবত , ও নিলত] SRE খোলায় ।\n¢ ডিক্চুক্টা হে শিচুনে লেগেই ames, ঝি বিপদ:' এ eR কি' এর অর্থ পন we ode\norl!\nsof                    « বিরক্তি\n0.                      w. fem                          Bm «\nThE UG যে hoo TT Pe Baie wm, অর পিথিত আকার এনং উত্জারিত\nFICE A কলা ছয় OWT আনন্দ ATT FF AT, পুল ভালো হয়েছে, RE\nপ্রদর্নে THE কি দঃ ve ge প্রকাশে fa এত নীচ । বিরক্তি প্রাশে .আঃ. ভালো লাগছে\nলা, এখন এবান (GF Me ডো ।|\n?$ গেডাব'-এর সে ফোন ও ET BTU NT কা শন ক্ষ পদে ০৮১\nom                     1 জবনেক\nগত. প্রতোকে                   wwe\n3. ক্বোনটিসই নয়                                          ইক '\nTI Somer কাতে cr fn wre are Re; তাই, লেওক-এর দে জলে\n“oo cree করে৷। সততবিক উত্তর (4)\n* WM মেঘ vr আনার সায়ে- এ WW we শব্দের অর কি? )? mad ছা\nTE ow\n= ra                  « wt\nn. We wn                  TF *\n&\n5\nKS\nকী\n&\n&\nSl\n&\n",
+  "engineConfidence": 50,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 393,
+      "confidence": 50
+    },
+    {
+      "rotation": 90,
+      "bnChars": 11,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 11,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:47:46.458Z"
+}

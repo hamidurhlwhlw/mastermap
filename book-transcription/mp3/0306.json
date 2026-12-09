@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 306,
+  "text": "৩০১২                      .\nMes       — ay,\nTA কে৷                    .\noT TT\nফু.\nATT থাড            ও. নাম থাতু\n.    td ভাল পেশায় মা..-এই TER 'দেখায়' ক্রিয়াটি NT খাডুর ট্দাহয়দ। _—\nPe Lt I                                                                                                              রঃ\nক. মৌলিক খাড়ব              য়. ha)\n, STIS ধার্তর             ছ. TERE খাডুর                  [\n* শব্দের বিশেষা ও ব্পেষণরূপ £  i    রন       -\nডা          Tio                   wim\nom          নি                   “মলে TT\nদন্ত; লজ্জা | EEE           রা       arlene: gh _\nFr         La               সদ্য         -    |চা\nচালাত         চাশকী                   চতুর        _ I=        রা\nwar              ৷                     দাহ         I]       |\nEn           fa                  i! win              cam\n* এক পন্দ বিল্দন পলস্কপে SE :\n& সুন্দর\nfrom 5         সুন্দর মারেরই কটা আকর্ষণ শক্তি অছ্ছে।\nবিশেষণ £       AGES দেখতে সুন্দর |\n4 ভাল\nfrog 5       আপন EN সবাই চাচ়। .\nবিশেষণ ঠ       ভাল কান্ট পাওয়া FR\ngv\nবিশেষা £         এখানে কী ঘন্ণ্টা fa দেখলে?\nবিশেষণ 3       শ্ন্দ কথা Fre লেই।\n7           .                         .\nTew £          এ এক বিরাট 735 |\n+    বশেষণ         TOT পথে [XT সতা কথা কল ।\noT                                             .\nবিশেষ 5          পূণো মর্তি হোক ,                                                    «\n5 a   :         কোমার এ পুদ্য TER সফল হ্যেক |                       ক\nRB\nবিলঙ্া £      শঞ্রর় নশীে প্রকৃতি                     &\nবিশেষণ 5        ark        কপ সুণ্ত।                   &\n$ ৭                         ACE Mes At                  5\ngm         শীতে সকালে চারদিকে ফ্দ্ঞাশার অফকারক\n",
+  "engineConfidence": 49,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 435,
+      "confidence": 49
+    },
+    {
+      "rotation": 90,
+      "bnChars": 19,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 43
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:16:06.053Z"
+}

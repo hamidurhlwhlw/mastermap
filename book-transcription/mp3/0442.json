@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 442,
+  "text": "Mey er\nvr,\n কোন শব্দটি খোড়ার Sos, [Res তমা brew Scam sie)\nI          )            Nom AY\n«gmx OY         nw - orf\n৩ TOE এর সমার্থক vw A কোপ? জু AEE থেক ৷                  ঢা\nAa]                       LR)\nvi. ZI                       a. গত\n& oredr ws অর ঝী? Ae /'                                 ৮৮১\nকব. কবুতর                     ৭. কোবিঞ\nশপ, qe                    ©. OF                            PU\n4 নিচের কোনটি Ty শ্্দাটির wander RRP OR\nক. কলাপী                     4 বলীতা\nগা. শিলীঘুব                    ম. দ্বন্দ                            1]\nমুল শব্দ                             TES of Gute CENT প্রতিশদদ\nNI, গা, a, শরীর\nEEE     আজ\nWM | গাল, are                                রা\nI         অলক, বুদ্ধ , বেশ, ডিগুর                   বি\nBN আক্ষি, চক্ষু, নয়ন নেত্র, oro, আমি (Te দুষ্ট, ছু, wa Se\nhaul        area, AER                                                                 —\n|S | Gees. ome, Sih Se (army                      —\n[ক্রেখ [ore com রাগ Bw _                    রানার\n[জানন্দ | ER eR Gs Res ac যাস |\n[কাম [=f mm                                       -—\nকয ভ্দ্গ,বাবী,ভন্তি,বচল,বচ,বাক্া                  রর\n™    ক্র, AE, THT, পাণি                J\n[পল [= wm sai                     লে\nবিভিন্ন শ্রততিযোগিতাসুণক পরীক্ষার Tryst\n8 'পার্সির wade vf ern কয হযককক যাক ol\nকক. ডন্দর              সং উপল\nn Bu                    wu, উল্যা                          তয়?\n& 'পাপি' শব্দের od Rf ay\nwl               TE\nn tied             ঘ cw                 nt\nও mia কথাটি m থেকে এসেছে- poli Seat\nকু. am\nsen       4        we\n$m গ্রতিশন্দ- eet\nwh               3 মবিং                   Oo,\n“gm                      u. fay                          Daa\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 356,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 25,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 47,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:41:39.287Z"
+}

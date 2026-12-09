@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 277,
+  "text": "রাংলা খ্রশ্র-পাঠ\n২৮৩\nতিনুত্তিদ্যালয় ভর্তি sift\n১ নিচের যে শব্দ টিতে স্বভাবতই 'ণ' হয়-11[ঢারি (খ ইউনিট) ১৮-১৯|\nEAL              oa\na. =                         «, ভীষণ                                উত্তর: ক                                                                                               _\n| ২. 9g বিধান অনুসারে কোন জোড় অশুদ্ধ বানান? [দরি (ম ইউনিটি) ১৭-১৮/                                                                                                g\nচ fat, To       +, CIE, FEE                                                                                       5\no, ad, ¥                       স্ব, হরিণ, স্কপায়ণ                               ড়                                                                                                 [2]\nowl ধরন, ঝরনা!                       Se                       উত্তর: গ                                                                                              দ্র\n0\n৩. কোন সংস্কৃত শব্দে সব সময় 'যষ' হয়? [জাবি (বি ইউনিট) ১৭-১৮!                                                                                                                         £\nER             খ. মুদ্ধিক                                                                    z\nগ্‌.ব্দ্ত          =             Pg                                     টু\n৪. কোন তীয় শবে “ঘ' এর ব্যবহার হয় না[রাবি হি ইউনিট) ১৭-১৮/                                       5\nক.ভৎদম         খব. নিদেশি/তন্তব                                                   «@\nof, সংস্কৃত                    ঘ.বৈদিক                           উত্তর: খ\n৫, কোথায় ণ হবে না?[জাবি [লি ইউনিট) ১৭-১৮/\nক, FATE শব্দে           খ. পদের শেষে\nগ. বিদেশি শব্দের বানানে     +, দস্ত্যধ্যণির পরে                 উত্তর: গ\n৬, প-ত্ব বিধান অনুসারে কোন জোড় অতদ্ধ বানান? [ot (খ ইউনিট) 3-39]\nক. gerd, নবারুণ           স্ব. হরিণ, মূল্যায়ন\nগ. aif, পরশণা         স্ব. পণ, প্রণয়ন                  উত্তর! ক\nঢা: AEE FTE শব্দে এড বিধি খাটে না। যেমন : দুর্বার. FA, TR. ব্রিলয়ন\n৭, গ-ড় বিধানের নিয়ম অনুসারে কোনটি us বানানঃ [ঢাবি (খ ইউনিট) ১৫:১৬\nকক. পুরোনো         খ. ধরন\nগ.ঝবনা                      w=                            উত্তর: ঘ\n: oF বর্ণনা।\n৮. কোনটি শুদ্ধ? [বি (৮ ইউনিট) ১৩:১৪\n= বিদেশি শব্দে 'ষ' হয় না            খ, বাটি বাংলা শব্দে EH না\nগ. সংস্কৃত 'মাৎ পদে gga খ. সবগুলো                       উত্তর: ঘ\n৯. tery বিষি ব্যাকরণের কোন অংশে আলোচিতা [বেরোবি (এ) 30-38]\nক. wer        «, শব্দতড়ে\nপ্‌. AF                  স্ব. WEE                         উত্তর: ক\n১০. কোন শব্দটি ষ-তৃ বিধানের নিয়মের সবাইয়ো [ঢাবি ক ইউনিট) ০৯-১of\nক. বিষয়           « বর্ষা\nগ্‌. ভাষা            a7               উত্তর: গ\nনন\n",
+  "engineConfidence": 61,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 18,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 215,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 802,
+      "confidence": 61
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:03:03.940Z"
+}

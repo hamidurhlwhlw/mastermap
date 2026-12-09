@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 225,
+  "text": "২৩১\n[| বরের\nও বিবিধ GF               TR          ]\n+   uit BAT. TE Pe ০৬     কয়র ডকুমেন্ট ais\nক. pr ws ফর              ক. সেলিম আল দীন\nক ARE অল মামুন            © মুনীর i\nPE হিসাবে TE অর্জন কবেছেন কোন নাটাক্কার! সে de, ল্য য়ন,Ll লি\nক. সৈয়দ শামমূল ফল           A WFR Tm\nগা. EI আহেদ             *্‌ সেদ্দন অল দীন                করং\nরাজারা মা\nদস                              ————\nEg 0 Ee ১৯২০ ১২৬১ জো,        a\n1এখল AT তে এ জাতে\n© Raed                                                   SI\n* রংলদেশের একজন HT frie যান চিবিৎসালছে        x\nTY জন] ATE OT WS দিলেন .                        ce\n* fof বাংলাদেশ সরঞকাল TET দেশের EEE অধ্যাপক AS\nঘযোষলন। “তান বাংল লেশের TRE AYE শেখ THR হেঙ্গনে Woe wrt\nTTA TET পা TE ১০৯৭ STE তীকে স্বাধীনতা fw we প্রদান vo\nwo\nm       * ‘MLiking of Nation Bangladesh’   —\n                   rm\nCo      [7\n| fay প্রতিযোগিতামূলক পরীক্ষার পর্ত্তর নি\nid  “Making af Nation Hangladesh® এর whe কে ? ৩43\nক. কামাল হোসেন           4.4% এ 67                 pa\n13 ইসলাম                 ছ. wine ad\n5°\nক\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 325,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 17,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 8,
+      "confidence": 28
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:00:28.039Z"
+}

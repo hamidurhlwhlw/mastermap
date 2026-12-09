@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 152,
+  "text": "রাংলা সাহিত্যে TA\nক FP OPT) OT 93>\n+ কে See হাট (১৮৮৬ REAR Soin apy\n«wal (১৮৮৩) FORO উপন্যাস                                 oy\n৯ শেষের সবিতা (১৯২১) এতটি OBR INF AF Form\nraw wie TPT যায়                          Ri:\n.           ৯ WA TAA (১৯১৯ THF আপেদেলের HET «TB দি\nউপন্যাস        রাজনীতি এর মৃল্দ ভপলীবা ।                             Are\n(১২টি) | omar: একটি রাজনৈতিক উপন্যাস | TEES STIR yyy\nবিপনন জাপ্েলিলের প্রতি বিরুপ WASH উপনা:সের মূল সূর .         fom\n+ OF (১৯১০): একটি রাজনৈতিক উপন্যাস -\n+ OTE বালি (১৯০৩): ৰং FTE WIA মনু ড়ক Bam\n.            + নৌকাডুবি (১৯০৬) FEET উপনা'স              + দুইবোন : সাছাদি\nSa\n.           * যোগাযোগ (১৯২৯): সামাভিক উপন্যদে ২          + চতুরঙ্গ (১৯১৬)\n|             STEED (or) ও) প্রহম পকাশিত OE Sled WE, WHR 0\nএতে TER] THATS, আছে TF\n+ বালীকি প্রতিজ্ঞ (১৮৮১ Xp): SCL We . প্রহান WE মাটক।\n+ PR: TC suv Boe করবেন\n* WOH TH : লাছতটি MST উৎসগ করেন -\nনাটক         * SOA দেশ : SOD RES REE bm BIR ১৬৮ LL,\nWR (THRO)  * চিত্রাঙ্গদা (SE oe AoE\n* EN            * TUS              ¢ TEAS\n+ কিরন          * তাপসী             + Buri\n* জজ গরানী  * মুক্ত ধার                    ক ist\nভুমি বচন ৪ বল এ কও\nনল | ক বা. stem _+সিবক্যর বল\n&\nক\n",
+  "engineConfidence": 48,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 404,
+      "confidence": 48
+    },
+    {
+      "rotation": 90,
+      "bnChars": 15,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 12,
+      "confidence": 26
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:43:41.205Z"
+}

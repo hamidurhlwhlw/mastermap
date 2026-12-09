@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 337,
+  "text": "কলা প্রচ\n'কারক ৬' বিভক্তি |\nচারা কারক (VF + Te) শঅটির অর্থ- যাbes সম্পাণল TR fe Baris\nদে Sr | তাকে কারক TN | 6) প্রকার:\nHE      ১ TERRE                       ২. কর্মকারক\n৬. TH কারর্ক               9. সম্প্রদান কারক\n৫. STA কারক              ৬. TEE TE\n=k AEE একটি শদ্দের সঙ্গে অন্য WHA WR স।খের WT TN AW য়ে সরে\nwT ছয় ডাদেয় বিভক্তি বলে ' যেমন-ছাদে বসে মা শিশুকে চাছ দেখাচ্ছেন\nofS ছাদে (ছাদ + এ বিলক্করি), মা (দ্ধ + 2 বিভক্তি), শিক্ডকে (fy + oo Rosey,\nমদ [চাদ +o নির্তক্তি] ইত্যাদি পাদে fre Fre যুক্ত হয়েছে।\nfealty গ্রদ্ধনত দুই HIT TAL ১. নাচ ATG fests ২. foo বন্কক্তি\non শব্দ-বিভক্কি সত aT : প্রথমা, ডিতীঘা, তৃতীয়া, চতুর, whl, aft এবং neds\nএকাল এবং TE বচন = বিতক্রিগুলোর wiper পার্থক্য দেখা দায়। যেমন:\n+ বিককিয arg fc\nLig        aL             HLL I\n|[LT [4.৮      __ _      দিগঞক্ে ,দিগেখে               _\nচ               14, ০১ (1: FEE নগর দিয়া, wT দ্বাব [a কর্তৃক\nক. ..                 দিগপকে . tere\n3, থেকে , FT, হাতে\n৭ এর                    চো মারার\nতে. এ.       rama, দিলে\nFa ors ;               oo\n* কে কারা দিয়ে stoic Bam                             a iid\n* কি! কাকে দিয়ে ao উবববে                                    $ were\n* কীসের দাবা / কী Bary Sor orm উত্তরে                      $ কব কারক\n* কি! কাকে দিয়ে দিয়ে soe TE                               হস       hi\n(যদি স্বত্ব ona করে দান aN)\noT TE\n* কোথা থেকে/ কি হাত! কিসের হতে দিয়ে aT BEX     তং\nঅথবা ডয়-কর-আতি-শকে। প্রকাশ গেলে                              EPA    &\n* TY / কিসে / কখন fon প্রপ্লের 592                                        &&\nছবান-কাল-পাত্র-সম্ময়-বিষর বৰোঝালে                                               রী\nরর\n&\n",
+  "engineConfidence": 54,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 610,
+      "confidence": 54
+    },
+    {
+      "rotation": 90,
+      "bnChars": 11,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 30,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:21:44.057Z"
+}

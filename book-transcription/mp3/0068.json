@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 68,
+  "text": "MP3         wT\n€  ‘napieman ERE J od hile                     i\nক aT আলী খল     «5 gO ET              |\n» ড orig BH     এ & আতিবার SE pa bo\now gee ইউন্সের ERO AXcamehyhid  TT dy\nEE I ITEC URLS                4\n: ১দেএলা টে 64 1013          = EY :\nক TT TTY. প্রবন্ধ AE Jefe. 1AE IHEPSE TREO; a)\n৩ gee AAT ৎ METRE হোসেন Ag\nএ § FEE এনামুল AT     $s আলিসুজ্জায়ান     ia]\nক বালি ও Tem far SOF WIE চুলেম: ain dea eT EE oy\n+ Een Ag          ~ gee IS হাই\nগ. (ms তাশী TEN          © Tw HE                         [Te\n6 Fur G2 BIE. তো তক BEEwad Fm stn ৭১1\nড় ses          ২ entra ad\nগণ. FTF                    wd                         Bs\nক ছরাং আলোর wld কোন ad waFro শিষ্য Ave roe!\n~    & THY            v পড়\na. SAT                     ©, SIRE                               উল: ঘ\n| = ry  - |\nTF                     BR\n—       MRF যুপে Aen Fer         =\nTm         আত       prs        ———m\nwr       A   | + “দিল উপসান ayy e ও. | ডোর AT\nTE TE ১৮৫৮ বি?                  |\nFryavor sz    or av re                     -\n(১৯ শতকেন ববি)— = gt ong eA Fe\nce       o TET. সাথে SR\nRIC)   'বোগিতাষ               ’    nl\nPRR: © pA by\nহত           17% বলেত নন ors, zit\n1. a                NE                          !\nক উনিশ শতকের Wve evn won fre fea                          Fat: ©\n© মঞ্চ মেন                   rod পরল বরা. ayia!\n©. RTF বন্দ্যোপাধায়        A all লাল              বেডে ও%.\nছ. of amy                       1  &\nরর. x\nRB\n&°\n5°\n&\nকী\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 219,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 22,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 34,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:24:36.440Z"
+}

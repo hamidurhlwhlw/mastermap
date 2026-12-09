@@ -1,0 +1,9 @@
+{
+  "coverage_warning": "নমুনা মাত্র। ব্যাংক ও আর্থিক প্রতিষ্ঠানের সম্পূর্ণ তালিকা, প্রত্যেক পদের পরীক্ষা বা প্রশ্নের পূর্ণ তালিকা নয়। নিচের তথ্য প্রশ্নের উপস্থিতি প্রমাণ করে না।",
+  "records": [
+    {"sector":"private_bank","issuing_organization":"City Bank PLC","post_title_en":"Management Trainee","post_title_bn":null,"rank_or_grade":"Bank track, not government grade","source_url":"https://www.citybankplc.com/life-at-city-evp/propositions/city-careers","source_type":"bank career page","source_evidence":"Management Trainee appears under entry-level career opportunities","exam_date":null,"question_appearance_verified":false},
+    {"sector":"private_bank","issuing_organization":"Eastern Bank PLC","post_title_en":"Management Trainee Officer (MTO)","post_title_bn":null,"rank_or_grade":"Bank track, not government grade","source_url":"https://www.ebl.com.bd/about/managementdetails/65","source_type":"bank management profile","source_evidence":"The profile reports that a person joined the bank as MTO in 1999; this is historical role evidence, not a current vacancy or exam announcement.","exam_date":null,"question_appearance_verified":false}
+  ],
+  "financial_sector_categories_source":"https://www.bb.org.bd/en/index.php/financialactivity/bankfi",
+  "data_quality_note":"Bangladesh Bank webpages can differ in institutional counts and currency; counts should be dated and reconciled before display."
+}

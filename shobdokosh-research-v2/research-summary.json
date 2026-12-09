@@ -1,0 +1,20 @@
+{
+  "pagesScanned": 240,
+  "sourceExamPages": 94,
+  "candidateQuestions": 7801,
+  "candidateVocabularyQuestions": 474,
+  "lexicallyScreenedRecords": 189,
+  "sourcePagesInScreenedRecords": 76,
+  "flaggedRecords": 44,
+  "titleDateConflictPages": 2,
+  "banglaTrigramSearchTestHits": 3,
+  "dateStatus": "source-reported, not independently verified",
+  "newApkReady": false,
+  "categoryCounts": {
+    "সমার্থক": 70,
+    "বিপরীত": 51,
+    "সংক্ষিপ্ত রূপ": 19,
+    "পরিভাষা": 16,
+    "এককথায় প্রকাশ": 33
+  }
+}

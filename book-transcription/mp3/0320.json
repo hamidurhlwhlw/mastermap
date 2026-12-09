@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 320,
+  "text": "৷ উন্নত প্রাণিবাচৰ্ক (FW) শব্দের AEE ব্যবহৃত শব্দ;                            !\noo. TAA, নরণণ, EE                      |\nন্দ : Eg, SEW IRE 0g. com           ,\n. Te | ।ির্বাচক্মগুলী . শিক্ষকমণলী | মদ্পাদকথলৌ। |            |\n৬ রণ: fazed, wid                    |\n|\n॥ নিয়র্েলির ERTS! (55) NECA FRR শপ                           |\n* পাল EEE                          |\nIEE cL                              |\n¢ Sof শব্দের TIRE বাবছত শন $\nEER CLT\n* মালা ETE aN\n« রালি : বালিলাণি. ডাললাশি ৷                        |\n* রকি : ভাককারাক্চি. TET ।\n* আবী EEE WTR                       |\n* ৬দ৪ ; কবিতাগুদছ. কেশগুচছ ।\n* দায় 7: TRE STR\n« দিক Tw\n* নিচ : হুদুমনল্দ্রফ ।\nবিভিন্ন প্রতিযোগিতামূলক পরীক্ষার প্রপ্থ্যেতর\n'বচন' অর্থ কি? mies)\nAFA ধারণ               A গণন্যর ধাবা\nগ. ভয়ের ধ্যরণা               খ, গরমাপের ধার্ণ।                   LL\n' কোনটি সগ্লাছীবাচক শের বহুবচনে ব্যবহৃত হয়? EEE\nLE              “7\nv.32              x. TW                   wns\nRE শব্দের বহু বচন: কোনটি! RR লিন ee Be\nতত. TR                         ছ. SY\nv. সাহেবদলী                             ম.সাহেবগণ                                              Bo!\nTle nites যলা হয়. 7 দলা দি রা!\nক. জোটাব্গগণ           9. ভোটা\nস. নির্বাচক           Finan            an\nws          )     ® নির্বাচকমণলী\nবোঝ সঠিক? চয়ন সন্য নাচে dr                                                                -\nI            1, oye                 <5\n. Pp                    ঘ Troy               SE\n& :\nNy\n&\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 420,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 12,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 26,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:18:33.601Z"
+}

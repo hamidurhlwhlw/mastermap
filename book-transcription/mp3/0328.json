@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 328,
+  "text": "208\nতা ট\n+ “চিন পদ্দের 'আ. Boeri DIE টা\n\n3, নেতিযাচব                         ; pe                            Py\n\nএ. waz.                                         |          3\n৭    ৷\n\nTT,\nবাংল sey Tew সংস্কৃত উপসর্ণ FT TRAE ita oo,\ntoa                        Ye\ntT <q\n\n4     Fim কোনটি তৃত্সম BEE [TT 1ST IR                           LLY\n\nবধ                        bhi\n\nশবে                  x                        a.\n9 প্র.ণরা,অপ- কে                 .\n\n= যাংলা Foe                  2 সংস্কৃত উপসর্গ\n\na. Fred উপস্ণ             ©. 3 ছয় va               Tres\n& 'অগকীখ্যনের Beefs akan\n\n5 ww             «ney\n\n». Ft             < Tw                    Ter\n4 me Borns কয়টি* Frew bm Av ll\n\nক.২০         থ.২১\n\nLY         Rt                          Re\n& টপস GEL aI TOR SR TR a,\n\n= afe              থ. থেকে\n\nগ.চেয়ে                    © wR                            Fae\n₹ কোনটি Bet] ন্য়া দেল sam ময় প।\n\nns                        € ণরা\n\nLR £1                       < =f                             Lo\n& Raq শক্ষটিতে RTA Ser ye মদ wr দেয়া?\n\nক we                - vg\n\nগ. এর               © am                   hai?\nক দ্যশয়াল' শব্েব 'অপ' উপসর্গটি কোন wd Zeer TEA gE\n\nTerk\n\nক.ব্ণিধ়াত                   2 for\n\n+. Fes                 © তত                       করত?\nক অবশেষে শব্দটির 'অব উপসর্গ কোন অরেAEE গমন TS যাও\n\nব.নিছে                     থ.ষ্জুতা                            —\n\nগণ offs               ER                          A\n’       'লায়েন' খ RTT শব্দ দুটিকে wy উপসপন্ট সম্পর্কে ফোন RAD FF\n\nআট বদন ভা afi,                                &J\n\n₹. শদ দুটিতে উপ্স্প্টart একই                                     &\n\n*. পদ দৃড়িতে উপসপট একই আগে — hi            &\n\nগ. দুটি শম্দে উপনরগঁটিং 52 8 রকম                        রত\n\nঘ. দুটি পক্ষে উপসগটিব a আগ:তনিচা ভিন্ন হলেও আসলে এক Fon “\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 402,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 14,
+      "confidence": 32
+    },
+    {
+      "rotation": 270,
+      "bnChars": 16,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:20:06.114Z"
+}

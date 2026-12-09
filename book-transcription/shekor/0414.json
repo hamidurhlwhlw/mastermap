@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 414,
+  "text": "I   ৪১৮                                          .          শীক্র বাংলা omy\n১৫.শিপুষিত' ছারা কী বুঝানো হয়? [কবি (ব BAY) ১৪.১৫/\nক. মাসীপিমী                  খ. অতিভ্রুত                                                                                                            5\n\"of          ম. কুঁড়ের             LP                                £\n১৬.'বাঘের আড়ি' বাগধ্যরাির অর্থ- [ববি (3 ইউনিট) ১৪.১৫]                                                                                        3\nfo         খ. নির্ভীক                                                    a\n=, Tai                                                                                                                                                                                                     ০\nঘ. বিপদে পড়া                ঘ. কঠিন ar                      বত                                                                         z\n১৭ 'কোলাব্যাঞ' বাগধারাটির 'র্থ-ঢাবি (7 ইউনিট) ১৩-১৪/                                                                                                                 z\nক. ঘরকৃনো                    খ. BED                   Pry                                                                                g\nম.বাকসর্বস্ক                   ©. Tw                             LP                                                                          8\n১৮, 'ঝোলের লাউ অঘলের 3 বাগধারার অর্থ কী! [ঢাবি ক্ ইউনিট) ১৩১৪]\nক. জীর্মশীর্ণ লোক              খ. মিশিয়ে ফেলা\nLT পক্ষের মন যুমিয়ে চলা ঘ. fre বিদ্যা                      উত্তর: গ\nব্যাখ্যা : কোলের লাউ SN FY অর্থ সব পক্ষের মন Tr sm 'কোলে VOT এর করা\nঅর্থ মিপিয়ে com\n১৯. “WER অর্থ কী? [জবি (খ ইউনিট) ১৩.১৪/\nক. গরুড় পাখি                   «wad লোক\n1. 36 over                 ঘ. গরুর মন্টা                          উত্তর: খ\n২০. “THE বাগ্ধায়াটির অর্থ. [চবি (খ BL) 30.38)\nক. অত্যন্ত অলস                  x. সর্বনাশ করা\now          ঘ. রাখাল             উত্তর।খ\n২১. 'হাল বায় না তেড়ে Srey. TR [ঢাবি (খ ইউনিট) ১২০১৩\nক. To egy                খ. সুযোগসভ্ধানী\nগ. সংকটে পড়া               স. কুকাছে পটুড়                     TE:\n২২. EER করা' বলতে বোঝায়-\nক. টালবাহানা ক্বা                 ক — বিশ্ববিদ্যালয় (খ BAP) 32-0)\nগ. বিশৃঙ্খলা করা                 ঘ. তোধাযোদ করা                        উত্তর:\n২৩. 'চিড়ে চেপটা' প্রবাদটির wy. 1% (খ ইউনিট) 36.4\nক. চেপটা চিড়ে       খ. নাজেহাল\nগ. বিপদয়ন্ত         wu              উত্তর:খ\n২৪. “ne hor TTR অর্থ. [ছবি (খ ইউনিট) ০৬০৭\nক. দূহখে কষ্টে পড়া             সখ পানির গভীরে যাওয়া\nগ. বিদা দোমে শান্তি পাওয়া     মস কর্যের ফল\nws       উত্তর:ছঘ\n২৫. ROR (রাবি ভাত পরীক্ষা ০৫ঞ্খ\n=. নিপর্যন্ত অবস্থা                   খ. অবাক হওয়া\nশ. দোটস্ অবস্থা হওয়া         সম. দাযাজ্ঞানধীন Tew                  উতর; ণ\n|                                                             a                 আলো  ‘a\n",
+  "engineConfidence": 62,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 9,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 235,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 823,
+      "confidence": 62
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:35:28.166Z"
+}

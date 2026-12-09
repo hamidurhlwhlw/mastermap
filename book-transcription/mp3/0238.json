@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 238,
+  "text": "mMPY 00 ee                  li |\nTy,\n4 mom থেকে চলিত বাং                      SRD পরিবর্তন wp\nwo APR 100 ERDWii:                                   Tw ry\nক. বিশেষ ও বিশেষণ           x. সর্বনাম ও fFm\n'স. বিশেষণ ও ক্রিয়া                ছ. feet ও Tie\nTAN AROS HTT অনুপযোগী? he A {HET TE “প্যাক pwr cy h\nক. কবিতার fe           খ. গানের ফলিতে\nগ পাড়ের বর্ণনায়              খ. নাটকের সংলাপ                  তে\n৬ কোন Tr সায়িত্তযের MR ও আভিলাতায HR TEV ফেল সবে de     *\nERTL]           EEL ELL]\nগা. আঞ্জলিক FEY                 u, চলিত ডাষায                              পে\n₹$ কোন sme RA ES এবং সূনির্দিষ্ট? চ; mt পিক Ere ৪ aeri\"\nwoe ER\n5. sz sm            aan\nবৰ (দক ড়াহ।           চ মাধুদ়াযা                ন্্লে\n+ সদ্য কোন রীতি TESTI 1 জে? দন RR ও বাব বর্ষে a i Ry\nক. সাধু রীতি                          «. চালিত Bf\n«wy রীতি                       ছু. লেখ] রতি                               Bam\ncof চলিত ঘাষার বৈশিষ্টা লয়? AeA Ae)\nক. স্রিয়াপদের WEES রূপ TEES হয়\n«TW, অধতহদম, দেশি ও বিদেশী wT ব্যবহার meres oe\nগ. RT TCR A বেশি\nSADR Fes I 95% হয                                           LLL\nTERE দেখে YAR afer a বাক্যটি কোন Ered fina লেখা? ae wo ড়\nA i EN Yeon\nzm                                v. চলিত\nof. Matis                          LAR\n3 Efe নয়                                                  LL\n++ নিচের কোন যাফাটি চলিত Brom ক্ষেত্রে প্রযোজ্য TRACER IO kT FAL\nFTE ও AK তৎসম RA ব্যবহার অপেক্ষাকৃত বেশি\n3. সর্বসামের fae APR করা হয না\nগ. perf লামা কৃত্রিম ও অপরিণ্যীয়                                   wat\nখ. নাটকের সংলাপ TEIR T=] FAB IW GSH তপযোবী\nতি\nও\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 478,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 16,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 33,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:03:04.416Z"
+}

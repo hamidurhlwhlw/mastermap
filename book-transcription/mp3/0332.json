@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 332,
+  "text": "Mey SF a\n5 wm +এ          fiz FE doom বোমার সাম\nhr dag   ৮৮৮০1    Tr - বর্ম pr”\nappa    T= + ল       TH = বাক্‌ * মিন\nহ নিজ্ঞান + ফির বাশির = ah * দার       TAT 5 egy\nbas”  - woe + স্ব qf -লেছ 4 এ        THOR - মাহ + উন;hoy\nom -EE     মিথ্যুক = far + 3%     yt Rr Pia\nসাধন ও মুন সঃ      of = 98 + ইমন     hi EE CIEE\nZed = 70 + বিন    wd = দায় + খিল     TR=T + %\nমনুষা ল মনু + হন      যৌবন ল যূবন্ +ষ্ণ      TR = rw +\nbe pp    wb =m ৷ হট    mm ডা টি\nশৈশব Snip      fra = শ্রী + wer      শীতল = di x\nসৌর শশুর + ফা              সৌন্দর্য _ দুন্দর +B]          TEI = To + ঘা\nআা্জতৌম = স্বত্যি + WNW = 4m        সুখী ল পুৰ + ছল\nwhe = + মীন সৌর স সৃষ্ধ ew         EH ZW + ¥\nসাহিতিক = মাহিতা + fm মী 2 + fw               CFE = সেলাম - ছু\nTE = AE জরা                              .\n+ mm সাথিত [Fay অর্থ প্রকাশ কা; হেমন্ত\n* স্রাদরার্দে £ নিমাই ৷\n* ETE: চোবা, কেষ্টা।\n* Fo 2 Few\n* সদৃশ ards ববাঘা, ছাতা।\n«Fon জ্সপন $ চ্ষেঠামি , ছেলেছি।\n+ TTT বোঝাতে : সুনে, (Ru\n+ hE ands WEE _ দোকানী ।\n+ wna ত্রর্থে ! ঢাকাই, Ral, ced , খোলোরণ।\nYB (few) অরে sured, carer, পোদ্দারী, amen | ১কামো, wf\n«Benford; me, মুটে _ মেড়ো ৮\n* উপকরণ ARTS 3 TE, বেটে _ বেলে, খড়ো ।\n* বংলা ভাষণ: AS বিদেশী অস্ধিত ae:\n* WR ত্ষিত খরডায় : ডঃ, গিরি, প্র, খোর, wep দার, যান বাড পা॥\nA, nj বস্দি (cod: Fer,\n* WEITER 3 সা/ সে. জান/ওয়ান , SEM OEY, পনা । যেঘন: et\nFIER ইত্যাদি ৷                                J\noq প্রতিযোগিতায়লক পরীক্ষার eyes                an\n’     নিTO TE YS ও প্রত্যয় কোনচি? Jom i নি me ৫ 0 SOE   &\n&\nA EE]         NY + অক               লা\nA + শক            ny + TE              Ea\nকী\n",
+  "engineConfidence": 50,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 510,
+      "confidence": 50
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 31
+    },
+    {
+      "rotation": 270,
+      "bnChars": 49,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:20:53.619Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 292,
+  "text": "id\nMP my,\nক ঝালো দর! লখটিনবিশদযনী রা Kaho\n\n3. er              w Rafa\nগা. fri                      i               _               LY\nক নিচের কোন eS Rove (Hhfrgen? 6 সাক            TO Ry EN\n=              . pd   \\\nক     — rn ow কী! We RR Te ধন TA TOR a ay          LN\nEx              IR\n*.বুদ্ধিমরা\n৬ Fo লেন or a sy TE\nক. মধুর                       wm!\n35\nক     গু খুখ্বাচক বিশেষ্য? (WERE (লিল ফা দান ০০1)                 উজার\nক কিশোর             *্ তাক্পা\noa              us                 To\nক NF পর কোন প্রত্যয় যুক্ত কবে ভাববাচক বিশেষা বুঝায়? haan)\nক্.আান               + =\nগ.স্বান               মগ                    LT\n$ কোম্্লো বিশেষা পদের Tareas ba nl দিলি বর fa)\nFF মাত্র, ভালো মেঘ        Ff, টদটসে ফল , তকতকে মেঝে\n5. আমবা , তোমরা                ম. জ্ঞারৰ সাগন্ত, feet                  tm\n* নে ছচ্ছে. টুন BA ঘা ore alert\nক বিশেষণ                    ». বিশেষণের বিশেষণ\n1. Fewer বিশেষণ             মব.বিশেষয                                Cl\n¢ সিচের কোন ft বিশেষ্য! indi énপে\nক anf                   wae A\n® WA             wr.                  Led)\nক টালাক'- এর বিলেষা পদ কি? om Row od nw\nক চার              + set\nLN             . চাতুহী                   ww\nRet Ti wn sis a)\n3.              a5                   মাহ\n+    মা                _ঘব.পাচুর্ঘাতা\nএব কিশেষা পদ কি? gr sing বলা Some ko\n৯. কাবুলীগুষালা               1, oe                                 .\nn. red                    N Mok                             LJ ©\nbE atv of আছে এই বাক্যসুন্দর wie oe পদ?\nপাBow ক wd                   &\n\"সন্ধনাম                    খু বিশেষণ                     & sot\nFraps বিশেষণ      &\npe\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 410,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 29,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 42,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:13:33.436Z"
+}

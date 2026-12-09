@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 144,
+  "text": "Er AT Raa       |\nfd Thsগ্রামে agli iLdniyog.com               |    ra  \\\n+ TTI TET Sof are [তল WEEE              | ,-        \\\nউপ্যধি শাক ₹রেন।                                                  |        =       i\n* তিনি Foam: qfnwone F500 1100                 Nw, |\n«tn, শনি চ্ছুলেন TER ।                       Ix N; EN\n* বত? ৮এপ্রল, ১৯৯৭ সাল ।                                       2 } df\ncc | বাংলা Ry জবদাল       -                      !\nFAY | * নালত। তথা TTA 1১৮০৬ Wl TT বাম রবিতে            .\nTT _]+ফ্ললা ক্চ্ছে দপ্তর ফাস তত oe বইট vedabu wt |\nতেলে সস\nHI | ৭ সামা : এই এছুটি ডিনি TER থেকে এ আহার করে নেন\n + (Pa রহসা (ব্যস)                 + মুচিরাম গুড়ের জীবন্চমিত (ক্যস।\n+ বিবিধ এবদ্ধ                         + কৃষ্ণটনিত\n+ ফিজ্ঞান রহস্য                   * খত\nEE ES SE\n| * Rujmohon’s wife (১৯৩৫ We): দেবকের sxx Som Tuco i dg\n| * দুর্গেশ নন্দিনী (১৮৬৫ Sei: লেখকের sam বাংলা Sve - কলা শরতের\n| থয aes Som | peer শপের ্ব্থ ধুগ এধরনের 2,\n| + কপালফুস্ম ; বাংল সাহিতোৰ 907 বোয়ান্টিক, উপন্যান\n| FAR উইল (১৮৭৮) Hu ইপন্যাস Som flies rvs\nTAT |\nTAM | ow rom তায় প্রথ TR বিস্লেহণ্যুলক gy ।১:বাতিক)\n| + Rw (১৮৭০) mois Bret,\n| * কালমিংহ . Feohz উপলা» ,\n| ৭ য়ল্যমিনী (১১১৯): ren মতাল্ীর বাংলাদেশ ও করি ree Fee\n|   ews গঠিত -\n| $ তযা উন্দ্যাস : সীতার , দেবী চৌধুরাধী ও আনন্দমঠ\n| ¢ birr RET পটছুমিভায় FE STR eT SEE\n«SVR GT? trem ছুটে উঠেছে।\n* evar                                            arent\n| ক্যুগধ্যছুরীয়                         গত                            |\n১                            + ইরা\nবক সয়া প্রবন্ধ)                  ্                                     oF\ner (তাবু)           ঃ roy চট্েপাধাহ় রী\nRE (পরব)            IW নভেল ইসলাম          &\nঃ দান মুহম্মদ TR        5\noS\n&\noF\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 531,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 27,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 41,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:42:07.742Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 85,
+  "text": "MRL ewig\nবিপ্য্যযত চরিত্র, তাদের সন\n75 চান         ছু ae     | fw, aria\n:              | evr দন 2m ny\n| “oT ory Tes tages\nTi)    —\nwe           §% সলাগহ , orem, A ও | Term                 -\nJ 2 I\nPTT চত্বতী         প্রথম SAG gel           Cr\nIEE কালকেতু ।\n| Fle Yer wanfs\n| AAR ST . যুলনা\nভারতচন্দর       ___া দখুরপাচনন                   ow\nEa                 HAD                      dt\nদিয় কানাই... : নচ্দে চ্দও ময়া fem পা es Fn\nTr           Crm                  APTA ঘরের দুলাল | Sr\nফলপ্রসূ সিংহ                  mE _                                  TE প্যাচাৰ TSE\nFrey for                     তোযোব্যণ, Chi)                 Forde (নাটফ।\n—.               Sw, Em        AT FT {mney\nTm বসু             El          CT Rm fsb\n[ERE EY                ey (we\nমধুসূদল দন্ত         ৩৩পরসাদ হাহ _          বুড়ো স্থদিকেৰ WE F(A)\nলা                                 377s TEE                          fk id ITF)\nsr, from _                 TEC\nTow চট্টোপাধায় | semen নবতৃমাব        Fon (ST)\nfa a Pg Se: id                    FRE (Fe)\n_           Pe I a]                        উত্ল। উপল)\nফু                       wen (QT| ——\na Rn        Tw ছোট) _\nTE TIGA                   বদ্ধ CTA) —\nTEE চযোগাধ্যায়          resem                            দক্যা(উপলাস) .\nFlog, cor bE Ton [| SGT তং তত\nai আচল। - মাছিয়             ow (উপল পা\nসন fl fone fad | চরিত্রহীন SER ._ -_\npe __ _                শের দাবী । চপল]\nee —        ra 1]    )     S&S\na Lo oa\nশু লন         Ae (STIRS\n[ wr, ছোকণী          |         ‘  &\n[—                                    re\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 282,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 22,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 8,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:28:30.905Z"
+}

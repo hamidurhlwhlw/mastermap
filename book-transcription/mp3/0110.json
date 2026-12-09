@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 110,
+  "text": "Mp বারন ma,\nwafer gm আজ aE AST 077\nTU পেয়েছে QI 4 | = oome moe eo 4 WEN, gir\nআ এ নদীর পাশে মনা ET\nবর্ঘায় আঙ্ধ FA, বুঝি কাছে 1 তত তাজা গা গালে IY হা\n» এমন্যদি হত\nইচ্ছে Tord আমি হতাম\n\nSRE ঘদি হত, সুকুমার-\nw লোকে Fm দে পাকে ae কিলিয়ে?\n\nযুদ্ধ পাকিয়ে তোলে লেখাপড়৷ FETE | career TERS rv\na তআছািমধ্ et এাঘনের wl\n\nTd vd সেই সুর Ahem কি কৃমধুর\n\narn ছল প্রাণ, AG TT ener ree WTR, FREE\nআ। আদি ভে পাগল যে যা যে NE কাল\n\nকি থে এক Aro ছুটে ছাই QO মালে: mona van ern ers mee আযান HUH\nআ পরেন wma দিয়া বলি\n\na ছ্বীৰন ঘল woth দাও.\n\nতার 38 3 কোথাও কি জাছে?\n\nআপনার TG FY | mmm cme meme come TK, FI রয়\na ofge পারি নয কমি\n\nদা ক সদা A\n\nFTN সংকট সাদা ঢলে\n\nপাছে লোকে কিছু বলে ।--------১--.........., পাছে লোকে কিছু বলে. ছাই ছা\nআসলে Sf দামি WR মল an,\n\nATR আমি যেন ডাল ছে 6ল--:-.......... oo মদনমোহন SEP\nঘআ দরিতে চাচি লা আ্যাি সুন্দর ভুবমে' -.....___._-.......--------দবৌস্দনাথ ঠাক\nBIER গতি বিশ্বাস হারানো শাপ ...._............_._.._...ব্ীশ্দ্রগ ঠাক\nআ ফাসির মক ove om a জীবনের war বালি! অপক্ষে] পড়্ায়েছে সয়া, পির * o\n\nTY om eee\n\n-- wig ঠাকুর                                                &\n\n&\n",
+  "engineConfidence": 47,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 463,
+      "confidence": 47
+    },
+    {
+      "rotation": 90,
+      "bnChars": 49,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 20,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:34:15.825Z"
+}

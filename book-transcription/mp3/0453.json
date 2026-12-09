@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 453,
+  "text": "2 SE  ধচ |. কজঞ\n[=    Friel, SHAE (URE, TIT, মুখ. $5104, Wer], baz, 2m\nবিদিন বদ শলেচ , জময়ালয় (42a ( পারি), পারত (3m)           ”\nদেকম | wwe, দেব: সুর                        রাম\nWw. GW. a, Kal, Rael, ওগৰান, Eg\nw    Floor + Lip Fedad BLOT লাগ.Fm. AAT: 26, দেহ”\n.      ATES, HST, (Ihe TS, CT FRI ত্যাগ, wh —\n~    30 সমর, সংগ্রাম, বিগ্রহ, আহৰ _\nখু [ge আসি, বববাড়ি, wens .. .._.__    রা\nfifi প্রজ্িযোগিতাযুলক পরীক্ষার oer\nWP 57 Tide পন cower Sere\n» সনিতা                     T. 3x\nER)                   x. ffir                    ox\nক  'দ্যুলোক' পদেব 3 Seach reve op ব ওয়াল deo\nতত. am                    x eas\nণ পৃথিবী              সখ. প্যভাল                 উহ ৩\nOWT এব সাক শা নয় কোনটি? ie Re দিক Ny\n₹্সি               v5\n1, gin                . ji                  Lach\nTE     af 5, mre, স্রাহলাদ TY, == XN, fea, gon gee wr |\nইচ্ছা, _ mre Sy Ari Grr, wee apm, Te Stee dea __\nLL   To, Hem শেছ                ০ ১০০০ — শত\nEi Co আমন আই\nকু, RT NT নেই কোন্ীন ১ | এজ\nশ্যাত য় সি অসিন্দা নিত ১ ১ তা\nদোকান _ | বপদি, পসরহ, আপন পদ্য I —\nTET) দীন treo অভাব সরি ০\nসিল দা RP —\n—      oc Lin Effa        ৷             — — ছে\now The re ———\nED A —\nyo 1    শিনাশ WE তে, বন্দ va fave md, TWA eR\nসুন্দর    SAE মনোমর ' চরম নম্রeH. Te.\n—       TORE. মো. eaity, stirs, core    _————\nFa Pa de Ee শন | Ss\nDLR en adhe Sun, Tn, an, ARE TE LEE\nনি                            a,                          &\nলট\n&\nকী\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 330,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 28,
+      "confidence": 46
+    },
+    {
+      "rotation": 270,
+      "bnChars": 24,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:42:33.323Z"
+}

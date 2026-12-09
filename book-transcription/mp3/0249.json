@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 249,
+  "text": "আত \"কণা বাব\n4 WR oft wert অনি? AERঢাcom\nPEE             ER\n5              RR\n+  p=খনির SHOT ফোনটি ATHE হয়? OPER wr)       fom\n»3               w 4\nra   ne                  ema\n4    কোগজলি bref? EAGT সং ভল্দ Za py\n55m           TEaAY\nপ্পষ্কবত           REEL]              rey\nyw Tm ঘানি (ZI ৮ ফস লে TV WY মন মা ২\nক্ম              শ্্ঢ়\nগল               যর                  [লে\n4 ERs TET কোনটি? সা fi Fe রূপ sh\nLAR             v.50\n\"5,0            LR              রর ণ\nWH ও Juda সংক্ষিপ্ত রূপ :\nPR EN wire So বলা হয় Atfeg গর বা কার ।\nTAH AACE এসেও সামগুরণ Oe; হয 1 দ্বেয়ন:\nLET)        | ROWE)            Fm           উ-ফার [.)            BMY\ny\nYE) aww     এগার (0),    ও-কার বে] প্র (0)\nবুনন কোনো সংক্ষিপ্ত কপ ৰ কার' নেই ।\n ₹না ১ Tria সুক্ষ রূপকে FT ছয় 'কলা' ৷\nhai lUES JE Jy স্স্যল্স্য\nbasi Wi¥sa-m z,a=0%-223%+¢=2\nUA X4a=F স.্লু্দন\nহ্যা MR2ie=mzia=g\nNa py TtA-% F+2=7,6 Tr9=7T\n[oN  ki Ry y= 34-9499)\nhs ++ য। যেমন: : বাকা wa\nit?| ঘেষন : অশ্রু ।\naed QT হমণ, ডাতা।\niy, | (79; চর ।                                                 .\nহত)OTR : পর, নেত্র, পর্রিকা।                       &\ntay,. | যেদ্বন: que AE, বহি।                      &\n৭২২) ধ' TT, aad|                       &\nVoL, OEE, un                   ,   a\n| OR: ব্রদ্ধা, are                     8\nSl\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 279,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 68,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 38,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:05:27.332Z"
+}

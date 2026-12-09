@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 258,
+  "text": "২৬৪                a\nMP                   ~My\n+ কোন শক্ষচিৰ TR al cima\nby af                                 ¥ দেমনীয়                                           বা\nba    Ta   i                 1 fania\n+ had             1 fe                 More\nA wg বিধানের TEE rity rained                            ‘\nLL                    ও. আদ\nET)                    RM                           ore\nএ RE $ সমধিক দুটো wie দিনের নাম সন্ধি ।\nছ Ae উদেশা£\n১. ইত্তাযণে দহজ্ঞপ্রবণতা ।\n২, অসিত Td মম্পাদন\nn প্রক্বরতেদঃ                                 ট\nfs\nবংলা শাদ্দেব সন্ধি                    .            wow (Reg) oT TE\n}              ‘                      !                  N\noe                                             =                                                               .             Fd 3%\nবযন্তনসছি দ্বসেক্ষি         aah\nনিস ভ্রতিযোগিতামলক পরীক্ষার                      i\n$ OR WE খানি ৰা বর্ণের Fare বলে - (ess FT ER EARN\nLl                         ০\nদুটি বরণ en মিলনকে কি বলে? moe oe rs কেক drips\nmT om £50 vd re FS 7 জোরে RE\nরম                            o সকল                                          CEN\nগা. Twa                           paid                          i         তত   রী\n¢ Tha as seeAl সত চেখে নং ১4)          রী\n“on                  ধা                     o. oraz সুবিধ্য                                      gust\nগ.স্রেনাং fe                   ঘ. পড়ায় সুনিধা                         oF\n&\n",
+  "engineConfidence": 44,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 258,
+      "confidence": 44
+    },
+    {
+      "rotation": 90,
+      "bnChars": 28,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 9,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:07:28.043Z"
+}

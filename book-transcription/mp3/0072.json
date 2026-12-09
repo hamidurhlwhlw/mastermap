@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 72,
+  "text": "পাত wo TR\nod      কে মেন মম\nদক —\nবিচির প্রতিয্যেগিতাসূলক্ণ পরীক্ষার SHER\n4 'ছলিয়া' কবিতাটি কার রানা ? 1৫৫ তম বিসি.এসা\nERE ছ্নাসাল                ow Ar                                     :\nপ. TITHE দাহ           'ঘ fw গুণ                         উন্তর\n8 বিজি Se কাৰামহটের THUS! কে? পদ de আল Fo গ্স-২১/\nক. Tr ইনলাম              . Hue wal\n« Fog তীর                    u লাহানার ইজ্ায়।                    moa\n৬ wo om we কবিতাটি ফার ow: Kn on Tg ঘি বত an\nফ.দ্য়েদ শায়সু হক            x শামঙুর বাজান\nnam amy              IT WR SAI               Sa\n৬ সাজ্ত দর wah কোন কবির wn nae জাতে wg. MBE,\nক. AA TEA OS          © I TOT ওবায়দুছাহ\nx. ফেলাল চৌধুরী        «©. fir ওণ             Tov\n+ roma afirma Raw ফাব্যযছের কাব কে? RANE EW সম Ya;\n       ক নিজলেন্দু              € আল মাহমুদ\n+ Sw চৌধূরী                   ©. ew od                               কবর:\n$e কবিতাটি কয় লেখা মু TR)\nক মমাদ্েব সাহা             * Eos আাজ্দে\n«Fs on                গা. মোহাচ্ছদ of                     কত্তর;প\nক ক্ষর WOT দাদু কোন UH SAGE Ft wea rh sam কিয় aR mean]\nক. MER MS                    +o শালার Me\nশ SWEAT খাটে               . (WERT হাটে                            Tan\n++ জন্য আমায় Nw পাপ ভ্তিটি কার? লেঃ সরা mm হট নাহ খ্বয 7০:\nক. of oh                 A, ile নাসরিন\n®, \"TFS AE                =. কিয় Tom\n3. দাউদ TORR                                                                    Sasa\n®      paired fe আবেবি ও ফাসি শদ্দের arn কবেনঃ Re\nFord নন্ধরুল ইসলাম         Rg মনু\n\"gee শহীদুল           ম. STH শব সাহিলা বিশারদ         boo\n¢    an i পুর পরিমাগ আরবি এ WH or কেন? হিপ\nTF নকুল Nak         ১৬০৬৬\nSF, YT = ven                                     ©\nসা যোহিতুলাল TTT ও or cn Sam                            oF\nপ. আস্মূল fem সাছিত ববশ্চরদ ও $neey                                  oF\n9. #7 যশাবরঙ্ক হোসেন ও eran                                  om .\nক উলিশ mR er কাৰোর বচচনাতা কে? Ew PC         )\n3 TRE TAT              Tari pO\nপ. STEFF Fy                  x. rv                     5\n.          xT TO                Prk\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 553,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 21,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 46,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:25:30.945Z"
+}

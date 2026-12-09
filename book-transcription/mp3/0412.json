@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 412,
+  "text": "কষা শা ধক\nECCT]          বালান Ryu belpiyol) EHF শীত TF [দন\n| ঝাছনগুবি coun            7a                        বদ Ti\nAT আটিখানা | AE YA                    একক বলে দুই গন্ধ _ [9.5-%.-\n———         —_—                    a LF 7\nETT         কিছ afr শোনো        এক হাত লতা _ বলত ny\n[ren    he\na কপালে          fram মন্দ ভাগ্য               ওলি   লট\nহবে পাকা             'একালপকৃ        রি             এপোপাতান্ি _ _rim\nYr গুড়ি             i তড়ি                        এলেরেলে        nea a\nসবক বিশেষ               a           এসপাৰ CRE Fey _----\nEd        | We oisE 7           ওজন 377 দলা     TTT oe\n~            =                          EEE _atmey CC\noe বিশেষত্যরে দে কতা ERY        TLR wn\nউরস ম্যম | ave, dS owe!                    wr\nWAR পণ বৃধোর | একের 2a                           n\nhd                 অপরকে দায় had            T= ws ee     CARTE\nBm Pm             সামান্য MET        Er Lo Lh\nFa BE ee                [কয়ে en mT | জলোব ইন্টিত 1\nBo কে        ET         | eves        । wiwna ৷\n_\nচা মল আর\nচলল et\nছু কন মুত           A TRE দ্রব্য            কালন্দ্রা  ___ আদর সমর্থন |\nNTA                 প্রনাল                   ;         Er Ck বাস _ _ দ্য ধু _-।\nEr NY NR [কানন NR\nFF) কথা                  em _ |            কাচা ২৬              হেrE rT\nZoot টিটি         (anf om                কা ধানেছই। | তোরই  =\nডল পাকে     TC       দ্য়ো          রা রান Er-\nBTS এসে গুড়ে T° SER alter        For Am qa wa | আড় BARE\n|                    .                           J\n|\nfa           2081 দুর               ww me | TE\nen  - -                     \"| fs\nTE সা             wr              .\nওক TH মায়         একই TSE                  WATT                JEL\nছুডালো                                                     — — | আলবধাণ পা\nASE                               _                                                      =                       ass              >\nএক LT নরু | a9 fags |        ee আমা] ডি\n“ওক কন্ধর মানুষ     5 Neen AME       Cn re FT| ho ey\nএক চোখা.            rg                       wm ই[ad\nএক চিলে 7         এক WAT Bey          | For we লুনেব   Ea    তা\n[দ্র | উদ্দেশ্যাধল কবা        টপ\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 414,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 26,
+      "confidence": 29
+    },
+    {
+      "rotation": 270,
+      "bnChars": 27,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:39:01.892Z"
+}

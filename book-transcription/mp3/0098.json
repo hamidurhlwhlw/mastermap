@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 98,
+  "text": "on ar\n=WwWw.Daniyog.com\nre           HAT                  I\nRAM TE           CT rE\n22, ATR            we লেনে ik চস a ——\nকে পচ্ছে             ভব FL Wg\nrR            BY — a md ara          রা\n_লদাচাৰ দন           ১৮১৬.         জলা সা        লা\nEr             ov  TT mame চা                    -\nচা                rota         TEAL বায় ০            টা\nFEE বন্দ্যোপাধ্যায়\nTo             rT)              [oR gE I\nEr a | ১৮২২         od me\nEd               ১৮২৯           Beda zeman\nTete | ve coodwR\nwn যন্ধাকর         Sway           Tams oy      —\nLC      wm      ১৮৪৩        + Teno দত্ত               _\nরংপুর RAY             পে               arpa বায\nff mm               ১৮৫১                | fren? ig\nমাসিক প্রকার           ১৮৫৪            mim faz ও Ere শিকদার\nwT              ১৮৬১               es TET\nmr               ১৮৬৩          | কাঙাল ছরিণৰ        ্\nfa                EET rT           _\nos oT          ১৮৭৪          fin rome সোণে-              —\n|                                ১৮৭৭ mn ren                        রা\na]              ১৮৮১       | fron gen         -\nRohid                ১৮৮৯            শেষ ae রহিম               _\n=  A                   ১৯৯০                     চন্দ্র TEAS              রা\nব্য                    dr               he সাকুর              —__\nrw                  ২১৮৯২             om Tg রহিম             রা\n=                MM এ শে Sry iw             _\nfoi CR     ১৮৯৮                 মো: রওশন আলী                    বা\n|                     বক         মোজাম্মেল ছক         রাজ\n                      -১৯০১ _ ww pene           _\nতা              Wao _ সৈয়দ এমদাদ আলী\n৮.                     Nok                পা —\nwreat                                     — TY ফঙ্লূল af           _ তাত\nEo —— লসর সেন ও ayer feet\nজাল এসলাম                   ক oT মা                রানে\n—               od                    .                                লে!\nমাসিক rer                iyমাওলানা আ্কথম্যা _ _ __\nRIN pre         a —— ১১ Alfa             এ       N\n—_                                   i       ee\nদোসলেদ শর              hae ৫৮৫া— মেক ws fatea __এ ০৬\nজা শা পা em re            py\non CR\n৷\n&\n&\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 337,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 2,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 6,
+      "confidence": 50
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:31:32.542Z"
+}

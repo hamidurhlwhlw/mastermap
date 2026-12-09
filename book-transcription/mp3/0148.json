@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 148,
+  "text": "বস্তন্ন প্রতিযোগিতামূলক পরীক্ষার STITH\nনো      fry যশাৰরয হোসেনের আট না a\nক. AMEE পাড়;             ্ . rg                        তে\nwr                         TTR                                    ig\n*     ba er যোসেনেব Ree কোনটি? pion =i fama of\n১৯৪৪                    খ.১৮২০-\nbien     x vas ves     om,\n$ বাংলা ATE aw GER PRA সাহিতিিক কো [ge Gof ও my; wy\nSd re Frm od       i\nপ্লায় CTF                সব. ধাষ্জী TT ইসলাম\n: arn                      ©, রর WEEE হোসেন                      মে\n+ বাংলা সািভ্যের প্রথম মুসলিম পণযাসিকের নাছ কি? jes fan)\nলা. ETT হোদেন             সখ San হাসেন Fri\nof, Tre TEE GIFT, FE আহমদ                      . Tow: %\n$ বাংলা সাহিতোর প্রদম মুসলিম নাঢ্যকার কে? [Ege APT TR SOAR oy রম\nজগ wT a\nক. Tx যেপারবফ যোসেন        2 TF SEF Se\nগ. হাবুল pr                   ©. শওকত FT                         [ru\n& um সাহিত্যে প্রথম TTS নাটাক্কার রত ATR কোনটি? (৫ তা Rin mwa রা\nwi ow od!\nBE মোহিনী                   Tg তুমানী\nST                                      ছ. (ATEN GP                                      TH\n¢ মীর মন্যররক হোসেনের প্রথম এছ কোনটি? Jor wn cE অহা wy সবে করুণ ২৫৫\n₹. জনমনে দশ               ৭. TREE\n«TE                  ©. “em fg                        Jw t\n¢ TRIE TB TA WATE. RG HR WLR AWN FA ০১\nক. 7d চাকুর                2. THA মধুসূদন দত\nদ. Td TEE Tem           ©. 7 TREE TR                    উতর: ৎ\n₹ শর ems cow লিখিভ FRET Seem Ti কোনটি The নিট বদ রুমে লগ\nক. gas                   +, উদাঈ'ল Rr কনের কথ\nশপ স্ক্মিদার দর্পণ                  খ. বিষাদ সিদ্ধ                              [\n$  'অমিদার দর্পণ ফর লেখার ie ave erm, বাঁধন তমা of aves fon An বল eS\nEH G2) ETO Ht en ই ভিত এ SER মি Wo নিব (চন দিপা থে Foye বল 4\nক. WIRE মধুমুদন দত          ₹. £7 মশারফে হোসেন\nগ. জ্বলীম উদ্দিন                    tized                              yl\n’     মীর মশাররফ CIDR নাটক কোনটি? [op fs!\nv = তক             খ. বেহুলা গীতান্ডিসয়                     লং\nJE fry কার        :            ছ বৃদ্ণকুয়াকি                              rts  ’\nrho      TOT? ise nt মদদ Re fr 2 sho Gr সা সস বং\nTo                                 টং     .\nক. aT                     |                              <8         :\n৷                           খ. স্বীর মশাররফ হোসেন            রী\nশা. cam হক             খ ইসমাইল হোসেন তত   &    wo\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 607,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 39,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 11,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:42:53.988Z"
+}

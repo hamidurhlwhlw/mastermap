@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 510,
+  "text": "MP3                                                 ৫১৬                                              বাংল Ar\n- ১ ৭\n*    ‘Study Leave’ এর i ens\nক. Sm fie                    x\nদা. Freres                     © fw সংস্কার                          Boy v\nETE শব্ধ কোনটি Pu Ene wR দয ফান পয লাকি দন:\nফু. যেখালয়             ২ Fara\n. মচিব্যলহ               * ‘Tap                     Baw\n9 ‘Treasurer’ এব \"fiz. NERFrEAtns4\nক. অর্থভ্তারেন            a FYE\nসদ. (PTA                     U [TENTS                             Ba7 ©\n& Take (0 (osk’ কথাটির অথ হল- RRP TENE\nক. ঘশংসা বরা               স্ব FG করা\n*. ডিরদ্মার কৰা                  ঘ. ব্বিতাড়িড করা                        Ton\n₹$ ‘Time und again’ কথাটির অর্থ 0. রহ্ষটীনিন্নিদ্তবর্তদীগআীতি ০\nক TREN                    ৭. wy wm\n4. বারবার             Ndr                 Bn\n¢  ‘Lnstamped' এর বাংলা firey. ebipcfoly tin oo\n=. Afra                          a, slim\nwwf            S পেলাযোহরবিইীন             সয়না, ঘ\nvirile WF অর্থ FEM (কন্ট্রেলার Awe Brew: eee অধম\nEtro!\n=. শুরবষোচিত                      «. কাপৃরুষোচিত\no gea                এ উদ্দুত                     fom ক\nক \"৬৮1 50011 “Ta বাংলা অথ বি? ies sews কামে বর্চগদ গেটের অদ্য cond\nLL TT]\n3. om                     ৭. প্রচ্ছা\n«few                   ©, frm                            Tae: A\n৯    Fon Proper 7০00 গলার WR কোনটি বাংলা Wap wr) wy byes\nক. Europe               1 Spain\nল. United Sites          ঘ Japan                        ag:\n& )\nKS\nরর\n&\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 303,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 11,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 12,
+      "confidence": 45
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:46:49.881Z"
+}

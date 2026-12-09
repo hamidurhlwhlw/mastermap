@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 460,
+  "text": "[1                                 ৪৬১\n৮.\nTle\noft শব্দের অথ - heim,bdniyog.com                        :\nক.মাহ                         খ.খিনুক\noT                         ঘ. সুতোর Ta\nসিয়' sre অথ বি! চক afc ওহ ৬                       LO\nক. mE                 yer\nLE]                © wig\nTres শ্দটিৰ সঠিক od কোনটি: ep, i «ws ফুল ঘট lb পয   Bana\nত.স্যুকূ                          * তটস্থাং\nপ. অভ্র                    0 দুই T তাৰ afm Se\nTS অর্থ কোনটি? BREA Aon ©\nx A                        ফু শ্রুদের ge                         =\nশ. FER SHE                wT                            tar\n'সংয্যরক' শব্দের অর্থ কিঃ oR fom an Seal >ScmeE পদ oemsei bol, my\nHumber                               )\nক. fd                      স্ব. সংঘারকারট\nপ. ক ও সখ উভয়ই              ছু. alae\n৬. েচলটিইি নয্‌                                                              3\na শব্দের সঠিক অর্থ কোনটি? bem He SET OE ০ I a FR WRG eel ছা\nwhe Grin\n©» ¥ER                a EER\nLR                       T Fas                            Tm\nRr শব্দের ভ্র্য eee EEL ৮\n3. fr                         x, £21.\nএগ চ্দানিং                      vor                       Rac\nTR এর হৈশিষ্টা পূর্ণ we কি! ed হলে TE be Term 2 apa TH ছু রদ\nবং\nক্ক. সূদ্শা ঘর                  ছ. AEST                           র্‌\nপ. EAT                    rem                         =m\n রাখা ভাল\nPVR “৫০০১০ প্রতিশব্দ                 .  i\ntw         ie _ Mwfem\n\"a        Rd               1 TL\nload         ae         _ই শিক, জজ সপ\nci                ৷ মেলে\n:                FO ৮ ১ SRN টার\nকলা         mye                 Ra            - —f\n=               ~~ ৮,\nক\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 294,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 20,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 59,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:42:59.596Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 243,
+  "text": "ee ——A\npp               জে re.\nআলোর —- SIN চা চিট TI tm ve ০৬\n4    a ৪ কম ক্ষণ”                          “\n-              Nw\n. ডক             x af\n. or ow EYES ফর RB res করা om et ৬৮০ টি *\na»          . =\nTan                নন                 [পে\nদি  কা হজে TA রাখলে : নাও TA amt ক ওল্ড ক lg\nজ TW PRE সংল       TERE Tyre অন\n« wits নিেশক য় বাত      ৭ দ-রগুওাহ] an          fo\n§ TE RTE ET RB) a ৩৬৩ কল ফচ ড ও ie\nলি              «we\nxy             hihi                ur\n₹ wR SRG কমা শা ডাযার ইট CF কে eh wy কি মল 1৯9 met\nLi]\n“un               «ze\n1 eq             রত              ee\ny TRI দা\nwa Foe 4    w war\n\"             দে bw\nPoin wee 3 Tosi ow am com ৮ Tw -~ CORRE 4\nime              -—        তত স্পা\nক Wow সময় gn বির Bge পাকে এলে আ.ছে কি ধন জলে। gle wr dope পা\nthos)\nক Swe            « বিগত vewls\n৮১০৯১         we স্বরাজ            LK\nDTI ॥ সে কোনো STE 4 FF ২১ মনে শে rane পা\nওটি বক কংলয তামা লিখব রস: সর ক ক যয Aven জনা শাখা হয -\n- ui। Fg Wa ve amy (31D এবং ধারনা Gon ৪৯\na, WAREZ waded *« ১টি\n:   snug    . ¢¥\nLE    - ot\nFisue    লবণ\nভখদখন     লব্ধ\nmany    n of\nTim      a of\nLIEN     a\nYr a      - রর                  «\not - oN                &\nলট\n&\nকী\n",
+  "engineConfidence": 37,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 247,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 52,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 48,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:04:06.408Z"
+}

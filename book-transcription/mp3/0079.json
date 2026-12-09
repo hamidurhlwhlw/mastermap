@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 79,
+  "text": "—     ve\nভাট       দায়ে মম\nJ Dr সা\nTam Wo        4                rr\n৫ তে বলতাম দানব জল ০ মলা in TR rs omg\npee                     <r ws\n«wh সজল সপন       সব. জ্যির Tom                   ডক\nএয উপর সর্বপ্রথম FAH TET TDA ort fy             «\n¢     ple «mre চৌধুরী         PR EK Spa pois THE ong\nof, WA TER                     WN. মবালদেৰ Sen\n¢ বাংলাদেশের কাঘা আমন্দোলনড্ডিরিক BI ফোনটি! nia hve on রখ\nবদ যি Jens YI অগা আল অন ২:১০ RE ঈদ ভা gm ——\nজলামঃ Zt a TR Ta হো 2 হকিং                    বন্দ\na      A,\nস্রাষা আন্দোলন বিষয়ক ইণন্যাগ? td wenn\non                              A Rima — rR trl\nর্‌, EEE OTE                  0, WE সুর্যের aw                   Pa\nTER রায়হানের আরেক UIE উপল্যাদদটি iran হালা. Neen cv eve,\nশুনজলযপানি dedi                                       d\n= ‘03.99 YET               A, এগ” CEFR = ITER\nগ.ব্লটিশ ।ব:বেইী আন্দেলেন       «Coie লয়ে                   তে\n৬ nF OFT SET সম্পাদক কে ছিলেন? ea Ry vm fee\nwe,\nএকুশে UGA সংকলন LAE প্রথম সমপাদল করেন বে? টি বাং vw nd\nAape-aial\nক. হালা- TTF Ia       *, বেল্ম সৃষ্ষিয়া eam\nA. Jax FA                UNE TR                   [OR]\n9 TT EE RTA য়া? WEST AG Tae mw spe atus\nTn, দলললগ্ত্র                   wT\nগ. AMER. শন্দছবলী                 =. কবিতা Few                        Cdl\nক ft সবকার SEE A CHE TE I A TE HEEL\nক একুশে ফেব্রুয়ারী                ৭. পূর্ব FATT কাছা WAT PIT AE\nগা. একুশে ফেব্রুয়ারি আপন 9 EEE আন্দোলনের HEE       Lod\n4 'লরামার Bre Are TR একুশে CUR bE TTY কে! ছল we LE কক\nFAR TTR A jay’\nক Tram হাহ্যুদ              খ. সময় দাদ\nপ. আবদুল «fem               স্ব ভহাবদূলআঅলীয          Lh\n& “আমার Fre TE TT ২১ ফেবরয়ারী'র TWH কো KEE wl Rw\nকক, শমসুন রহমনে              খ Wo AEH\nগ হাসল Afi Team          ম. অদুৎ পাকার চৌধুরী                 ww      «\n&\n$5\nরী\n&\n&\npe\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 504,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 22,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 27,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:26:57.692Z"
+}

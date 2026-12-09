@@ -1,0 +1,4910 @@
+{
+  "taskFocus": "exam-preparation-app, not a job-circular directory",
+  "requestedBooks": [
+    {
+      "id": "mp3-bangla",
+      "file": "MP3 Bangla [boimate.com]_compressed.pdf",
+      "present": true,
+      "pageCount": 543,
+      "sha256": "543b9b90ed792ec63978d7d9795f5e4e44d6f8afc721bbb75d4533f6ec292d71",
+      "nativeExtractionCheckedPages": 543,
+      "fullyVerifiedPages": 0,
+      "pages": [
+        {
+          "pdfPage": 1,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 2,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 3,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "sample-run-unverified",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 4,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 5,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 6,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 7,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 8,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 9,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 10,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 11,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "sample-run-unverified",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 12,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 13,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 14,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 15,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 16,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 17,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 18,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 19,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 20,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 21,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 22,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 23,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 24,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 25,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 26,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 27,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 28,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 29,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 30,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 31,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 32,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 33,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 34,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 35,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 36,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 37,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 38,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 39,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 40,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 41,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 42,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 43,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 44,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 45,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 46,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 47,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 48,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 49,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 50,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 51,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 52,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 53,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 54,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 55,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 56,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 57,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 58,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 59,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 60,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 61,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 62,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 63,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 64,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 65,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 66,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 67,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 68,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 69,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 70,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 71,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 72,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 73,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 74,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 75,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 76,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 77,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 78,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 79,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 80,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 81,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 82,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 83,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 84,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 85,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 86,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 87,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 88,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 89,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 90,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 91,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 92,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 93,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 94,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 95,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 96,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 97,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 98,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 99,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 100,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 101,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 102,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 103,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 104,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 105,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 106,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 107,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 108,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 109,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 110,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 111,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 112,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 113,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 114,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 115,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 116,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 117,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 118,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 119,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 120,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 121,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 122,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 123,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 124,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 125,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 126,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 127,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 128,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 129,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 130,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 131,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 132,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 133,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 134,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 135,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 136,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 137,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 138,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 139,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 140,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 141,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 142,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 143,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 144,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 145,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 146,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 147,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 148,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 149,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 150,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 151,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 152,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 153,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 154,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 155,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 156,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 157,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 158,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 159,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 160,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 161,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 162,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 163,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 164,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 165,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 166,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 167,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 168,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 169,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 170,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 171,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 172,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 173,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 174,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 175,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 176,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 177,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 178,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 179,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 180,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 181,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 182,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 183,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 184,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 185,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 186,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 187,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 188,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 189,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 190,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 191,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 192,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 193,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 194,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 195,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 196,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 197,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 198,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 199,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 200,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 201,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 202,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 203,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 204,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 205,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 206,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 207,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 208,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 209,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 210,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 211,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 212,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 213,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 214,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 215,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 216,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 217,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 218,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 219,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 220,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 221,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 222,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 223,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 224,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 225,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 226,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 227,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 228,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 229,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 230,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 231,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 232,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 233,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 234,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 235,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 236,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 237,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 238,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 239,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 240,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 241,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 242,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 243,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 244,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 245,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 246,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 247,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 248,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 249,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 250,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 251,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 252,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 253,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 254,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 255,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 256,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 257,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 258,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 259,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 260,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 261,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 262,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 263,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 264,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 265,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 266,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 267,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 268,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 269,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 270,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 271,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 272,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 273,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 274,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 275,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 276,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 277,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 278,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 279,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 280,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 281,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 282,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 283,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 284,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 285,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 286,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 287,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 288,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 289,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 290,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 291,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 292,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 293,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 294,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 295,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 296,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 297,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 298,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 299,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 300,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 301,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 302,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 303,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 304,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 305,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 306,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 307,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 308,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 309,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 310,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 311,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 312,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 313,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 314,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 315,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 316,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 317,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 318,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 319,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 320,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 321,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 322,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 323,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 324,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 325,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 326,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 327,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 328,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 329,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 330,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 331,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 332,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 333,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 334,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 335,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 336,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 337,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 338,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 339,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 340,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 341,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 342,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 343,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 344,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 345,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 346,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 347,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 348,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 349,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 350,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 351,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 352,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 353,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 354,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 355,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 356,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 357,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 358,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 359,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 360,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 361,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 362,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 363,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 364,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 365,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 366,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 367,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 368,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 369,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 370,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 371,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 372,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 373,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 374,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 375,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 376,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 377,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 378,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 379,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 380,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 381,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 382,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 383,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 384,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 385,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 386,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 387,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 388,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 389,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 390,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 391,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 392,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 393,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 394,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 395,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 396,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 397,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 398,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 399,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 400,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 401,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 402,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 403,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 404,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 405,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 406,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 407,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 408,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 409,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 410,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 411,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 412,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 413,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 414,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 415,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 416,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 417,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 418,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 419,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 420,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 421,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 422,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 423,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 424,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 425,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 426,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 427,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 428,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 429,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 430,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 431,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 432,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 433,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 434,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 435,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 436,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 437,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 438,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 439,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 440,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 441,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 442,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 443,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 444,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 445,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 446,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 447,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 448,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 449,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 450,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 451,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 452,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 453,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 454,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 455,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 456,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 457,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 458,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 459,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 460,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 461,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 462,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 463,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 464,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 465,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 466,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 467,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 468,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 469,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 470,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 471,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 472,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 473,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 474,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 475,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 476,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 477,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 478,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 479,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 480,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 481,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 482,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 483,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 484,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 485,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 486,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 487,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 488,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 489,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 490,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 491,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 492,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 493,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 494,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 495,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 496,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 497,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 498,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 499,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 500,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 501,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 502,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 503,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 504,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 505,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 506,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 507,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 508,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 509,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 510,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 511,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 512,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 513,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 514,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 515,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 516,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 517,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 518,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 519,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 520,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 521,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 522,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 523,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 524,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 525,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 526,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 527,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 528,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 529,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 530,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 531,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 532,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 533,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 534,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 535,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 536,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 537,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 538,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 539,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 540,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 541,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 542,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        },
+        {
+          "pdfPage": 543,
+          "nativeTextChars": 46,
+          "bengaliTextChars": 0,
+          "extractionStatus": "no-bengali-text-layer",
+          "ocrStatus": "not-run",
+          "humanReviewStatus": "not-complete",
+          "examCitationsApproved": false
+        }
+      ]
+    },
+    {
+      "id": "shekor-bangla-prashnapath",
+      "file": "শীকর_বাংলা_প্রশ্নপাঠ_compressed.pdf",
+      "present": false,
+      "status": "Attachment name supplied, but no corresponding file exists in uploads; reupload required."
+    }
+  ],
+  "coverageRule": "Original-page access, extracted text, corrected text, structured facts and verified exam appearances must have separate coverage measures. Including a PDF does not count as reading or verifying every line."
+}

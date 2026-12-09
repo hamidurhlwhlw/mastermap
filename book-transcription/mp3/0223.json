@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 223,
+  "text": "ww        = Ra fr\n+   ac he SIAR FLT A ders copie\nime            T.A0%3 ap)\n[]ল EH A     os i               a.\nar নাটকটির FT কের        Rd      এষ, সহ            a\n২ ৮৬১ RH TR fm BW চল মন ণক্ণ,        টন: মধ গন oe\nNITIES           CGE nrg\n4 11113513111        11147 NET)                  নল\nএই সরব দিন TA লাইকের রচয়িতা কে? 165 দায়ে doe আনে Dw ফী চার of\nM  কক QUA আহমেদ          সব Tm প্র\nগ AT STE              'ঘ. সনদ দৃল es foes              wm.\n+ ™ IA লাটকটি কে TEA করেন? চান নিল Rae oh ws end Som a\nPri\nড় চ:111 40006         © CRITE\n[RC KEIRA               TREE       .            ড়যরক\n$m ইঈণন্যাসের ACE কো (WE মস ares!\n[PTR শুহয়েদ             স্ব. APE Far\nগা. দেলিনা ছোসেন                  সয. য়ে TE                        ছক\n+ FS নরকে' কাব লেখা উপন্যাস! re রম আট : চলল ছলে few)\nFFT              ২ FETT\nnF অচয়েদ                NTE TEES ইসলাম               LT\n+ 'এলেবেলে বইটি WE লেবাঁহ পুল FEST ART :০৭।\nক. লক                         ক. FIR Ewe\nগ. Bann                      ঘ.দ্য্যাবর                             ডুরুব\n$e ক্রনাটি কায়ঃ (বেত fay\nTR আহমেদ               . TRIE FONT\nগা. নৃদ্ধানের বু                  স্ব. সেলিন' (OO                  we ক\n&\n5\nKi\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 284,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 22,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 9,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:00:02.707Z"
+}

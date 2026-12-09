@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 334,
+  "text": "                                            ৩8৪০\n|                           ১১. 'শাপাতা' শব্দের 'লা' উপসরটি বাংলা ভাষায় এসে. পন _                     :\n|                          ক. আরবি ভাষা থেকে          খ. ফরাসি ভ|        -/Toye ই                     £\nযা থেকে TVR, hy                      8\nগ. হিন্দি ভাষা থেকে              ঘ. উর্দু ভাষা থেকে                   oy                      হু\n                    INT : আরবি উপসর্গ হচ্ছে- আম, বাজে, গর, লা. থাস, খয়ের । of                                     E\n|                             ১২. 'অবসূল্যায়ন' ও 'অবদান' শব্দ দুটিতে 'অব' ot তি ‘a a \\                      5\n:                              ঠিক? [১৬তম বিসিএস]                                   সম্পর্কে ক্স\n                                  ক. শব্দ দুটিতে উপসর্গটি মোটামুটি একই অর্থে ব্যবহৃত                  সঃ\nখ. শব্দ দুটিতে উপসর্গটি একই অর্থে ব্যবহৃত হয়েছে       য়ে\nগ. দুইটি শব্দের উপসর্গাটির অর্থ আপাত বিচারে ভিন্ন হইলেও\nঘ. শব্দ দুটিতে উপসর্গাটর অর্থ দুই রকম                               ST এক)\nIT : অব তৎসম উপসর্গ | 'অবমূল্যায়ন' শব্দে অব নেতিবাচক\nSI শব্দের অব ইতিবাচক অর্থে ব্যবহৃত হয়েছে।       অর্ধ ব্যবহৃত ফটN\n১৩. 'অচিন' শব্দের 'অ' উপসর্গাট কোনঅর্থে ব্যবহৃত হয়েছে?/\nSY\nক. নেতিবাচক                  খ. বিয়োগান্তক                য় বিসিএস\nগ. নঞর্থক            ক নি  ঘ. অজানা                              টড\nব্যাব্যা : 'জ' বাংলা উপসর্গ ৷ অর্থ- নিন্দিত (অকেজো, অচেনা, অপয়া;                  1\nঅথৈ), ত্রযাগত (অঝোর, অঝোরে) |                                        9, অভাব (অচিন, ey\n১৪. অপমান শদ্দের 'অপ' শব্দটি কোন অর্থে ব্যবহৃত হয়েছে? [১৫তম বিসিএস]\nক. নিখুত           খ. নিকৃষ্ট\nগ. বিপরীত                          ঘ. অভাব                                     [To\nব্যাখ্যা : 'অপ' সংস্কৃত Bond) বিপরীত (অপমান,  অপকার, অপচয়, অপবাদ), Er\n(PIES, অপকর্ম, অপসৃষ্টি, অপযশ), বিকৃত (অপমৃত্যু) অর্থে বাবহৃত হয়।\n১৫ কোল শাক্ধ Frei Porm সা eee rem      চা\n",
+  "engineConfidence": 71,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 12,
+      "confidence": 33
+    },
+    {
+      "rotation": 90,
+      "bnChars": 216,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 781,
+      "confidence": 71
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:13:58.271Z"
+}

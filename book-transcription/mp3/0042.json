@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 42,
+  "text": "[13\n3                                           ন্‌\n1 আশে                                       আিিতিসশ্িচঘ্রা বলটি গণ al\nwan কলেজে ফত সালের wl       রম\nঙ of   vo 316        “ne জুন             Tomy\nক ১৮১৬.                ৪\nRL লো রক co দল তল দন fer\nry      wit SAT hpi ৯৮:০১ খল শদ গস\nwy৮        Es                         Ba\nERTS                    Ed                     )\n৭ ১৮০৫২ লালে              aof om TE HR ETE ৭\nN    যেন দুইজন ফোর GE কলেকেন। . SY coi ওস্বামমোছন বায়\n» বেতার ফেঠ ও সত ৩৫     wana » গঙ্গানিদ্যের =r      Ey\n+ p= cP)A কথতেন: সি নে মনত HR 0!        .\n২ কো ST ফলেছে TENT wp 70\nক. TIT                « সদনমোহন তর্কালঙার                 mx\n৭ Tops fre          :        leg oven নট মল oc Eee\ncrt en কলে শংল বিজগের Fee ন              1\n>   PE LT            hai                              [0\npee         Rn বু                    নাFY\nPO iba Lie)       ow ——                EN |\nবিদালঙ্কার          ন.র্মরাহ\npi id                     «ag oT                hah |\n& ফোনটি সঠিকা কন deer Reddo      wn               1\n২. worn - বিতোপদেশ XR বসু - প্রবোধ wag Bud\nRE A Rm\n+ দলিকাতা efor উদ্যোগে বালো IER                                 1\nLL       ——-                                Ll\nFoam. CN ১৯৩০ সালে\nRATE 4 ১৯৩৬ লাগে                LL\nTom Arse Fame ce পিক্ষা প্রতিষ্ঠানের efi ঝিশেষ ভরুতুপূণ oid মাধ্য w\nIHW প্রতিষ্ঠিত Tr Fay SEs A rae মার্যমে কলকাড়ার Sd\nRUHR MTT WT শিক্ষা ete rd ছযোগ লাভ ভরে । হেনরি শুই Fafa Reig\nচিলেন tes কালেছেন৷ শিক্ষণ ' fsxfia “ow fen “wifes ছোক, নাস্তিকতা কে, কোন\nfelon পূণ থেকে ow না তবা; fons 4 কচির. | ডিবোচ্দিওব Bom To লেখণ'4\nপার্বচিত ১৯৩১ সাচগে রয়: Asom শ্রকাশা Irgreren কব Tv |ডিবোজতএর STR অনুর\nTurns €ডপোরী ব্য ক্ষুধায় Yow স্াবচিত্তকে wo কয্যছিলেন। ছাত fo\nwd Yow FETA, Ris Troi ব্রড প্রবল et এবং ধরীয় গোড়ামীর aid\nFETE | নিবি দংবাদপও পরিচালনায় পুস্তিকা ware, শিক্ষা বিজ্যে. দি\nআলোচনা TEAL ও ITER wR wen Foca TENGE. =   N\nFETE, SRT OI drm sham vi, sri শি, TS\nIronia প্রদুগ TER) fs ৫ ThE Be মাসী en করেছিলেন                 তা\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 606,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 32,
+      "confidence": 32
+    },
+    {
+      "rotation": 270,
+      "bnChars": 16,
+      "confidence": 29
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:20:06.835Z"
+}

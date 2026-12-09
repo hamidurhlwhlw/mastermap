@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 242,
+  "text": "| [55           Wo\nশীকর বাংলা\nএকটি oT চলাচ্চিত    hay                                                                 ©\nত একটি থা             দন\n২৪৬          op জর রায়ান পরিচাশিত RUSE টং                                                                           2\ned ছেরে -          fered উমা দত           কালীন ও                                                                                     5\nor EF পরলে fF পায়        তুলে ধরা ll ছবিটিতে Sew,                                                                                            3\n১১৭৮ সালে গানকে ry BY দে ear, SOAR OT, আম্যয়ার gi OW                                                                                            €\nচলত NAS i, খাদ আতিতিত জন নেয়ে ও এক পে             it                                                                                               £\npi তে জে সাদগ' গতিন 'িনজন মেয়ে SE CTT FRY | কির nc                                                                                                 8\nEET নিক করা হয়েছিল                   Teed,\na0 চাড়া pidom 'দীবণ HE a                                              *                                                                                                                           <\nPd aki     বি পরের OE গানটির রচটিতা কে? [৩৮তম বিসিএস                                                                                                 চু\n২. আমার ঘরের যা               খ. হাসন রালা                                                                                                                                                     2\na. লাদন শাহ                © রাধারমণ দত                       I.                                                                                                £\n1 ore বানাই   ধরে বাংল সাধক: বাট গানের গীতিক্যর, সুরকার ও ₹*                                                                                  5\n১ ললন শই হিলি FEEL      রি pT TA                   To,                                                                       3\npba rr বলা হয়। তরি তাত ক্র\nTE re মের চাষি পরের হাত\n/ সা ছরযালাচকে বিরাজ করে\nva তির অরিন পাদি\nবাড়ির কাছে অনশিনার\n/ সবলোকে কয় পালন fy জাত ACHE\n/ সময় গেলে সাধন হবে না\n৬. \"প্রাণের TA রে বুড়ি হইলাম ভোর কারণে 1\". mAs AEF কে! [সে\nবিসিএস!\n=, wiz ye করিম           খ. শেখ ওয়াহিদ\no am                  wT বয়াতি                       Lal\noer reve কব রে fe হইলাম CO aT গানটির গীতিকার শেখ ওল ¢\nবানের বনশ্রী sowed যুক্ত Gury ENP সুফ়িয়ার আসল AT টুন হালদার ' ইস\nwR পর টুনি হালদা থেকে লাম হয় সুফিয়া খাতুন PEAT একাডেমির ES 1\nBR ako Ew উপাধি প্রদান করেন।\n&. গাড়ি চলে না, চলে না, চলে নাবে....... গানের গীতিকার কে? (৩১তম RAH\nক. সন্জীব চৌধুরী                 খ. বায REA\nবায ও ei        ম. দাশরখি বায়                  উত্তর:\nrr wombs শির ও FHT সংগঠক, বাউল সদাই শাহ্‌ আবদুল করিম ১১১১ A\n০০০ফেলার লিল So Ten ary tet pet\nরন। ১২ সেন্টেবটSd re কবিরাল den Fem সাথে THT TE\nতায় SATE.   Rs যৃরাবরণ করেন।\nপ বলে ছা ly fore\nগাইছে, পিরিতি শিবাইছে ..\nআগে কি সুন্দর দিন rem,\nপাড়ি চলে লা, চলে ল্য, চলে মারে,\nদ কোন Gul নাও কনক  লা!\n/ বস বাডাসে ren\n<nকুজ সাহার দো!       it\n4\n",
+  "engineConfidence": 52,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 29,
+      "confidence": 34
+    },
+    {
+      "rotation": 90,
+      "bnChars": 298,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 840,
+      "confidence": 52
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:55:50.646Z"
+}

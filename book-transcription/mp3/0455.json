@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 455,
+  "text": "Wr\nPE            ITE\nree _. Ee     www. bd   Form_  | an .        1\nক  সোক        পার | দ্ব' |\nবদ _ | অমর           Hm [fm\nwn                pi js 2       পরাকিত\n৮ চালালে me\nসা     Few               প্রকার\nES — — Wa        Tm\nis   i __          a)\naw         — অপংকার                                     চা                    a\nEh     আনিস   IT     Lic]        i\nohm       গণ বন মুন\nSom  চুক Tom |    Ed    নর\npn পদ Tew\nCL PU RL SE ল্য পপ\nমাচ     w [লাম\nকে    স্\nবদির     Tame _ _ পি        =\nCa pa না যে\nমা - bp    —— Ta\n=      = — te     =\nre     Shee TT   =\nসত Toman       we\nগম _ এছম £.      তন\n1:     চেন স্লো\nচপ    দল. —— lem  wr\nমে লা ঢা for\nআমন সপ —— ff Ewe wo\nরে   জা ৪১৭   রাজা   worn (এ   এ এ.\nEl\nfe for rar\n৬ are omen SHE me এগ\n°ns            + (ER              Tew ল\nwks পাদ ir if Are WRTFog rw i\nLI ide         .\nsa.               o                    va প\nকী\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 144,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 5,
+      "confidence": 47
+    },
+    {
+      "rotation": 270,
+      "bnChars": 17,
+      "confidence": 52
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:42:39.332Z"
+}

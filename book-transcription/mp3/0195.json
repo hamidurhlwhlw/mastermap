@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 195,
+  "text": "MW ঁঁ  203                             Arar\nবিদেশে' বইটির ATG      মানেনা\n4 TAT              707 EE Re 7 em ha\nক. ga চৌধুরী                    3. Zz Taam py    rT\no TT TD            সহ. বর্ন Wan am\nক roves আলীর দেশ বিদেশে' বইটির ফোন ree             জগ\npr PEE] To হয মন চা!) যার ডা          ?\nyl                         *. TIER                   wr\nA, (FEA                     9. কাবুল\nনন UEP TERT OTHE কে: খিসপ্ট ও Hore হযন সন — যম\ni      £          RS dahlia du]\nNEY FT BR রচলা? SR হয পচ শাদ ২%% ৫৫ RoR Rite=\n2, STZ দেন                 a                     oT\n« BTW EEN TF            x icy ®\n- সময যত                     my\n[]   Fora ol: TET রচনা? 13 PR ATR pe ener bs\n.       বালি                   সব. হারে বছে dw\n. চোখের বালি WEE\n4 RET গ্লুটি কে লিখেছেনঃ গে কও ডং যায নয  !                    =e\nফ. WES GATE      JE\nA Dw qo ভাল Bl\nVc at সৈয়দ মুজ্ততবা আলীর রচন ma                 a\nya                              রচনা TU. FTIR ASD Ten 0)\nth                  বৰ. তুকবাহ্বানা\nগ. অবিশ্বাস।                  এ. পাছে প্রবাসে                   Ta ©\n+   ১৬৬৭ ta TERR AOR TREE\nThe TATA? [2% TIPE আনে 3% HoT)\nগ hm লোহিত         খ নায় রেসেছি কোমল vw\n০           দ্ব এইসব দিন বাড়ি               mar\nNad Te ও  'এইসব দিন Af’ ware সৈয়দ TT 3 ও TE TEE\n&°\n&\nNH\nKS\nকী\n2১\n&\n5\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 288,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 15,
+      "confidence": 32
+    },
+    {
+      "rotation": 270,
+      "bnChars": 27,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:53:54.041Z"
+}

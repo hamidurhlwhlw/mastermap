@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 433,
+  "text": "1\n৪৩৯\nWr Www.bdniyog তো সালা বাদমণ\nPm ৩ -- |      সেচ ৷ ৷\nপানে Pig          “Git তম         ™\nতক         | i ২ং               I pla       i ye Big        -\naT                      ha                              রত\nনব LR    Gk Toy\nনল      |Tiga থা            পাকা Af      lew\noy\n|Ter             ESE         Tre\n[| coments তর\nনদ     . _ | উদার               বড় ঘর         | FER\nLe]      | Cl           way গর্ব তরে কল\nRaq প্রতিফোগ ততাযুলক পরীক্ষার ২প্রোতর\n+ ? বিলের কোন eft রোগ অর্থে বাবছত হয়েছে? 9 Ee GF গছ ৬\n3 মাথ ব্যথা                 + TH ঘায়াল\nগ. মামা যয                  ঘ ma দ্যা                      Lyi\n+ \"গুম মা সেদিন A গিয়েছিলে?”- এসানে 'না' বেন অর্থে AT STI দ্প্ন\n৬৭\nল.্স্সেরে                      *. Fron\n. Fa                        © Fra                            Fw\n+ oar ব্যাপারে তোমার কোন হাত AE এখানে 'হাত' কি ad Wa ষয়েছে? kw পয\nযর ফর!\nMAM                               C1\nPRED                               5. Sows                               sm\naL EPR থেকে এলেছছে ফল লস খপ\nদ্য             খামু                চরে\n+                                 NT                              wt\n'ভালে ভালে কুসূম ভাৰ' এখানে 'ভার কোন অর্থ a করেছো গা Sod পণ শ\nPO RH a,\n= rar\n.      \"a                            TLR                                   ow\nনিচের কোৰ শব্দটি 'দক্ষ' ert ব্যবস্তত্র eevee Sm ak\n. পালা are বেতে ff        «. cuit; wee il fy\n| WE CRE খাদ wr      nye বং am Su তং\n\"        c        কেনা মম.                anf লক er লি\nTU Bi TEE অথ--বিলডন পাকে gre Ame কমা $m\nA ভন তিস্‌ a: স rm on cy ld ৮ দাদি সে পার               Ss\npv                          Aid                           —\n¢ Tm                     8, qr          tow না            &\nRET 15. এব সঠিফ অর্থ cory ph ime খেল চলন                            &\nক. নিকট জন                সখ পরমা                     Pons\nhi:                      wc x                       >\nK\nকী\n",
+  "engineConfidence": 44,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 424,
+      "confidence": 44
+    },
+    {
+      "rotation": 90,
+      "bnChars": 23,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 19,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:40:55.945Z"
+}

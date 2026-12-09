@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 394,
+  "text": "Tg,\n[]     ইতিহাস বিষয়ে ig Ly sy qr\nLT             WTR) TE am sew Lr\n3 Smeg                          TE &\nপ. eo              1. এতিহাসিক\n¢ Maবা লেট কর, তাকে 0 oy     Fars\nক ব্যাকরণ লেখক                + Artin          v\nপ. faa                            দ্র, ATER gay                            Tq\n$ যিনি ভালো ব্যাকরণ ঝানেন-এক কথায় কি হয়? Rw AOR A ohm\nক. বাকযণ বিশেষদ্ঞ           T ব্যাকরণবিদ\nগ, বৈয়াকরণ                           গ, বৈয়াকরণিক                                Baw v\n¢ যান স্কৃতিশান্ত জানেন, তাকে এক কথায় qm. লিমা eR\nনা                           বলির!\nভ ra                  9 ay                         kT]\n“এমা ৭২ ০... জজ |\nরা       A            - o_o.\nSeed SER © a om hen\ny থে উপকারীর উপকার সকার ফবে -i\nক. AF                    ম্অবুতর্থ                         hank\nগতর         - NSE নপক rR al\ny       wri           wa           A, Tym\nকু. ব্যান                  সব. অপকারী _                       Fm\not FX  উপকার ETE করে না A - ITER\nBE রাত                     A STE\npee                      ঘ. corey নয়                          ডগ\na FE\nলে সা   | চু            পের\nবত ৪৪, ০০: _ | নিক কা ক          ক মস মে ৷ে।\nর্‌সে T= Fi eres iw আনন   নি\n        ক এব কথায় TO TAA bya Fre FT « রতন গ্রাস কল 163)\n& সাগর শেপ কেক AR ১\nযার A                          faces                                 amd\na, hw                         a, erm                                      রী\nগা re এক কথায় কি বলে. el weve mo                         তা\nA                      wn freq                           Fm\ny ad                           য বর                                =\nnfo                                                             «©\n5\n",
+  "engineConfidence": 44,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 336,
+      "confidence": 44
+    },
+    {
+      "rotation": 90,
+      "bnChars": 29,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 15,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:37:27.652Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 132,
+  "text": "পাও ১ ০ ov Wy,\n$m উইলিয়াম কেবির AREA com\nক af                   PRL\n> [wm                  uv INTER  টন                     প্লে .\nক স্ষথোপকথন' Tf কায় রচনা! ER, eof সং 4 FET, 3 og বি ‘\na cis Ty See লাকি বৰ; TORRY a কপ wt eared ১০১১\n©. yan fama          সখ. Erm তোবি\nস. ও ITA TE         ঘ. sm ফর্মকার        রা         Fm.\n& বাংলা Im YS প্রথম গ্রচবর নাম নির্দেশ জরুন? LH FIRE See\nঝ বাধ ্রতাপ্যদিতা B52       © mT EEE\now Sfaye                ছ. WAT                    [Su\n৬ জন ই ১০৫৭ দিষ্ঠ(ছ aa a oh va                              রাতে শে\n০ [5 pw থে TFT meee 40 SET Wie\n* তিনি SRE 1A SUT MA 008 (TA                          ॥\n+ ভিন বেটি সাহেবের মুফি হিসানে ST a\n০ Jolie SITE\nAR ETE অবনান\nEa         * Dar পতাপাদিত্য চরিত্র © S70) সালে এইটি Ake ow The wo. Td\n:             an Terre Yee day GEE oF DTT প্রথম Sashes\n| » লিপিয়ালা : mem বাং পতসহিতা ॥\nবিভিন্ন প্রতিযোগিতামূলক পরীক্ষার প্রশ্নোত্যর\n$₹ CoD বামর বসুর লেখা? .স:44 on রত? দুদ ব্য ART pi\n=. FE                     +. Trem\nLA                 © =e                          on\n৩ Ayn লেখা নসাক্ষরে মুদ্রিত প্রথম মৌলিক এছু কোনটি? Su co iS w 20\nক. ftir                  + Tom ES রাজা ales\n1. Tene                স্ব. বাজ erie চারে               ETI\nও Tam রচিত বাংলা সাহিত্যের যথম যুত্তিত TOR নাম কি? ধা ve FR\n©. হিতোপদেশ                2. erm\nএ Eegmm                ©. Ver গ্তাপাদিতা চরিত               BS\n৫ TH TE a বলা হব. ro গা গর\nক Amon              ₹.চ্ীচরণ ge\nগ. মুর্যাঞ্জয [queer           ₹. গোল্কনাথ on                      ot\n&\nrod\nS$\nরণ\n&\n&\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 440,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 31,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:39:13.518Z"
+}

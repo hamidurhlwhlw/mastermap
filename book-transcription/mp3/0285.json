@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 285,
+  "text": "আতশট কপ নানা\nZw ন্যাকাত\narth খোকে TE TH\n+ oo             SER don\nPR]       রত   ঘ fro\nor কোন STH লে       হয়? Ray\ntof              «Tih\nৰ.+1                        =) phate\nyar কোন লে                 -\nগর  অনশন  পোপ শখ? দিপা divas                     FR\n+ art                            রখ wih\n4 fm rds rf “ন্দ। Rep no\nmer              ,       wes                                ty\n1 ষাপিদা              —\npda                     Te\n§ পর্ত্গজ OTe থেকে নিয়োক্ত একা\nটি শব্দ বাংল Sem                       ৮০\nকু.                                     -         রং\n রা                        phi         rT কর wer bie\n₹ '্রাবনস' এবং চাবি           or\nayy mw শা দুটি বাংল্ ভাজ ET করেছে he          জমা\nN  rad ভাষা হতে। ও\nLL.     BATE ভা হে                 হজ\nbehirad            panad          )\ny >                          a. ffs\nip| 'আলকাতৰা . (ATR A চাহি এট ree            jad\nir                         ote             £3 ডা (WE ওসেছে।'\nLL কেন ভাম।          haar          oy\n7    থে\n]=              ক আগত ৰা foনেম খাদ pre 4, ০০ তিজ নল)\n৭ সাবান এক              Vd\niy সে Heh fron শী এ                                 মগ\n, Lew                     1.\n_—            x ICN\nbypil      EE afew ww AR Cw lel             ha\nN    নদে                        ব.্ভদ্ধর\nhla এ. Io eit           টা\nগত                           hay\nক pis ay শন্দ। res wn ERA\n\"af              1 wal                  .\nLR                =\"\noF i\npe\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 237,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 45,
+      "confidence": 46
+    },
+    {
+      "rotation": 270,
+      "bnChars": 39,
+      "confidence": 43
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:11:58.206Z"
+}

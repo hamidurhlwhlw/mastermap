@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 467,
+  "text": "05» SE — লজ\nএপার\nপো     ছা     I=       re\n|kl1              wi OO ০\n       i        ১৮]    | ta\nকা ঢা নী ০\nনা        টিয়টিয    হালে\n    1S  .\ntn    = - ]       1 TT     pn\ni    -       Bw    A     -        _\nআরা ০০.         তে    vom      -\nad         pei (AA          নি            শী\nx        fri           i               —\n= Ee ক\nTa       a\n—৷ লে রর   কষ ওত\nFT    Lee    Ey —\nwl    mee মম রর\nmes       :      Tr\nEa চে\nww re MTT ——\nTaz      Ed         J   >\nটে   it                 ¢            | nds, দাবা\noul       3m ——\nনা __ আআ নদ T\nসা কপ সা\nএ    = a a\n\"qm     EG       =      যী _ _._ EsJ\nmo SS TIRE      Im ৭\nহর [a\nmwa sian ey [SL —\nGe      Tu Ame ——\nমেলা তা পারিনা\nh        কাজ!     পা      বু\n। নে            এ,             po             B\nFama ~~ iE           রর\n=       ry         o_oELon\nতিল মল,      Fema\nচা | লে         am _. ১\nEi রা\nole ETT\nঅন্য 7০          ge len TTT\nny -   -  .\nEES a    Noo                8\n&\n&\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 125,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 59,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 52,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:43:35.371Z"
+}

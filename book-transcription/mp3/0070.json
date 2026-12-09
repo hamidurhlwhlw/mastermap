@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 70,
+  "text": "a... - বিশ্যাত mel ক     oo    -\nmw Ar Tha Sid ও On SE TRA HRI 3,\nফোক লাল wren in Hen De 80                   ১\n.              Ee Tr ech uk * দত\nHe AER সা\nবানা  +কে ও বীনা __ * সাতে           + Tz\nHIT re      Ec  Tew eT 4 (TR দেশে      * খাটি সোনা\nSr | Sn | যাবা\nTT দাস       Fon,       [IEEE RE ok ad        লে\nfies        চে 7\n= v=       STE     smmmawm efor oC\n| shew     [smd       * ATE লোকে কিছু বলে + ay\n3     লল্তর্ব | ol 7 $মবীতক। eT       $ ur am\nen, swe Tem                             )\nCo RET       eq  . ___ ___\n| কবিতা ever                                  ঁঁ\nEre           Ec]       + wt      + মীহাবিভা                i\nwaz        + কাজলা fife                                 _\nবন্দে                কাব্য       * শ্প্লন্দদীর 6 সলামতির চন bam\nক omen         ¢ কান্য BRT Sead\nFema\n[rece | * gov wm\nTAY ওয়াস [0 |e ASTI + WR memes কথা বলছ্ছি\n            | কবিতা        ও TT ওবৰা বলে 4 কোল এফ মাকে\nLT রূদেন    Ima     + Fray oe\n,      be [* অমর TT\noF\na\n&\n&\nSl\n&\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 181,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 13,
+      "confidence": 46
+    },
+    {
+      "rotation": 270,
+      "bnChars": 7,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:25:02.179Z"
+}

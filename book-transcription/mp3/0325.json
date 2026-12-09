@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 325,
+  "text": "রর সঙ্গে প্রত্যয়ের পার্ঘকা ফি?\na BR থাকে শব্দের সামি পিজি ধক ৭08; For\n৷ ক্ষচি বাংলা উপসর্গ কোন: খরলেৰ শব্দের পূর্বে বসে? __ *\npotty CR পূর্বে ।\n| wor Bor কোন ধরনের শফ্ের পূর্বে বসে?\nডন ঃ WOR \"TEE TE\n| কৌন চদসা্দিদা বাটি বাংলা ও তৎসম FENCE veut যায়ঃ\nEw £ চারড়ি যথা সু, নি,নি,ভা।\n| ARH a TTS কোনটি উপসর্গ?\nTHY: TAOLS BARE BS 0 | TTL\nপরাজয়ের - পণ - BR       + এর\n1ওপলদর + wm       + বিভক্তি)\nyw কি খরুলের শব্দ?\nউদ্ময় £ BEET | আপিস 2 জ-তওপজর ॥ পিচ)\n৷ 'হাজতে' শব্দাটিতে কেনে ধবনের উপসর্গের প্রায়োগ ঘটেছে?                         -\nTW zane উস (হা Tere\n। দিদ্দাজী' শব্দের 'লিম' উন্দলাটা কোন ST থেকে যাংলা ভাষায় এসেছে?\nউত্তর wh ore তেলে ।\nENT WSS কোন ধরনের ছপসর্গের প্রয়োগ We\nCH: বিদেশী Senet (3; oF উপসগ)\n| WOE ও Ww শব্দ দুটিতে 'অব' Sort কি and ares হয়েছে?\nউন্ন ঃ দুন্ট শদ্দে অব 2পস্পাঁটিং ভূ দুই রকম ।\nস্ডবমূলায়ম শছে  ইীন্ত nd\nAW শব্দে      ঃ সম্যব sre WE ।\n+ ol wars 'অপ' Bvt cer অর্থে TRS?                      i\nউত্তর 3 বিপস্থীত ।\nVRE শৃদ্দে Ti Rend কোন অর্থে IT WAR\n৷ ব্দেনটি ঝা বাংল্য ores foie ram ed m2 বিল Rd]\nWem                     v wf                          PE\n    প বেমালুম                      © আভাস           ট                  po\nউপসর্গের TR কি ? fra ও Fon wwe ধন 4A                        8\n'₹. নতুন শব্দ পঠন WI            i i               এ উর ত\nগ্ঘতি সংস্করণ করে               x ware তৈরি করে             রী\npe\n",
+  "engineConfidence": 53,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 574,
+      "confidence": 53
+    },
+    {
+      "rotation": 90,
+      "bnChars": 34,
+      "confidence": 31
+    },
+    {
+      "rotation": 270,
+      "bnChars": 8,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:19:22.596Z"
+}

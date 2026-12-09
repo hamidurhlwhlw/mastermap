@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 80,
+  "text": "re       TEENIE\nPp£1       \\ গে লল।লা\nEE LE 7 SFT iy\nsvrmImytm\nFare ai   Te ts তল শা তাত                 -\n)       চা            ২০১...\nAE a             ছয়ে গস wes     _\nরা         =                  Hema”\nসৈয়দ rom বক     [ক নিষ্্ধশোন eFenen\nvs গনছদ             + WRIT XE FAA                 * দুই সাক\nলক Lo\noy            * = —_— সস সস\nছাড়ল আহত্বেদ             + MoT vam                      Tm ছায়া\nআল মাযুদ            dy ররর __ _\nI EY\nরাম wry               + খাঁচায়                                        _\nআর ছয়দিন _|efmomaos 0\nসেলিনা যোসেন            ¢ হাঙর নদী es             — tT __\nVm হক দিন         * wm খোল               মল লেমন\nHET খানুন           sod CT TT TT\n'তাহন্মমা| আ্ানায           ier\nwm ণাচ্ছোপাত্যায়            + fen\n1পুর-পক্চিম' উ্দলযাপটিতে বিভল্তল্পূর্ব বাংলার «কটি পণিবার,\n১৯৪৭ রে ভারত Forts seven পিচ লালা\nSh aTHE TAC Mrs Te nr RTE\nSTEER এর, Menage TUTE qm\nপ্রবন্ধ            .\nBoe wo eysand lor Wentin             ০\nTe UTNE 4 Tie liberation of Bas [3058       _ এ\nছঃ নালিমা Gan      | $ আমি Rv ey _ জা    _\nএকে সম LL —  -\nচু     sd\nTRE তে    LYE us cag                 SO\nকাহ্যনারা ইমাম           I + cae দয;কে —  = জা\nHrs amu          Ve ne,             8\nifs sy\nLU Pr en     + 277... স্ম্                  রর\n",
+  "engineConfidence": 34,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 292,
+      "confidence": 34
+    },
+    {
+      "rotation": 90,
+      "bnChars": 27,
+      "confidence": 45
+    },
+    {
+      "rotation": 270,
+      "bnChars": 6,
+      "confidence": 45
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:27:11.222Z"
+}

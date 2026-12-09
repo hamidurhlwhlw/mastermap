@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 125,
+  "text": "gph\n[                               বংলা wig\nআসিব ফিরে খান F713           iid\n+     erin wn MH lity Koni ive খেকে দেওয়া syEe]\nদর দত্ত            pt Slab             i\nগদ্যাধকেন মদ               «3 ঠাকুর\n\"gia দস                    NIA Sn\nক. গিষিশ >A বে নি\nbm উদ্ধৃত         ra দাশ বচিত wn               '           Sav\nwe                                                    'আসিব Fo কনা ধেতে ry\npet, ETC বেয়ো নাকো BH কোন কবি এনদ্ধা বলেছিলেন,\nরা! RTL          TARE বস্‌       Po eA\n২. জীবনানন্দ দাশ          রঃ  uF বায়                   কর,\nবাসা Grane দাশেব সাতরি তাবার fo কা-                           গে\nকববিত্তার একটি চরণ ।                     ”       TE Sats eR\nক wR wif দেখিয়াছি, তাই আমি       ক\nARTS পদ Jd থে       পৃথিবীর ঝা সুঁড়িতে Rw কার oy\nগ্ আনেন TPF ₹ও         1, whee\na     নন্দ না»              n TEN দত্ত\n,    oo ay Frade প|শ <fos \"grin a) সেন' কবিতা ছেঁকে নেওয়া i \"\nI NE.... মত চোখ TO স্কলেছিল নাটোরের TH মেন | POF TSE Sal\nXo                                 «pI\nণ. শীডের             w\n      RL         hol\n+    Tet Foe রেখোছ দুই ন্য়লের লালে' পওকিডি কোন কবিতার weiss পপ\n. mers             pra\n.                 ঘ. পলিীস্থৃতি\nMen ইদ্ধূতাংশটি «F=f জনীমউদদীনের 'কবর'                   me\nহব                                  লের 'কবর' re একটি চরণ «\nLC a WT এল ইলু সোলাক্ন মতন মুখ .\nhud   দ্বে ডোপ্ছে (পণ; বলে ART BED 33 RT কোন কষিতার জপ?\n a                                স্তর                     (afi বিদ্যাস Eo)\n?+ হেমাঞিংom-        \"              ত্র,\nbe     '       Fg পেয়োনা BY তুমিও কুড়াও যেরার পথিক তাবকার নিশ্বয়,থরুক এ\nববি | রঙ্গীপাতা, 37 পাতা WA Fog করে- যেথা ঝ্লাপছে আক শে CA mes ।”\nক       কবিতার নায়- freed awa mad Fora)\n Tor\nর্‌        - কালেচ্া                7, TES. বড়\nক wag: মাত সাগরের WY যব. আল TF, বলা স্বপ্নের           ঢা!\npl মধুর সে আমার এই দেশেব চাটি\nhy যায়        'র পথের ধুলা খাটি সোনার চেয়ে যাটি' কবিন্তাৰ এই দলে বিশেষে বত\nগ_ Arar যি                 of, ST AE                 pt Cl\nbored Eg         নিমশলেন্দু গণ           hii\n'সঙলের                                ঘ মিমণেশদু ও                          মল\nvan সকলে আমরা ।' TEA প্রচলিত wilt iE করুনা HT *  id\n.                                       itr                              «\nLe                                a ma                           &     wl\nকী\n",
+  "engineConfidence": 48,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 693,
+      "confidence": 48
+    },
+    {
+      "rotation": 90,
+      "bnChars": 7,
+      "confidence": 30
+    },
+    {
+      "rotation": 270,
+      "bnChars": 33,
+      "confidence": 26
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:37:48.950Z"
+}

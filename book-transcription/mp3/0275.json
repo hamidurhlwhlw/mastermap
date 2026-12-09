@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 275,
+  "text": "yo ২৮১\n-           ই) সা ্ স্স্ম্পযালত\n                                                আল a\nকোনটি তৎসম পন্দ/ [ER » 0 ew               »\nll   azn                     kl  মাhat\nen                রগ rm.\n4 wom we TO কোন SAEs বেশি\nwe                                          TW mown ew      hy\nLa)                1 চলিত                        oe\n:    aid            rE = ডাদ্বানীতিতে\n: 2 =              . মিশন বীতিকে                 ®\n4 oe নিয়ের কোন শ্রেণীভুক্ত!                                     টা\n৮৬     নো .Ea 5 শাড়ি, নে ৫ দিবা\nতা            ET Dur et    OR wr জিৎ,\n    wre?          AT,              ae]             :\npik               থ. দেশী\nVv aR we উদাহরণ দম nom pri Hem                    herd\nWRT Ti         Ra\npes                  io)       রঃ!                          Ei TE\n‘   A, oll                      : fm\nae    wot     os বিদেলা\nx shad      শব্দ নয়? ধম ছাদ SIR ৭                   টা\n॥   গ.নক্কত্ত                      in\nThr শব্দটি bi          blk!\n-২ 05 TI Bd বি ER\nLTE                  PA\n i              =sm eave লি\n+ wy জমা owe om শব্দ SY\non\nwo me           বাংলায় এসেছে ও যাদের ৰপ was রং\nশব, wv                        রর    !\n॥          py                   | %d. TRY TY\nদ্র    wom        LET Li\nক pl       পন্য? phe SRR এ,\n\\  Lo                     স্ব. ভবন\nচির arte তৎসম vee mE                            দ্যা\nR   \"ah                       TE\nwe SE        স্ব. গলা                          Foes\n   Te         » রা যমেসলী dem rel bp ফা এগ A\nAS\n-                 v oo\n«fy       hatd oo এ                                  -\ny om                       x\nadhd        দ্তা লি =                             -          i\n” —  ঝোনটি তা নিদেখ করুন - MPR OE                         গা\n-                  Tm                            4\nars                 on\npe\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 270,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 12,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 22,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:10:02.446Z"
+}

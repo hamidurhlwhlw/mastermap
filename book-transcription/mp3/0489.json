@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 489,
+  "text": "pT\nwww.bdniyog.\nei .                      g.com\nA অত বিশেষ্যের পববতী ঝিপেঘণে সবাক মা দা\nwt     টি পাগলি হযে CTR ।\nnoo হয়ে গেছে ।\nwpa se wo\nএ জমা দেয়ে fed\n॥ ron hs -\n- wm me লাগায় ও খা KT\nwt সহসা son লাগিল celwo\n1 wR মহতীfee হইবে '\nক $ আদ! মহতী সভ্াব অধিবেশন BT তাহার wq WE Fadi\now ! এই সুলেow fr    ৮০০১১ ৫     :\nnot ওই খুলে যে. কয়জন শিক্ষক STEse অগা শা\nছা ও তিনি অঙ্গিসেage ও yr WET\nwo অক্ষ ফর         ৩ উপরেশন TALE ad\n৪ wags বাক্য I\nws eer বাতের জোরে ফাক হয শা!\nwt শু পালে জবে কাঙ্গ হায়\ntl বৈমকেয় সথ্োপ তে!\nwy oman হা hu io\nআল 1 আপনি আগাম Radian\n5 wea gerd we\nwy: unite 0 LiTie\n[3       EL Edd ee !\n- আন্ড্ে 2 মদন! ছিলে        ভিত গান\nwy আমায় বিলে চাদর বাদ:             en\nসঙ 3 তাহার অর গানপানু as শখ শশা\non * awe En\nws: reef ne re bed\no5       i ahবংশের ok বিদ্ঞ” গহণাত\nNL বদ meee\nawo fr\npy or get ia\nwon        ee dp A\nনি        আগাৎ পা\nI লে শান                                          র্‌\nস্ব  oie LL গল্পে                                         রা\nনা                                     ৷\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 339,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 13,
+      "confidence": 29
+    },
+    {
+      "rotation": 270,
+      "bnChars": 38,
+      "confidence": 30
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:45:13.726Z"
+}

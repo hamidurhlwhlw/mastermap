@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 113,
+  "text": "gp Sey\nsae!  WsEEYniyog. com\ng EI ean সে ২তেই হবে যে”\nfalas BR CL TOF রাজী নম্ধরুল ধদলাম\nom, TTA চাষা, ANC ছোটলোক”-----... মায়াৰাদী' TRY io, ফু\nঙ TOE                                       কবিত্তা, কাল্ষী Tn tm\nwT দেশে\n\nয়ে\nLI hid AFR ঘেদে। weer meee TY জ্বাগোর দেশ, ফরে'ষ ve\nPEL Ted 'শিশিবের শব্দের মতো সন্ধ্য: TET --------.........স্ষীবনানন্দ দাল\n॥ আমারে ছাত্তিয়' এত ব্যাথা শার EH করিয়া হয়,\n\nsch lak a eRe TRS EERE TF উদ্দিন\n§ Tom Aes যাইবার কালে কত «fm পা,\n\nATA দেখিতে যাইও কিন্ত BERTH গা --------------.........-ন্ষীয়উদ্দীন\nঘ EHF Tm NR এনছিনু OTE মতন মুৰ,\n\nEN FI ভেঙে গেল বলে কেঁদে ERAS বুক। o-oo WRENS রচিত\n\nFR TIE কবিতা হতে ME\n॥ পর্বে wie মাটির প্রদীপ ব্যতাসে জমায় ঝেল;\n\nখায়ের সাথে FT তাহার FAR এসেছে কেল। --....-.গলীক্ধননী. TW FR\nছঘ সিটি তার মুখটি হতে থাশির প্রদীপ রাশি,\n\nRico লিক্িয়ে গেছে দারুদ অন্সং আসি । .....---------জাসদ্মনী , রূসীম ইপল\nBOF ছারতে একলা নদে ডাকছে HAT | .২-------------রাখার ছেলে, WAY উদ্দীন\nYAR ছোট ছেলে . যে সেই এখন.\n\nপাথরের ঢুকরোর মতন\n\nFA গেছে আমাদেষ গ্রামের পুকুরে\n\nTA. তিনেক: আগে কাক-ভাব্যা Sr rs JI শামসুর রাছমানি\n[1    তের\n\nTT দিকে আক আর My না তাকানো                                         A\nকার্যালা, SHR oe বর্ণয়াল!।----- বর্ণমালা আছর fA বালা, শামসুর ped\nঙ aTammy 5                                                     S$\n৭      নিল ns ফাল নিষেছে foo,                         LS\na Jad Fea আমরা সন্মহ মিলে ।                       রা\n307% মাঠে | কাটস্ছি সাতার ঝিল,                  3\nRATE চিলটাকে ভরা ক্ষেলৰ <PSoa STOR\n",
+  "engineConfidence": 49,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 620,
+      "confidence": 49
+    },
+    {
+      "rotation": 90,
+      "bnChars": 21,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 40,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:35:05.178Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 36,
+  "text": "MP)                                      [TY                              বাংলা uffiwy\n₹ তারাকল TES FT R00, RE A TR বারে fre ৫\n2 eed wm IgA           A শেখ মর্দন\na REET           ¥. amen                 উন্তর:ঘ\n৬ মধ্যযুগের সবচেয়ে ছললোগমোগ্য TRIE কবি কো a PE fer RO পদ্য se\n=, whe যাহমুদ             4 ITM\nগশ চৈ দূলতান                 «ATER                        TE\n4 Va আলাওলেন WTR কোনটি? 4৮৬ lA\nক. ক্ষবিদপুরের WER            সব. চট্টয়াচের ক্ষেবরা\nলগ চট্টগ্রায়েৰ পটিয়               ©. বার্মার wR                        ER\nYER WITH IEE CR IN WER WR নিচে VEER আছে। LI\nHUW TAH SES (FT লামক গ্রামে প্রদ্যাত TRO 1 TK ST Ware\nকরেন (Fh WR সাহিতোর TIA ঘোতাছেৰ ছোসেন TH) ERE. Sgn\nHET WE FU INOS ১০৯৭ সাল্গে BEAT জেলা SHE TET FIR GT\nজায়লাপুথ TWA SIR TI (সূতা WEN TAR সৈয়দ আলী AT\n₹ fa ur aw wa wi. amis\nক. দৌলত টাজয় বাহরাম খল «Om সুলতান\n«ww অনি TEE বিশারদ ছ. Amen                       LR\n+     Maid TPR AR WI কে? দরে WN TR ee coe fh ose of\nul                                    _        তো\nক. Esl -         না   / ১\nJ        গ সৈলদে We -     য়, শাহ মুহদ্মদু মীর. -       উত্তরণ\nf  ~All FER VER TOR (FLW থাল্গে তযোয় অনুবাদ করে\n1             TR ও COR WHET TTR পরিচালক. ২০১৬]    [4\nx wf             o wafr               ডে\nকো Lt          * খাদি \"উর\n2 HT rN ফির Wr She hi\nT msYE                o, বাছাম় খান\ni      «Emon                Pap                      Bowe\nNN তামা রচিত যা ioe om বাল de\nno. mE            «witht যন্ধনূ\n৷ ও     © ইটসৃদ্ধ vee            « গেরেক্ষে fm                   'উত্তর।ব\n‘                            ০, লোপা          -\nলা                                                       -\nNl\n&°\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 412,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 19,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:19:10.315Z"
+}

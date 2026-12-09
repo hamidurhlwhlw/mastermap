@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e0e">
+<meta name="description" content="বাংলা শব্দকোষ — এককথায় প্রকাশ, সমার্থক, বিপরীত, পারিভাষিক শব্দ ও সংক্ষিপ্ত রূপ। ২৬৬৭টি বাস্তব বিসিএস প্রশ্নের তথ্যসহ (২০১৩–২০২৬)। অফলাইনে কাজ করে।">
+<title>শব্দকোষ — বাংলা শব্দ ও পরীক্ষা তথ্যকোষ</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="শব্দকোষ">
+<style>
+:root{
+  --green:#006a4e; --green-l:#0d8f6b; --red:#f42a41; --gold:#f2b705;
+  --bg:#f6f4f0; --card:#ffffff; --ink:#1c1512; --ink2:#6b5f57; --line:#e8e2da;
+  --accent:#7a2e0e; --accent-l:#b04618; --tag:#fdf0e8;
+  --shadow:0 2px 10px rgba(60,35,16,.08); --shadow-lg:0 12px 34px rgba(60,35,16,.16);
+  --r:18px; --max:840px;
+}
+html[data-theme="dark"]{
+  --bg:#131110; --card:#1e1a17; --ink:#f2ece6; --ink2:#a89b90; --line:#332c26;
+  --accent:#e8895f; --accent-l:#f0a077; --tag:#2b201a;
+  --shadow:0 2px 10px rgba(0,0,0,.4); --shadow-lg:0 14px 40px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:'Noto Sans Bengali','Hind Siliguri','Kalpurush','SolaimanLipi',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.62;
+  padding-bottom:calc(72px + env(safe-area-inset-bottom));
+}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 14px}
+/* ---------- top bar ---------- */
+.top{
+  position:sticky;top:0;z-index:40;
+  background:linear-gradient(135deg,#7a2e0e,#a8401a 60%,#7a2e0e);
+  color:#fff;box-shadow:0 4px 18px rgba(60,20,0,.25);
+  padding:calc(10px + env(safe-area-inset-top)) 0 10px;
+}
+.toprow{display:flex;align-items:center;gap:10px}
+.brandicon{
+  width:42px;height:42px;border-radius:12px;background:#fff2e8;flex:0 0 auto;
+  display:grid;place-items:center;font-size:22px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4)
+}
+.brand h1{font-size:17px;margin:0;font-weight:800;letter-spacing:.2px}
+.brand p{margin:1px 0 0;font-size:11.5px;opacity:.85}
+.topbtns{margin-left:auto;display:flex;gap:8px}
+.iconbtn{
+  width:38px;height:38px;border-radius:11px;border:none;cursor:pointer;
+  background:rgba(255,255,255,.16);color:#fff;font-size:17px;display:grid;place-items:center;
+  transition:background .2s
+}
+.iconbtn:hover{background:rgba(255,255,255,.28)}
+.iconbtn.ready{background:var(--gold);color:#3a2c00;animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(242,183,5,.5)}50%{box-shadow:0 0 0 8px rgba(242,183,5,0)}}
+.search{margin-top:10px;position:relative}
+.search input{
+  width:100%;padding:11px 14px 11px 40px;border-radius:13px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:14.5px;outline:none;font-family:inherit
+}
+.search input::placeholder{color:rgba(255,255,255,.7)}
+.search .si{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.8;font-size:15px}
+/* ---------- chips ---------- */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink2);
+  padding:7px 13px;border-radius:99px;font-size:13px;cursor:pointer;font-family:inherit;
+  transition:all .18s;font-weight:600
+}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip .n{opacity:.75;font-weight:500;font-size:11.5px}
+/* ---------- section ---------- */
+.screen{display:none;padding-top:6px}
+.screen.active{display:block;animation:fade .25s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+h2.sec{font-size:17px;margin:18px 2px 10px;display:flex;align-items:center;gap:8px}
+h2.sec .em{font-size:20px}
+.count{font-size:12px;color:var(--ink2);font-weight:500;margin-left:auto}
+/* ---------- word cards ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden
+}
+.cardhead{
+  display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;user-select:none
+}
+.cardhead .word{font-size:17px;font-weight:800;color:var(--accent)}
+.cardhead .arrow{margin-left:auto;color:var(--ink2);transition:transform .25s;font-size:13px}
+.card.open .cardhead .arrow{transform:rotate(180deg)}
+.cardbody{display:none;padding:0 16px 14px;border-top:1px dashed var(--line)}
+.card.open .cardbody{display:block;animation:fade .2s}
+.mean{color:var(--ink2);font-size:13.5px;margin:10px 0}
+.synrow{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.syn{
+  background:var(--tag);border:1px solid rgba(176,70,24,.18);color:var(--accent);
+  padding:5px 11px;border-radius:10px;font-size:13.5px;font-weight:600
+}
+.syn small{color:var(--ink2);font-weight:400;margin-right:4px}
+/* ---------- exam citation ---------- */
+.examtag{
+  display:inline-flex;align-items:center;gap:5px;background:#eef7f2;border:1px solid #bfe3d2;
+  color:#00684a;padding:3px 9px;border-radius:8px;font-size:11.5px;font-weight:700;
+  margin:2px 4px 2px 0
+}
+html[data-theme="dark"] .examtag{background:#12241c;border-color:#1f4436;color:#5fd3a2}
+.examtag.coaching{background:#fff6e6;border-color:#f0d9a8;color:#8a5a00}
+html[data-theme="dark"] .examtag.coaching{background:#231b0d;border-color:#4a3a15;color:#e9b949}
+.examtag.cited{background:#fdeeee;border-color:#f3c4c4;color:#a3241f}
+html[data-theme="dark"] .examtag.cited{background:#2b1515;border-color:#5c2626;color:#f08a84}
+.qbox{
+  background:var(--bg);border-left:3px solid var(--green);border-radius:10px;
+  padding:10px 13px;margin-top:10px;font-size:13.5px
+}
+.qbox .q{font-weight:700;margin-bottom:5px}
+.qbox .a{color:var(--green);font-weight:700}
+.qbox .opts{color:var(--ink2);font-size:12.5px;margin-top:4px}
+/* ---------- quiz ---------- */
+.quizstat{display:flex;gap:10px;margin-bottom:12px}
+.stat{
+  flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:11px 12px;text-align:center;box-shadow:var(--shadow)
+}
+.stat b{display:block;font-size:19px;color:var(--accent)}
+.stat span{font-size:11.5px;color:var(--ink2)}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow)}
+.qmeta{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink2);margin-bottom:10px}
+.qtext{font-size:16.5px;font-weight:700;margin-bottom:14px}
+.opt{
+  display:block;width:100%;text-align:right;direction:ltr;padding:11px 14px;margin-bottom:9px;
+  border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);
+  font-size:14.5px;font-family:inherit;cursor:pointer;transition:all .15s;text-align:left
+}
+.opt:hover{border-color:var(--accent-l)}
+.opt.right{background:#e8f7ef;border-color:#39a06b;color:#0a5c38;font-weight:700}
+.opt.wrong{background:#fdecec;border-color:#d64545;color:#8f1d1d;font-weight:700}
+html[data-theme="dark"] .opt.right{background:#12301f;border-color:#2f7d52;color:#6fe3a5}
+html[data-theme="dark"] .opt.wrong{background:#331515;border-color:#a03a3a;color:#f09595}
+.opt:disabled{cursor:default}
+.qcite{margin-top:10px;font-size:12.5px;color:var(--ink2)}
+.quiznav{display:flex;gap:10px;margin-top:14px}
+.btn{
+  flex:1;padding:12px;border:none;border-radius:13px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:700;cursor:pointer;font-family:inherit;transition:opacity .2s
+}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+/* ---------- exam list ---------- */
+.examcard{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:9px;box-shadow:var(--shadow)}
+.examnum{
+  width:46px;height:46px;border-radius:12px;background:var(--tag);color:var(--accent);
+  display:grid;place-items:center;font-weight:800;font-size:13px;flex:0 0 auto;text-align:center;line-height:1.15
+}
+.examnum small{font-size:9.5px;font-weight:600}
+.examinfo b{font-size:14.5px;display:block}
+.examinfo span{font-size:12px;color:var(--ink2)}
+.badge{margin-left:auto;text-align:right;font-size:11.5px;color:var(--ink2)}
+.badge b{display:block;font-size:15px;color:var(--accent)}
+/* ---------- detail screens ---------- */
+.dhead{background:linear-gradient(135deg,#7a2e0e,#a8401a);color:#fff;border-radius:16px;padding:16px;margin:10px 0 14px}
+.dhead h3{margin:0 0 3px;font-size:17px}
+.dhead p{margin:0;font-size:12.5px;opacity:.9}
+.pill{display:inline-block;background:rgba(255,255,255,.18);border-radius:8px;padding:2px 8px;font-size:11px;margin:6px 4px 0 0}
+/* ---------- bottom nav ---------- */
+nav{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);
+  border-top:1px solid var(--line);display:flex;
+  padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px rgba(0,0,0,.07)
+}
+nav button{
+  flex:1;border:none;background:none;color:var(--ink2);font-size:10.5px;font-family:inherit;
+  cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 2px;
+  border-radius:10px;transition:color .15s;font-weight:600
+}
+nav button .ni{font-size:19px;line-height:1.2}
+nav button.on{color:var(--accent)}
+nav button.on .ni{transform:translateY(-1px)}
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:86px;transform:translate(-50%,20px);background:#22301f;color:#fff;
+  padding:10px 18px;border-radius:12px;font-size:13.5px;opacity:0;pointer-events:none;
+  transition:all .3s;z-index:80;max-width:88vw;text-align:center
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* ---------- misc ---------- */
+.empty{text-align:center;color:var(--ink2);padding:36px 10px;font-size:14px}
+.empty .big{font-size:38px;display:block;margin-bottom:8px}
+.footer{margin:26px 0 10px;text-align:center;font-size:11.5px;color:var(--ink2);line-height:1.9}
+.footer a{color:var(--accent-l)}
+kbd{background:var(--tag);border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-size:12px}
+.offline-dot{width:8px;height:8px;border-radius:50%;background:#39a06b;display:inline-block;margin-right:5px}
+body.offline .offline-dot{background:#d64545}
+@media(min-width:640px){
+  .brand h1{font-size:19px}
+  .cardhead .word{font-size:18px}
+}
+</style>
+</head>
+<body>
+<div style="background:#fff1ca;color:#5a3200;padding:12px;font-size:13px">সীমিত উৎস-যাচাইকৃত সংগ্রহ · বিসিএস + সরকারি প্রাথমিক + বেসরকারি শিক্ষক নিবন্ধন। সব পরীক্ষার পূর্ণ সংগ্রহ নয়।</div>
+
+<header class="top">
+  <div class="wrap">
+    <div class="toprow">
+      <div class="brandicon">📖</div>
+      <div class="brand">
+        <h1>শব্দকোষ — বাংলা</h1>
+        <p>এককথায় প্রকাশ · সমার্থক · বিপরীত · পরিভাষা · সংক্ষিপ্ত রূপ</p>
+      </div>
+      <div class="topbtns">
+        <button class="iconbtn" id="installTopBtn" aria-label="অ্যাপ ইনস্টল করুন" title="ইনস্টল করুন">⬇</button>
+        <button class="iconbtn" id="themeBtn" aria-label="থিম">🌙</button>
+      </div>
+    </div>
+    <div class="search">
+      <span class="si">🔍</span>
+      <input type="search" id="searchInput" placeholder="শব্দ খুঁজুন — যেমন: অগ্নি, মেঘ, WHO, এককথায়..." autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="chips" id="chips"></div>
+
+  <!-- ============ এককথায় প্রকাশ ============ -->
+  <section class="screen active" id="screen-ekkotha">
+    <h2 class="sec"><span class="em">🎯</span> এককথায় প্রকাশ <span class="count" id="cntEkkotha"></span></h2>
+    <div id="listEkkotha"></div>
+  </section>
+
+  <!-- ============ সমার্থক ============ -->
+  <section class="screen" id="screen-somarthok">
+    <h2 class="sec"><span class="em">🟢</span> সমার্থক শব্দ <span class="count" id="cntSomarthok"></span></h2>
+    <div id="listSomarthok"></div>
+  </section>
+
+  <!-- ============ বিপরীত ============ -->
+  <section class="screen" id="screen-biporit">
+    <h2 class="sec"><span class="em">🔁</span> বিপরীত শব্দ <span class="count" id="cntBiporit"></span></h2>
+    <div id="listBiporit"></div>
+    <div id="listBiporitCited"></div>
+  </section>
+
+  <!-- ============ পারিভাষিক ============ -->
+  <section class="screen" id="screen-poribhasha">
+    <h2 class="sec"><span class="em">📚</span> পারিভাষিক শব্দ <span class="count" id="cntPoribhasha"></span></h2>
+    <div id="listPoribhasha"></div>
+  </section>
+
+  <!-- ============ সংক্ষিপ্ত রূপ ============ -->
+  <section class="screen" id="screen-shongkhipto">
+    <h2 class="sec"><span class="em">🔤</span> সংক্ষিপ্ত রূপ → পূর্ণরূপ <span class="count" id="cntShongkhipto"></span></h2>
+    <div id="listShongkhipto"></div>
+  </section>
+
+  <!-- ============ আসল প্রশ্ন ============ -->
+  <section class="screen" id="screen-prashno">
+    <h2 class="sec"><span class="em">📝</span> নির্বাচিত নিয়োগ পরীক্ষার প্রশ্ন <span class="count" id="cntPrashno"></span></h2>
+    <div id="listPrashno"></div>
+  </section>
+
+  <!-- ============ মডেল কুইজ ============ -->
+  <section class="screen" id="screen-quiz">
+    <h2 class="sec"><span class="em">🎮</span> মডেল কুইজ <span class="count">তলার প্রশ্নে ✓/✗ দেখানো হবে</span></h2>
+    <div class="quizstat">
+      <div class="stat"><b id="qsRight">০</b><span>সঠিক</span></div>
+      <div class="stat"><b id="qsWrong">০</b><span>ভুল</span></div>
+      <div class="stat"><b id="qsTotal">০</b><span>মোট</span></div>
+    </div>
+    <div class="qcard" id="quizCard"></div>
+  </section>
+
+  <!-- ============ পরীক্ষা তথ্য ============ -->
+  <section class="screen" id="screen-exam">
+    <h2 class="sec"><span class="em">📊</span> যেসব পরীক্ষা বিশ্লেষণ করা হয়েছে <span class="count">২০১৩–২০২৬ সময়সীমা</span></h2>
+    <div id="examList"></div>
+    <div class="footer">
+      <span class="offline-dot"></span>অফলাইনেও কাজ করে · ২৮টি উৎস-মেলানো প্রশ্ন · ৩টি পরীক্ষা · সম্পূর্ণ প্রশ্নব্যাংক নয়
+    </div>
+  </section>
+</div>
+
+<nav id="bottomNav">
+  <button class="on" data-go="ekkotha"><span class="ni">🎯</span>এককথায়</button>
+  <button data-go="somarthok"><span class="ni">🟢</span>সমার্থক</button>
+  <button data-go="biporit"><span class="ni">🔁</span>বিপরীত</button>
+  <button data-go="poribhasha"><span class="ni">📚</span>পরিভাষা</button>
+  <button data-go="shongkhipto"><span class="ni">🔤</span>সংক্ষিপ্ত</button>
+  <button data-go="prashno"><span class="ni">📝</span>প্রশ্ন</button>
+  <button data-go="quiz"><span class="ni">🎮</span>কুইজ</button>
+  <button data-go="exam"><span class="ni">📊</span>পরীক্ষা</button>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const SYNONYMS = [["অগ্নি", "আগুন", [["বহ্নি", "আগুন"], ["অনল", "আগুন"], ["পাবক", "আগুন"], ["হুতাশন", "আগুন"], ["বৈশ্বানর", "আগুন"]]], ["জল", "পানি", [["নীর", "পানি"], ["সলিল", "পানি"], ["অম্বু", "পানি"], ["উদক", "পানি"], ["বারি", "পানি"], ["পয়ঃ", "পানি"], ["অপ", "পানি"]]], ["আকাশ", "গগন", [["গগন", "আকাশ"], ["অম্বর", "আকাশ"], ["নভ", "আকাশ"], ["অভ্র", "মেঘ/আকাশ"], ["ব্যোম", "আকাশ"], ["নভোমণ্ডল", "আকাশমণ্ডল"]]], ["সূর্য", "রবি", [["রবি", "সূর্য"], ["ভানু", "সূর্য"], ["দিবাকর", "দিনকর্তা=সূর্য"], ["আদিত্য", "সূর্য"], ["তপন", "তাপদাতা=সূর্য"], ["মিহির", "সূর্য"], ["অর্ক", "সূর্য"]]], ["চন্দ্র", "শশী", [["শশী", "চাঁদ"], ["ইন্দু", "চাঁদ"], ["নিশাকর", "রাতের কর্তা=চাঁদ"], ["হিমকর", "শীতল রশ্মি=চাঁদ"], ["সুধাকর", "অমৃতদাতা=চাঁদ"], ["শীতাংশু", "শীতলাংশু=চাঁদ"]]], ["পৃথিবী", "ভূমণ্ডল", [["ধরণী", "পৃথিবী"], ["বসুন্ধরা", "পৃথিবী"], ["ভূ", "পৃথিবী"], ["ক্ষিতি", "পৃথিবী"], ["মেদিনী", "পৃথিবী"], ["ভূমণ্ডল", "পৃথিবী"], ["অবনী", "পৃথিবী"]]], ["রাত", "নিশি", [["নিশি", "রাত"], ["রজনী", "রাত"], ["যামিনী", "রাত"], ["নিশীথিনী", "রাত"], ["ক্ষণদা", "রাত"]]], ["দিন", "দিবা", [["দিবা", "দিন"], ["দিবস", "দিন"], ["অহঃ", "দিন"]]], ["বায়ু", "হাওয়া", [["পবন", "বায়ু"], ["সমীর", "বায়ু"], ["অনিল", "বায়ু"], ["মারুত", "বায়ু"], ["গন্ধবহ", "বায়ু"]]], ["সমুদ্র", "সাগর", [["সাগর", "সমুদ্র"], ["অর্ণব", "সমুদ্র"], ["রত্নাকর", "সমুদ্র"], ["জলধি", "সমুদ্র"], ["বারিধি", "সমুদ্র"], ["উদধি", "সমুদ্র"], ["পারাবর", "সমুদ্র"]]], ["নদী", "তটিনী", [["তটিনী", "নদী"], ["স্রোতস্বিনী", "নদী"], ["তরঙ্গিণী", "নদী"]]], ["মেঘ", "জলদ", [["জলদ", "পানি দেয়=মেঘ"], ["বারিদ", "পানি দেয়=মেঘ"], ["জীমূত", "মেঘ"], ["ঘন", "মেঘ"], ["অম্বুদ", "পানি দেয়=মেঘ"], ["নীরদ", "পানি দেয়=মেঘ"]]], ["বন", "জঙ্গল", [["অরণ্য", "বন"], ["কানন", "বন"], ["বিপিন", "বন"], ["গহন", "বন"], ["বনানী", "বন"]]], ["গাছ", "তরু", [["তরু", "গাছ"], ["পাদপ", "গাছ"], ["বৃক্ষ", "গাছ"], ["দ্রুম", "গাছ"], ["বিটপ", "গাছ"]]], ["ফুল", "পুষ্প", [["পুষ্প", "ফুল"], ["কুসুম", "ফুল"], ["প্রসূন", "ফুল"], ["সুমন", "ফুল"]]], ["পাখি", "পক্ষী", [["পক্ষী", "পাখি"], ["খগ", "পাখি"], ["বিহগ", "পাখি"], ["দ্বিজ", "দ্বিবারজাত=পাখি"]]], ["হাতি", "গজ", [["গজ", "হাতি"], ["হস্তী", "হাতি"], ["কুঞ্জর", "হাতি"], ["করী", "হাতি"]]], ["ঘোড়া", "অশ্ব", [["অশ্ব", "ঘোড়া"], ["তুরগ", "ঘোড়া"], ["বাজী", "ঘোড়া"], ["হয়", "ঘোড়া"], ["ঘোটক", "ঘোড়া"]]], ["মানুষ", "মনুষ্য", [["মনুষ্য", "মানুষ"], ["নর", "মানুষ"], ["মর্ত্যবাসী", "মানুষ"]]], ["নারী", "স্ত্রী", [["স্ত্রী", "নারী"], ["মহিলা", "নারী"], ["নারী", "স্ত্রী"], ["অবলা", "নারী"], ["ললনা", "নারী"], ["কামিনী", "নারী"]]], ["পিতা", "বাবা", [["জনক", "পিতা"], ["তাত", "পিতা"], ["পিতৃ", "পিতা"]]], ["মাতা", "মা", [["জননী", "মাতা"], ["মাতৃ", "জননী"]]], ["মুহূর্ত", "ক্ষণ", [["ক্ষণ", "মুহূর্ত"], ["নিমেষ", "মুহূর্ত"], ["পল", "ক্ষণ"], ["লগ্ন", "ক্ষণ"]]], ["বৃষ্টি", "বর্ষণ", [["বর্ষণ", "বৃষ্টি"], ["বৃষ্টিপাত", "বৃষ্টি"]]], ["হাত", "কর", [["কর", "হাত"], ["পাণি", "হাত"], ["হস্ত", "হাত"], ["হস্তক", "হাত"]]], ["পা", "পদ", [["পদ", "পা"], ["চরণ", "পা"], ["অঙ্ঘ্রি", "পা"]]], ["চোখ", "নয়ন", [["নয়ন", "চোখ"], ["চক্ষু", "চোখ"], ["আঁখি", "চোখ"], ["লোচন", "চোখ"], ["নেত্র", "চোখ"]]], ["মাথা", "শির", [["শির", "মাথা"], ["মস্তক", "মাথা"], ["শীর্ষ", "মাথা"], ["উত্তমাঙ্গ", "মাথা"]]], ["কান", "কর্ণ", [["কর্ণ", "কান"], ["শ্রবণ", "কান"]]], ["জিভ", "জিহ্বা", [["জিহ্বা", "জিভ"], ["রসজ্ঞা", "জিভ"], ["রসনা", "জিভ"]]], ["রাজা", "নৃপতি", [["নৃপতি", "রাজা"], ["ভূপতি", "রাজা"], ["মহারাজ", "রাজা"], ["সম্রাট", "রাজা"], ["ক্ষিতীশ", "রাজা"]]], ["মন্ত্রী", "অমাত্য", [["অমাত্য", "মন্ত্রী"], ["মন্ত্রিপরিষদ সদস্য", "মন্ত্রী"]]], ["পুত্র", "ছেলে", [["তনয়", "পুত্র"], ["আত্মজ", "পুত্র"], ["নন্দন", "পুত্র"]]], ["কন্যা", "মেয়ে", [["দুহিতা", "কন্যা"], ["তনয়া", "কন্যা"], ["আত্মজা", "কন্যা"], ["কন্যা", "মেয়ে"]]], ["বন্ধু", "সখা", [["সখা", "বন্ধু"], ["মিত্র", "বন্ধু"], ["সুহৃদ", "বন্ধু"], ["বন্ধু", "সখা"]]], ["শত্রু", "রিপু", [["রিপু", "শত্রু"], ["অরাতি", "শত্রু"], ["দ্বেষী", "শত্রু"], ["বৈরী", "শত্রু"]]], ["ধন", "সম্পদ", [["সম্পদ", "ধন"], ["বিত্ত", "ধন"], ["ঐশ্বর্য", "ধন"], ["ধন", "সম্পদ"]]], ["বাড়ি", "গৃহ", [["গৃহ", "বাড়ি"], ["আলয়", "বাড়ি"], ["নিকেতন", "বাড়ি"], ["ভবন", "বাড়ি"]]], ["গ্রাম", "পল্লী", [["পল্লী", "গ্রাম"]]], ["শহর", "নগর", [["নগর", "শহর"], ["পুর", "শহর"], ["নগরী", "বড় শহর"]]], ["পথ", "রাস্তা", [["সরণি", "পথ"], ["মার্গ", "পথ"], ["বাট", "পথ"], ["পন্থ", "পথ"]]], ["ভয়", "ত্রাস", [["ত্রাস", "ভয়"], ["ভীতি", "ভয়"], ["ভয়ভীতি", "ভয়"], ["আতঙ্ক", "ভয়"]]], ["আনন্দ", "হর্ষ", [["হর্ষ", "আনন্দ"], ["প্রমোদ", "আনন্দ"], ["আহ্লাদ", "আনন্দ"], ["পুলক", "আনন্দ"]]], ["দুঃখ", "শোক", [["শোক", "দুঃখ"], ["বিষাদ", "দুঃখ"], ["বিষণ্নতা", "দুঃখ"], ["খেদ", "দুঃখ"]]], ["বৃদ্ধ", "জরাগ্রস্ত", [["বয়োবৃদ্ধ", "বৃদ্ধ"], ["প্রবীণ", "বৃদ্ধ"]]], ["সুন্দর", "মনোরম", [["মনোরম", "সুন্দর"], ["রমণীয়", "সুন্দর"], ["চারু", "সুন্দর"], ["মোহন", "সুন্দর"]]], ["কঠিন", "কঠোর/দুরূহ", [["কঠোর", "কঠিন"], ["দুরূহ", "কঠিন"], ["দুর্গম", "কঠিন"]]], ["ক্ষমা", "মার্জনা", [["মার্জনা", "ক্ষমা"], ["ক্ষমা", "মার্জনা"]]], ["কীর্তি", "যশ", [["যশ", "কীর্তি"], ["খ্যাতি", "কীর্তি"], ["প্রসিদ্ধি", "কীর্তি"]]], ["হৃদয়", "হৃৎপিণ্ড", [["হৃৎ", "হৃদয়"], ["অন্তর", "হৃদয়"], ["বুক", "হৃদয়"]]], ["ক্রোধ", "রাগ", [["রাগ", "ক্রোধ"], ["কোপ", "ক্রোধ"], ["অমর্ষ", "ক্রোধ"]]], ["লজ্জা", "শরম", [["শরম", "লজ্জা"], ["ত্রপা", "লজ্জা"], ["লজ্জা", "শরম"]]], ["সহজ", "সরল", [["সরল", "সহজ"], ["সহজসাধ্য", "সহজ"]]], ["দর্শন", "দেখা", [["দর্শন", "দেখা"], ["অবলোকন", "দর্শন"], ["নিরীক্ষণ", "দর্শন"]]], ["বধ", "হত্যা", [["হত্যা", "বধ"], ["নিপাত", "বধ"], ["বিনাশ", "বধ"]]], ["পলায়ন", "পালানো", [["পালানো", "পলায়ন"], ["দ্রবণ", "পলায়ন"], ["পলায়ন", "পালানো"]]], ["উঠান", "প্রাঙ্গণ", [["প্রাঙ্গণ", "উঠান"], ["আঙিনা", "উঠান"], ["অঙ্গন", "উঠান"]]], ["মৃত্তিকা", "মাটি", [["মাটি", "মৃত্তিকা"], ["ভূমি", "জমি"]]], ["রৌদ্র", "রোদ", [["রোদ", "রৌদ্র"], ["আতপ", "রোদ"]]], ["শীতল", "ঠান্ডা", [["ঠান্ডা", "শীতল"], ["হিম", "শীতল"]]], ["উজ্জ্বল", "দীপ্তিমান", [["দীপ্তিমান", "উজ্জ্বল"], ["প্রদীপ্ত", "উজ্জ্বল"], ["ভাস্বর", "উজ্জ্বল"]]], ["অন্ধকার", "তিমির", [["তিমির", "অন্ধকার"], ["আঁধার", "অন্ধকার"], ["তামস", "অন্ধকার"]]]],
+  ANTONYMS = [["উপকার", "অপকার"], ["সৎ", "অসৎ"], ["সম্ভব", "অসম্ভব"], ["বিশ্বাস", "অবিশ্বাস"], ["হিংসা", "অহিংসা"], ["ন্যায়", "অন্যায়"], ["ইহলোক", "পরলোক"], ["প্রকৃত", "অপ্রকৃত"], ["বর", "অভিশাপ"], ["আলো", "অন্ধকার"], ["জ্ঞান", "অজ্ঞান"], ["আদি", "অন্ত"], ["আগে", "পরে"], ["উঠা", "নামা"], ["জয়", "পরাজয়"], ["সরল", "কুটিল"], ["ধনী", "গরিব"], ["গভীর", "অগভীর"], ["কৃপণ", "বদান্য"], ["সুন্দর", "কুৎসিত"], ["প্রবীণ", "নবীন"], ["স্বর্গ", "নরক"], ["মিলন", "বিরহ"], ["আশা", "নিরাশা"], ["আনন্দ", "বিষাদ"], ["হাসি", "কান্না"], ["বন্ধন", "মুক্তি"], ["সাক্ষর", "নিরক্ষর"], ["বৃদ্ধি", "হ্রাস"], ["অল্প", "বহু"], ["কঠিন", "সহজ"], ["মূর্খ", "জ্ঞানী"], ["একগুঁয়ে", "নমনীয়"], ["আলস্য", "পরিশ্রম"], ["ভীরু", "সাহসী"], ["কর্ম", "অকর্ম"], ["প্রভাত", "সন্ধ্যা"], ["উপস্থিত", "অনুপস্থিত"], ["শ্বেত", "কৃষ্ণ"], ["ঘৃণা", "ভালোবাসা"], ["হেরে যাওয়া", "জিতে যাওয়া"], ["লাভ", "ক্ষতি"], ["জীবন", "মরণ"], ["সুখ", "দুঃখ"], ["নারী", "পুরুষ"], ["সভ্য", "অসভ্য"], ["শক্ত", "দুর্বল"], ["উঁচু", "নিচু"], ["ভালো", "মন্দ"], ["পাপ", "পুণ্য"], ["বাঁচা", "মরা"], ["দিন", "রাত"]],
+  ONE_WORD = [["যার কোনো উপায় নেই", "নিরুপায়"], ["যা কষ্টে লাভ করা যায়", "দুর্লভ"], ["যা নিবারণ করা যায় না", "অনিবার্য"], ["যা অনুমান করা যায়", "অনুমেয়"], ["যা চোখে দেখা যায়", "দৃশ্য"], ["যার মৃত্যু নেই", "অমর"], ["যার সীমা নেই", "অসীম"], ["যা আগে দেখা যায়নি", "অদৃষ্টপূর্ব"], ["যার বংশপরিচয় জানা নেই", "অজ্ঞাতকুলশীল"], ["যার স্বামী মারা গেছে", "বিধবা"], ["যার স্ত্রী মারা গেছে", "বিপত্নীক"], ["যে নারীর স্বামী প্রবাসে থাকে", "প্রোষিতভর্তৃকা"], ["যে নারী পুনরায় বিবাহ করেছে", "পুনর্ভূ"], ["যে নারী বীর", "বীরাঙ্গনা"], ["যে নারীর তুলনা নেই", "অনুপমা"], ["যে উপকারীর উপকার স্বীকার করে", "কৃতজ্ঞ"], ["যে উপকারীর উপকার স্বীকার করে না", "অকৃতজ্ঞ"], ["উপকার করার ইচ্ছা", "উপচিকীর্ষা"], ["যে অন্যের মঙ্গল কামনা করে", "পরহিতৈষী"], ["যে নিজের ওপর নির্ভর করে", "আত্মনির্ভরশীল"], ["যে অন্যের ওপর নির্ভর করে", "পরনির্ভরশীল"], ["যে মিথ্যা কথা বলে", "মিথ্যাবাদী"], ["যে সত্য কথা বলে", "সত্যবাদী"], ["যে অল্প কথা বলে", "মিতভাষী"], ["যে বেশি কথা বলে", "বাচাল"], ["যে কম খায়", "মিতাহারী"], ["যে বেশি খায়", "বহুভোজী"], ["যার কিছুই নেই", "নিঃস্ব"], ["যে ভয় পায় না", "নির্ভীক"], ["যে রাতে বিচরণ করে", "নিশাচর"], ["যে জলে চরে", "জলচর"], ["যে স্থলে চরে", "স্থলচর"], ["যে জলে ও স্থলে চরে", "উভচর"], ["যে বুকে ভর দিয়ে চলে", "সরীসৃপ"], ["যে যুদ্ধ করে", "যোদ্ধা"], ["যে জয়লাভ করেছে", "বিজয়ী"], ["যে পরাজিত হয়নি", "অপরাজিত"], ["যে দূরের বিষয় চিন্তা করে", "দূরদর্শী"], ["যে অনেক জানে", "বহুজ্ঞ"], ["যে সব জানে", "সর্বজ্ঞ"], ["যে ইতিহাস জানে", "ইতিহাসজ্ঞ"], ["যে ব্যাকরণ জানে", "বৈয়াকরণ"], ["যে ন্যায়শাস্ত্র জানে", "নৈয়ায়িক"], ["যে বেদ জানে", "বৈদিক"], ["যে আগে জন্মেছে", "অগ্রজ"], ["যে পরে জন্মেছে", "অনুজ"], ["যে একই মায়ের গর্ভে জন্মেছে", "সহোদর"], ["যে পথ দেখায়", "পথপ্রদর্শক"], ["যে পথ দিয়ে চলেছে", "পথিক"], ["যে বিদেশে বাস করে", "প্রবাসী"], ["যার কোনো শত্রু নেই", "অজাতশত্রু"], ["যার আকার নেই", "নিরাকার"], ["যার কোনো অবলম্বন নেই", "নিরালম্ব"], ["যা চিন্তা করা যায় না", "অচিন্ত্য"], ["যা কল্পনা করা যায় না", "অকল্পনীয়"], ["যা পরিমাপ করা যায় না", "অপরিমেয়"], ["যা গণনা করা যায় না", "অগণ্য"], ["যা বর্ণনা করা যায় না", "অবর্ণনীয়"], ["যা বলা হবে", "বক্তব্য"], ["যা বলা হয়েছে", "উক্ত"], ["যা আগে বলা হয়েছে", "পূর্বোক্ত"], ["যা সহজে লাভ করা যায়", "সুলভ"], ["যা অনুকরণ করা উচিত", "অনুকরণীয়"], ["যা অনুসরণ করা উচিত", "অনুসরণীয়"], ["যা পান করার যোগ্য", "পেয়"], ["যা খাওয়ার যোগ্য", "খাদ্য"], ["কর্মে অতিশয় তৎপর", "ত্বরিৎকর্মা"], ["দিনের আলো ও সন্ধ্যার আলোর মিলন", "গোধূলি"]],
+  ABBR = [["MOU", "Memorandum of Understanding", "সমঝোতা স্মারক"], ["GDP", "Gross Domestic Product", "মোট দেশজ উৎপাদন"], ["GNP", "Gross National Product", "মোট জাতীয় উৎপাদন"], ["NNP", "Net National Product", "নিট জাতীয় উৎপাদন"], ["CPI", "Consumer Price Index", "ভোক্তা মূল্য সূচক"], ["FDI", "Foreign Direct Investment", "বিদেশি প্রত্যক্ষ বিনিয়োগ"], ["VAT", "Value Added Tax", "মূল্য সংযোজন কর"], ["NBR", "National Board of Revenue", "জাতীয় রাজস্ব বোর্ড"], ["BB", "Bangladesh Bank", "বাংলাদেশ ব্যাংক"], ["NCTB", "National Curriculum and Textbook Board", "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড"], ["PSC", "Public Service Commission", "সরকারি কর্ম কমিশন"], ["RAB", "Rapid Action Battalion", "র্যাপিড অ্যাকশন ব্যাটালিয়ন"], ["BGB", "Border Guard Bangladesh", "বর্ডার গার্ড বাংলাদেশ"], ["SSC", "Secondary School Certificate", "মাধ্যমিক স্কুল সার্টিফিকেট"], ["HSC", "Higher Secondary Certificate", "উচ্চ মাধ্যমিক সার্টিফিকেট"], ["JSC", "Junior School Certificate", "জুনিয়র স্কুল সার্টিফিকেট"], ["GPA", "Grade Point Average", "গ্রেড পয়েন্ট অ্যাভারেজ"], ["CGPA", "Cumulative Grade Point Average", "কিউমুলেটিভ গ্রেড পয়েন্ট অ্যাভারেজ"], ["BTV", "Bangladesh Television", "বাংলাদেশ টেলিভিশন"], ["BB", "Bangladesh Betar", "বাংলাদেশ বেতার"], ["UN", "United Nations", "জাতিসংঘ"], ["UNO", "United Nations Organization", "জাতিসংঘ সংস্থা"], ["UNESCO", "United Nations Educational, Scientific and Cultural Organization", "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা"], ["UNICEF", "United Nations International Children's Emergency Fund", "জাতিসংঘ শিশু তহবিল"], ["UNDP", "United Nations Development Programme", "জাতিসংঘ উন্নয়ন কর্মসূচি"], ["UNHCR", "United Nations High Commissioner for Refugees", "জাতিসংঘ শরণার্থী বিষয়ক হাইকমিশনার"], ["UNEP", "United Nations Environment Programme", "জাতিসংঘ পরিবেশ কর্মসূচি"], ["FAO", "Food and Agriculture Organization", "খাদ্য ও কৃষি সংস্থা"], ["WHO", "World Health Organization", "বিশ্ব স্বাস্থ্য সংস্থা"], ["ILO", "International Labour Organization", "আন্তর্জাতিক শ্রম সংস্থা"], ["IMF", "International Monetary Fund", "আন্তর্জাতিক মুদ্রা তহবিল"], ["WTO", "World Trade Organization", "বিশ্ব বাণিজ্য সংস্থা"], ["OPEC", "Organization of Petroleum Exporting Countries", "তেল রপ্তানিকারক দেশসমূহের সংস্থা"], ["OIC", "Organization of Islamic Cooperation", "ইসলামিক সহযোগিতা সংস্থা"], ["SAARC", "South Asian Association for Regional Cooperation", "দক্ষিণ এশীয় আঞ্চলিক সহযোগিতা সংস্থা"], ["ASEAN", "Association of Southeast Asian Nations", "দক্ষিণ-পূর্ব এশীয় জাতিসমূহের সংস্থা"], ["EU", "European Union", "ইউরোপীয় ইউনিয়ন"], ["EC", "European Commission", "ইউরোপীয় কমিশন"], ["NATO", "North Atlantic Treaty Organization", "নর্থ আটলান্টিক চুক্তি সংস্থা"], ["ADB", "Asian Development Bank", "এশীয় উন্নয়ন ব্যাংক"], ["IDB", "Islamic Development Bank", "ইসলামিক উন্নয়ন ব্যাংক"], ["WB", "World Bank", "বিশ্বব্যাংক"], ["OPEC", "Organization of the Petroleum Exporting Countries", "পেট্রোলিয়াম রপ্তানিকারক দেশসমূহের সংস্থা"], ["CPU", "Central Processing Unit", "কেন্দ্রীয় প্রক্রিয়াকরণ ইউনিট"], ["RAM", "Random Access Memory", "র‍্যান্ডম অ্যাক্সেস মেমোরি"], ["ROM", "Read Only Memory", "রিড অনলি মেমোরি"], ["HTML", "HyperText Markup Language", "হাইপারটেক্সট মার্কআপ ল্যাঙ্গুয়েজ"], ["HTTP", "HyperText Transfer Protocol", "হাইপারটেক্সট ট্রান্সফার প্রোটোকল"], ["URL", "Uniform Resource Locator", "ইউনিফর্ম রিসোর্স লোকেটর"], ["WWW", "World Wide Web", "ওয়ার্ল্ড ওয়াইড ওয়েব"], ["LAN", "Local Area Network", "লোকাল এরিয়া নেটওয়ার্ক"], ["WAN", "Wide Area Network", "ওয়াইড এরিয়া নেটওয়ার্ক"], ["MAN", "Metropolitan Area Network", "মেট্রোপলিটন এরিয়া নেটওয়ার্ক"], ["ISP", "Internet Service Provider", "ইন্টারনেট সার্ভিস প্রোভাইডার"], ["IP", "Internet Protocol", "ইন্টারনেট প্রোটোকল"], ["TCP", "Transmission Control Protocol", "ট্রান্সমিশন কন্ট্রোল প্রোটোকল"], ["DNS", "Domain Name System", "ডোমেইন নেম সিস্টেম"], ["ATM", "Automated Teller Machine", "স্বয়ংক্রিয় টেলার মেশিন"], ["UPS", "Uninterruptible Power Supply", "আনইন্টারাপ্টিবল পাওয়ার সাপ্লাই"], ["USB", "Universal Serial Bus", "ইউনিভার্সাল সিরিয়াল বাস"], ["HDD", "Hard Disk Drive", "হার্ড ডিস্ক ড্রাইভ"], ["SSD", "Solid State Drive", "সলিড স্টেট ড্রাইভ"], ["PDF", "Portable Document Format", "পোর্টেবল ডকুমেন্ট ফরম্যাট"], ["GPS", "Global Positioning System", "গ্লোবাল পজিশনিং সিস্টেম"], ["GSM", "Global System for Mobile Communications", "গ্লোবাল সিস্টেম ফর মোবাইল কমিউনিকেশন"], ["SIM", "Subscriber Identity Module", "সাবস্ক্রাইবার আইডেন্টিটি মডিউল"], ["PIN", "Personal Identification Number", "ব্যক্তিগত শনাক্তকরণ নম্বর"], ["OTP", "One Time Password", "ওয়ান টাইম পাসওয়ার্ড"], ["SMS", "Short Message Service", "শর্ট মেসেজ সার্ভিস"], ["MMS", "Multimedia Messaging Service", "মাল্টিমিডিয়া মেসেজিং সার্ভিস"], ["ICT", "Information and Communication Technology", "তথ্য ও যোগাযোগ প্রযুক্তি"], ["IT", "Information Technology", "তথ্য প্রযুক্তি"], ["HIV", "Human Immunodeficiency Virus", "মানব ইমিউনোডেফিসিয়েন্সি ভাইরাস"], ["AIDS", "Acquired Immune Deficiency Syndrome", "অর্জিত ইমিউনোডেফিসিয়েন্সি সিনড্রোম"], ["ICU", "Intensive Care Unit", "নিবিড় পরিচর্যা কেন্দ্র"], ["CCU", "Coronary Care Unit", "করোনারি কেয়ার ইউনিট"], ["MRI", "Magnetic Resonance Imaging", "ম্যাগনেটিক রেজোন্যান্স ইমেজিং"], ["CT", "Computed Tomography", "কম্পিউটেড টমোগ্রাফি"], ["ECG", "Electrocardiogram", "ইলেক্ট্রোকার্ডিওগ্রাম"], ["EEG", "Electroencephalogram", "ইলেক্ট্রোএনসেফালোগ্রাম"], ["DNA", "Deoxyribonucleic Acid", "ডিঅক্সিরাইবোনিউক্লিক অ্যাসিড"], ["RNA", "Ribonucleic Acid", "রাইবোনিউক্লিক অ্যাসিড"], ["NGO", "Non-Governmental Organization", "বেসরকারি সংস্থা"]],
+  REAL_QS = [{"num": "primary2023", "q": "২. What type of noun is kindness ?", "o": ["ক) Proper", "খ) Common", "গ) Abstract", "ঘ) Material"], "a": "গ) Abstract", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৭. শব্দের ক্ষুদ্রতম অংশকে বলা হয়-", "o": ["ক) ভাব", "খ) পদ", "গ) বর্ণ", "ঘ) ধ্বনি"], "a": "ঘ) ধ্বনি", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "১৩. An ordinance is-", "o": ["ক) a law", "খ) a newspaper", "গ) a manuscript", "ঘ) a book"], "a": "ক) a law", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "১৫. The word 'respond' is -", "o": ["ক) a noun", "খ) an adverb", "গ) an adjective", "ঘ) a verb"], "a": "ঘ) a verb", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "১৭. NCTB এর পূর্ণাঙ্গ রূপ কী ?", "o": ["ক) National Cricketers Training Board", "খ) National Curriculum and Text Book Board", "গ) National Curriculum and Training Board", "ঘ) National Communication and Training"], "a": "খ) National Curriculum and Text Book Board", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "১৮.   What is the bengali meaning of 'time is up' ?", "o": ["ক) সময়সীমা", "খ) মূল্যহীন", "গ) সময় আছে", "ঘ) সময় শেষ"], "a": "ঘ) সময় শেষ", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "২০. Identify the correct spelling-", "o": ["ক) Perliament", "খ) Parliament", "গ) Perlament", "ঘ) Parlament"], "a": "খ) Parliament", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "২৩. 'কাক নিদ্রা' শব্দটির অর্থ-", "o": ["ক) কপটনিদ্রা", "খ) অগভীর সতর্ক নিদ্রা", "গ) কাকের নিদ্রার ন্যায়", "ঘ) অনিষ্ট চিন্তা"], "a": "খ) অগভীর সতর্ক নিদ্রা", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "২৯. 'দিনের আলো ও সন্ধ্যার আলোর মিলন' এক কথায় বলে-", "o": ["ক) সন্ধ্যাকাল", "খ) আলোছায়া", "গ) সায়াহ্ন", "ঘ) গোধূলী"], "a": "ঘ) গোধূলী", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৩২. কোন ক্ষেত্রে বিভক্তির প্রয়োজন হয় ?", "o": ["ক) কারক", "খ) সন্ধি", "গ) প্রকৃতি", "ঘ) সমাস"], "a": "ক) কারক", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৩৩. নিচের কোন বানানটি শুদ্ধ ?", "o": ["ক) নিশীথিনি", "খ) নিশীথীনি", "গ) নিশীথিনী", "ঘ) নিশিথীনী"], "a": "গ) নিশীথিনী", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৩৯. A synonym for- 'synergy' is-", "o": ["ক) autonomy", "খ) antagonism", "গ) alliance", "ঘ) conflict"], "a": "গ) alliance", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৪৩.  'নন্দিনী' এর নিচের প্রতিশব্দ কোনটি ?", "o": ["ক) মিনাক্ষী", "খ) সুন্দরী", "গ) ননদিনী", "ঘ) তনয়া"], "a": "ঘ) তনয়া", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৫১.  কোনটি মৌলিক শব্দ ?", "o": ["ক) গোলাপ", "খ) মানব", "গ) ধাতব", "ঘ) একাঙ্ক"], "a": "ক) গোলাপ", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৫২.  বাগাড়ম্বর শব্দের সন্ধি বিচ্ছেদ-", "o": ["ক) বাক্ + আড়ম্বর", "খ) বাগ + অম্বর", "গ) বাক + অম্বর", "ঘ) বাগ + আড়ম্বর"], "a": "ক) বাক্ + আড়ম্বর", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৫৭. The correct spelling is--", "o": ["ক) Perceve", "খ) Perceive", "গ) Percive", "ঘ) Precieve"], "a": "খ) Perceive", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৫৯. 'বেসাতি' শব্দের প্রকৃত অর্থ কোনটি ?", "o": ["ক) বস্তু", "খ) আশ্রয়", "গ) নির্লজ্জতা", "ঘ) কেনাবেচা"], "a": "ঘ) কেনাবেচা", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৬১.  BROCHURE Means--", "o": ["ক) Opening", "খ) Pamphlet", "গ) Bureau", "ঘ) Censor"], "a": "খ) Pamphlet", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "primary2023", "q": "৬৮. Which one is singular ?", "o": ["ক) Agenda", "খ) Hypothesis", "গ) Data", "ঘ) Media"], "a": "খ) Hypothesis", "cat": "শব্দ ও ব্যাকরণ", "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus", "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}, {"num": "ntrca17", "q": "‘প্রথিত’ শব্দের অর্থ কী?", "o": [], "a": "বিখ্যাত", "cat": "শব্দার্থ", "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়", "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/", "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"}, {"num": "ntrca17", "q": "কোন বানানটি শুদ্ধ?", "o": [], "a": "উপর্যুক্ত", "cat": "শুদ্ধ বানান", "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়", "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/", "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"}, {"num": "ntrca17", "q": "‘Invoice’ এর বাংলা পরিভাষা কী?", "o": [], "a": "চালান", "cat": "পরিভাষা", "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়", "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/", "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"}, {"num": "ntrca17", "q": "‘প্রত্যাবর্তন’ শব্দের সন্ধি-বিচ্ছেদ কী?", "o": [], "a": "প্রতি + আবর্তন", "cat": "সন্ধি", "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়", "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/", "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"}, {"num": "ntrca17", "q": "পৃথিবীর সমার্থক শব্দ কী?", "o": [], "a": "অবনী", "cat": "সমার্থক", "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়", "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/", "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"}, {"num": "ntrca17", "q": "‘কর্মে অতিশয় তৎপর’ এক কথায় কী হবে?", "o": [], "a": "ত্বরিৎকর্মা", "cat": "এককথায়", "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়", "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/", "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"}, {"num": "ntrca17", "q": "‘যা বলা হবে’ এর বাক্য সংকোচন কী?", "o": [], "a": "বক্তব্য", "cat": "এককথায়", "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়", "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/", "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"}, {"num": "ntrca17", "q": "‘রজক’ এর স্ত্রীবাচক শব্দ কী?", "o": [], "a": "রজকিনী", "cat": "ব্যাকরণ", "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়", "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/", "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"}, {"num": 44, "q": "নিচের কোনটি ‘অগ্নি’র সমার্থক শব্দ নয়?", "o": ["ক) বহ্নি", "খ) আবীর", "গ) বায়ুসখা", "ঘ) বৈশ্বানর"], "a": "খ) আবীর", "cat": "সমার্থক", "source": "MCQsir · ৪৪তম বিসিএস প্রশ্ন সমাধান", "sourceUrl": "https://www.mcqsir.com/2023/09/44th-bcs-preli-solve.html", "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"}],
+  SYN_CITES = {"অগ্নি": [44], "পৃথিবী": ["ntrca17"]},
+  ONE_WORD_CITES = {"বক্তব্য": ["ntrca17"], "ত্বরিৎকর্মা": ["ntrca17"], "গোধূলি": ["primary2023"]},
+  PORIBHASHA = [{"term": "Invoice", "bn": "চালান", "ans": "চালান", "note": "১৭তম শিক্ষক নিবন্ধন · স্কুল পর্যায়", "cite": ["ntrca17"]}, {"term": "Affidavit", "bn": "হলফনামা", "ans": "হলফনামা", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Agenda", "bn": "আলোচ্যসূচি", "ans": "আলোচ্যসূচি", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Amendment", "bn": "সংশোধনী", "ans": "সংশোধনী", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Audit", "bn": "নিরীক্ষা", "ans": "নিরীক্ষা", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Budget", "bn": "বাজেট", "ans": "বাজেট", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Circular", "bn": "পরিপত্র", "ans": "পরিপত্র", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Constitution", "bn": "সংবিধান", "ans": "সংবিধান", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Democracy", "bn": "গণতন্ত্র", "ans": "গণতন্ত্র", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Gazette", "bn": "প্রজ্ঞাপন", "ans": "প্রজ্ঞাপন", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Glossary", "bn": "শব্দার্থপঞ্জি", "ans": "শব্দার্থপঞ্জি", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Pedagogy", "bn": "শিক্ষাতত্ত্ব", "ans": "শিক্ষাতত্ত্ব", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Rank", "bn": "পদমর্যাদা", "ans": "পদমর্যাদা", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Revenue", "bn": "রাজস্ব", "ans": "রাজস্ব", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}, {"term": "Transparency", "bn": "স্বচ্ছতা", "ans": "স্বচ্ছতা", "note": "সাধারণ শব্দকোষ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি", "cite": []}],
+  EXAM_INFO = {"44": {"date": "২৭ মে ২০২২", "year": 2022, "slot": "২০০ নম্বর · ২ ঘণ্টা"}},
+  EXAM_INFO_LIST = [{"num": "primary2023", "year": 2023, "date": "৮ ডিসেম্বর ২০২৩", "slot": "প্রাথমিক সহকারী শিক্ষক নিয়োগ · প্রথম ধাপ", "count": 19}, {"num": "ntrca17", "year": 2022, "date": "৩০ ডিসেম্বর ২০২২", "slot": "১৭তম বেসরকারি শিক্ষক নিবন্ধন · স্কুল পর্যায়", "count": 8}, {"num": 44, "year": 2022, "date": "২৭ মে ২০২২", "slot": "৪৪তম বিসিএস · নির্বাচিত শব্দপ্রশ্ন", "count": 1}];
+/*==================== APP ====================*/
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+const BENGALI_DIGITS = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+function bn(n){ return String(n).replace(/\d/g, d => BENGALI_DIGITS[+d]); }
+
+const LS = {
+  get(k, d){ try { const v = localStorage.getItem('shobdokosh_' + k); return v ? JSON.parse(v) : d; } catch(e){ return d; } },
+  set(k, v){ try { localStorage.setItem('shobdokosh_' + k, JSON.stringify(v)); } catch(e){} }
+};
+
+let state = {
+  screen: 'ekkotha',
+  query: '',
+  theme: LS.get('theme', 'light'),
+  quizStats: LS.get('quizStats', {right:0, wrong:0, total:0}),
+  quizIdx: null,   // never repeat
+  answered: false
+};
+
+function applyTheme(){
+  document.documentElement.dataset.theme = state.theme;
+  $('#themeBtn').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+}
+
+let toastT = null;
+function toast(msg){
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastT);
+  toastT = setTimeout(() => t.classList.remove('show'), 2600);
+}
+
+/* ---------- citation helpers ---------- */
+const EXAM_META = {"primary2023": {"label": "প্রাথমিক সহকারী শিক্ষক নিয়োগ · প্রথম ধাপ", "date": "৮ ডিসেম্বর ২০২৩", "short": "প্রাথমিক ২০২৩"}, "ntrca17": {"label": "১৭তম বেসরকারি শিক্ষক নিবন্ধন · স্কুল পর্যায়", "date": "৩০ ডিসেম্বর ২০২২", "short": "১৭তম নিবন্ধন"}};
+function examLabel(num){
+  if (typeof num === 'string' && !/^\d+$/.test(num)) return (EXAM_META[num] && EXAM_META[num].label) || num;
+  return bn(num) + 'তম বিসিএস';
+}
+function examDate(num){
+  if (typeof num === 'string' && !/^\d+$/.test(num)) return (EXAM_META[num] && EXAM_META[num].date) || '';
+  return EXAM_INFO[num] ? EXAM_INFO[num].date : '';
+}
+function citeTag(num, opts){
+  opts = opts || {};
+  const cls = opts.cited ? 'cited' : '';
+  const icon = opts.cited ? '🎯' : '🏛️';
+  const dt = examDate(num);
+  return `<span class="examtag ${cls}">${icon} ${examLabel(num)}${opts.preli ? ' · প্রিলি' : ''} <b style="font-weight:800">📅 ${dt}</b></span>`;
+}
+
+/* ---------- renderers ---------- */
+function renderEkkotha(){
+  const el = $('#listEkkotha');
+  const q = state.query;
+  const items = ONE_WORD.filter(([expr, word]) => !q || expr.includes(q) || word.includes(q));
+  $('#cntEkkotha').textContent = bn(items.length) + 'টি';
+  el.innerHTML = items.map(([expr, word]) => {
+    const cit = (ONE_WORD_CITES[word] || []).map(n => citeTag(n)).join('');
+    return `<div class="card">
+      <div class="cardhead" onclick="this.parentNode.classList.toggle('open')">
+        <span class="word">${expr}</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="cardbody">
+        <div class="mean">এক শব্দে: <b style="color:var(--accent);font-size:16px">${word}</b></div>
+        ${cit ? `<div style="font-size:12px;color:var(--ink2);margin-top:6px">পরীক্ষায় এসেছে:</div><div>${cit}</div>` : `<div class="mean" style="font-size:12px">📌 বোর্ড ও চাকরির পরীক্ষার ট্রেন্ড শব্দ</div>`}
+      </div>
+    </div>`;
+  }).join('') || emptyBox('কিছু পাওয়া যায়নি');
+}
+
+function renderSomarthok(){
+  const el = $('#listSomarthok');
+  const q = state.query;
+  const items = SYNONYMS.filter(([head, , pairs]) => !q || head.includes(q) || pairs.some(([s]) => s.includes(q)));
+  $('#cntSomarthok').textContent = bn(items.length) + 'টি শব্দ';
+  el.innerHTML = items.map(([head, mean, pairs]) => {
+    const cit = (SYN_CITES[head] || []).map(n => citeTag(n)).join('');
+    return `<div class="card open">
+      <div class="cardhead" onclick="this.parentNode.classList.toggle('open')">
+        <span class="word">${head}</span>
+        <span style="font-size:12.5px;color:var(--ink2)">${mean}</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="cardbody">
+        <div class="synrow">${pairs.map(([s,m]) => `<span class="syn">${s}${m && m !== s && m !== head ? ` <small>${m}</small>` : ''}</span>`).join('')}</div>
+        ${cit ? `<div style="font-size:12px;color:var(--ink2);margin-top:10px">এই শব্দ নিয়ে প্রশ্ন এসেছে:</div><div>${cit}</div>` : ''}
+      </div>
+    </div>`;
+  }).join('') || emptyBox('কিছু পাওয়া যায়নি');
+}
+
+function renderBiporit(){
+  const q = state.query;
+  const items = ANTONYMS.filter(([a,b]) => !q || a.includes(q) || b.includes(q));
+  $('#cntBiporit').textContent = bn(items.length) + 'টি জোড়া';
+  $('#listBiporit').innerHTML = `<div class="card">
+    <div class="cardhead" style="cursor:default"><span class="word">জোড়া শব্দ (বিপরীতার্থক)</span></div>
+    <div class="cardbody" style="display:block">
+      <div class="synrow">
+        ${items.map(([a,b]) => `<span class="syn">${a} ⇄ ${b}</span>`).join('')}
+      </div>
+    </div>
+  </div>` || emptyBox('কিছু পাওয়া যায়নি');
+
+  // real cited antonym questions
+  const cited = REAL_QS.filter(x => x.cat === 'বিপরীত');
+  $('#listBiporitCited').innerHTML = cited.length ? `
+    <h2 class="sec" style="font-size:15px"><span class="em">🏛️</span> বাস্তবে আসা বিপরীতার্থক প্রশ্ন (উত্তরসহ)</h2>
+    ${cited.map(realQCard).join('')}` : '';
+}
+
+function renderPoribhasha(){
+  const el = $('#listPoribhasha');
+  const q = state.query;
+  const items = PORIBHASHA.filter(x => !q || x.term.includes(q) || x.bn.includes(q) || (x.exam || '').includes(q));
+  $('#cntPoribhasha').textContent = bn(items.length) + 'টি';
+  el.innerHTML = items.map(x => `<div class="card open">
+    <div class="cardhead" onclick="this.parentNode.classList.toggle('open')">
+      <span class="word" style="font-size:15.5px">${x.term}</span>
+      <span style="font-size:13px;color:var(--ink2)">→ ${x.bn}</span>
+      <span class="arrow">▼</span>
+    </div>
+    <div class="cardbody">
+      <div class="mean">${x.note || ''}</div>
+      <div>${x.term === 'Invoice' ? citeTag('ntrca17', {cited:true}) : '<span class="pill">সাধারণ শব্দকোষ</span>'}<span style="font-size:11.5px;color:var(--ink2)">সঠিক উত্তর: <b>${x.ans}</b></span></div>
+    </div>
+  </div>`).join('') || emptyBox('কিছু পাওয়া যায়নি');
+}
+
+function renderShongkhipto(){
+  const el = $('#listShongkhipto');
+  const q = (state.query || '').toUpperCase();
+  const items = ABBR.filter(([a,f,b]) => !q || a.includes(q) || f.toUpperCase().includes(q) || b.includes(state.query));
+  $('#cntShongkhipto').textContent = bn(items.length) + 'টি';
+  el.innerHTML = items.map(([a,f,b]) => `<div class="card open">
+    <div class="cardhead" onclick="this.parentNode.classList.toggle('open')">
+      <span class="word" style="font-size:15px;letter-spacing:.3px">${a}</span>
+      <span style="font-size:11.5px;color:var(--ink2);text-align:right;flex:1">${b}</span>
+      <span class="arrow">▼</span>
+    </div>
+    <div class="cardbody">
+      <div class="mean"><b>${f}</b>${a === "NCTB" ? "<p>প্রাথমিক সহকারী শিক্ষক নিয়োগ · ৮ ডিসেম্বর ২০২৩ · প্রশ্ন ১৭ · W3classroom</p>" : "<p>সাধারণ সংক্ষিপ্ত রূপ; পরীক্ষায় উপস্থিতি দাবি করা হয়নি</p>"}</div>
+    </div>
+  </div>`).join('') || emptyBox('কিছু পাওয়া যায়নি');
+}
+
+function realQCard(x){
+  return `<div class="card open">
+    <div class="cardhead" style="cursor:default;align-items:flex-start">
+      <div style="flex:1">
+        <div style="font-size:14.5px;font-weight:700;margin-bottom:6px">${x.q}</div>
+        <div class="opts" style="font-size:12.5px;color:var(--ink2)">${x.o.map(o => o.replace(/[কখগঘ]\)\s*/, m => m)).join(' &nbsp;·&nbsp; ')}</div>
+        <div style="margin-top:8px;font-size:13px">✓ সঠিক: <b style="color:var(--green)">${x.a}</b></div><div style="font-size:11px;overflow-wrap:anywhere;margin-top:8px;color:var(--ink2)">উৎস: ${x.source || ''}<br>${x.sourceUrl || ''}<br>${x.status || ''}</div>
+        <div style="margin-top:8px">${citeTag(x.num, {cited:true, preli: typeof x.num === 'number'})}</div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderPrashno(){
+  const el = $('#listPrashno');
+  const q = state.query;
+  let items = REAL_QS;
+  if (q) items = items.filter(x => x.q.includes(q) || x.a.includes(q) || (x.o.join(' ')).includes(q));
+  // group by exam desc
+  const byExam = {};
+  items.forEach(x => { (byExam[x.num] = byExam[x.num] || []).push(x); });
+  const examNums = Object.keys(byExam).sort((a,b) => {
+    const na = Number(a), nb = Number(b);
+    if (!isNaN(na) && !isNaN(nb)) return nb - na;
+    if (!isNaN(na)) return -1; if (!isNaN(nb)) return 1;
+    return a < b ? -1 : 1;
+  });
+  const numKey = k => isNaN(Number(k)) ? k : Number(k);
+  $('#cntPrashno').textContent = bn(items.length) + 'টি';
+  el.innerHTML = examNums.map(n => `
+    <div class="dhead"><h3>${examLabel(n)} — বাংলা অংশ</h3>
+      <p>${bn(byExam[n].length)}টি বাস্তব প্রশ্ন · প্রকাশিত উৎস মিলিয়ে নির্বাচিত; সরকারি চূড়ান্ত উত্তরপত্র নয়</p>
+      <span class="pill">📅 ${examDate(numKey(n)) || 'তারিখ যাচাইকৃত'}</span>
+      <span class="pill">${EXAM_INFO[numKey(n)] ? EXAM_INFO[numKey(n)].slot : (EXAM_META[n] ? 'শব্দ ও ব্যাকরণ' : 'প্রিলিমিনারি')}</span>
+    </div>
+    ${byExam[n].map(realQCard).join('')}
+  `).join('') || emptyBox('কিছু পাওয়া যায়নি');
+}
+
+function renderExamList(){
+  const rows = EXAM_INFO_LIST.map(e => `
+    <div class="examcard">
+      <div class="examnum">${typeof e.num === 'string' ? '🎓' : bn(e.num)}${typeof e.num === 'string' ? '<small>' + e.num + '</small>' : '<small>তম</small>'}</div>
+      <div class="examinfo">
+        <b>${e.slot} · ${bn(e.year)}</b>
+        <span>📅 ${e.date}</span>
+      </div>
+      <div class="badge"><b>${bn(e.count)}</b>প্রশ্ন</div>
+    </div>`).join('');
+  $('#examList').innerHTML = `
+    <div class="dhead"><h3>২০১৩–২০২৬ সময়সীমার নির্বাচিত পরীক্ষার সংগ্রহ</h3>
+      <p>বর্তমানে ৩ পরীক্ষার নির্বাচিত প্রশ্ন। সাধারণ শব্দকোষের প্রতিটি শব্দ পরীক্ষায় এসেছে—এমন দাবি নয়।</p>
+    </div>` + rows;
+}
+
+function emptyBox(msg){
+  return `<div class="empty"><span class="big">🔎</span>${msg}<br><span style="font-size:12.5px">অন্য শব্দ দিয়ে চেষ্টা করুন</span></div>`;
+}
+
+/* ---------- search ---------- */
+function rerender(){
+  const map = {
+    ekkotha: renderEkkotha, somarthok: renderSomarthok, biporit: renderBiporit,
+    poribhasha: renderPoribhasha, shongkhipto: renderShongkhipto, prashno: renderPrashno
+  };
+  if (map[state.screen]) map[state.screen]();
+}
+
+/* ---------- navigation ---------- */
+function go(screen){
+  state.screen = screen;
+  $$('.screen').forEach(s => s.classList.remove('active'));
+  $$('nav button').forEach(b => b.classList.toggle('on', b.dataset.go === screen));
+  const el = $('#screen-' + screen);
+  if (el) el.classList.add('active');
+  if (screen !== 'quiz' && screen !== 'exam') rerender();
+  if (screen === 'exam') renderExamList();
+  if (screen === 'quiz') newQuizQuestion();
+  window.scrollTo({top:0, behavior:'smooth'});
+  history.replaceState(null, '', '#' + screen);
+}
+
+/* ---------- quiz ---------- */
+function newQuizQuestion(){
+  const pool = [];
+  // a) real cited MCQs (only ones with proper options)
+  REAL_QS.forEach(x => {
+    if (x.o.length === 4 && x.a) pool.push({
+      q: x.q, o: x.o, a: x.a, src: examLabel(x.num), type: 'বাস্তব প্রশ্ন'
+    });
+  });
+  // b) synthetic syn/ant
+  SYNONYMS.forEach(([head, , pairs]) => {
+    if (!pairs.length) return;
+    const correct = pairs[0][0];
+    if (correct === head) return;
+    const wrongs = pickWrong(SYNONYMS.filter(s => s[0] !== head).map(s => s[2][0] && s[2][0][0]).filter(Boolean).filter(w => w !== correct), 3);
+    const o = shuffle([correct, ...wrongs]).map((w,i) => 'কখগঘ'[i] + ') ' + w);
+    pool.push({ q: `‘${head}’ শব্দের সমার্থক শব্দ কোনটি?`, o, a: o.find(v => v.slice(3) === correct), src: 'শব্দকোষ', type: 'মডেল' });
+  });
+  ANTONYMS.forEach(([a,b]) => {
+    const correct = b;
+    const wrongs = pickWrong(ANTONYMS.filter(x => x[0] !== a).map(x => x[1]).filter(w => w !== correct), 3);
+    const o = shuffle([correct, ...wrongs]).map((w,i) => 'কখগঘ'[i] + ') ' + w);
+    pool.push({ q: `‘${a}’ শব্দের বিপরীত শব্দ কোনটি?`, o, a: o.find(v => v.slice(3) === correct), src: 'শব্দকোষ', type: 'মডেল' });
+  });
+  ONE_WORD.forEach(([expr, word]) => {
+    const wrongs = pickWrong(ONE_WORD.filter(x => x[1] !== word).map(x => x[1]).filter(w => w !== word), 3);
+    const o = shuffle([word, ...wrongs]).map((w,i) => 'কখগঘ'[i] + ') ' + w);
+    pool.push({ q: `‘${expr}’ — এককথায় প্রকাশ কী?`, o, a: o.find(v => v.slice(3) === word), src: 'শব্দকোষ', type: 'মডেল' });
+  });
+
+  let idx;
+  if (state.quizIdx === null || pool.length === 1) idx = Math.floor(Math.random() * pool.length);
+  else { do { idx = Math.floor(Math.random() * pool.length); } while (idx === state.quizIdx); }
+  state.quizIdx = idx;
+  state.answered = false;
+  const item = pool[idx];
+
+  $('#quizCard').innerHTML = `
+    <div class="qmeta"><span>${item.type}</span><span>${item.src}</span></div>
+    <div class="qtext">${item.q}</div>
+    <div id="quizOpts">${item.o.map(o => `<button class="opt" onclick="answerQuiz(this,'${escA(o)}','${escA(item.a)}')">${o}</button>`).join('')}</div>
+    <div class="qcite" id="quizCite"></div>
+    <div class="quiznav">
+      <button class="btn ghost" onclick="newQuizQuestion()">পরের প্রশ্ন →</button>
+    </div>`;
+  updateQuizStats();
+}
+
+function escA(s){ return s.replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/"/g,'&quot;'); }
+
+function answerQuiz(btn, chosen, correct){
+  if (state.answered) return;
+  state.answered = true;
+  const right = chosen === correct;
+  if (right) state.quizStats.right++; else state.quizStats.wrong++;
+  state.quizStats.total++;
+  LS.set('quizStats', state.quizStats);
+  $$('#quizOpts .opt').forEach(b => {
+    b.disabled = true;
+    if (b.textContent.trim() === correct) b.classList.add('right');
+    else if (b === btn) b.classList.add('wrong');
+  });
+  $('#quizCite').innerHTML = right
+    ? '✅ সঠিক উত্তর!'
+    : `❌ ভুল। সঠিক উত্তর: <b style="color:var(--green)">${correct}</b>`;
+  updateQuizStats();
+}
+
+function updateQuizStats(){
+  $('#qsRight').textContent = bn(state.quizStats.right);
+  $('#qsWrong').textContent = bn(state.quizStats.wrong);
+  $('#qsTotal').textContent = bn(state.quizStats.total);
+}
+
+function pickWrong(arr, n){
+  const out = [], seen = new Set();
+  let tries = 0;
+  while (out.length < n && tries < 200) {
+    tries++;
+    const x = arr[Math.floor(Math.random()*arr.length)];
+    if (x && !seen.has(x)) { seen.add(x); out.push(x); }
+  }
+  return out;
+}
+function shuffle(a){ a = a.slice(); for (let i = a.length-1; i > 0; i--) { const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; }
+
+/* ---------- chips ---------- */
+const CHIP_DEFS = [
+  {id:'ekkotha', label:'এককথায় প্রকাশ', em:'🎯', n: () => ONE_WORD.length},
+  {id:'somarthok', label:'সমার্থক', em:'🟢', n: () => SYNONYMS.length},
+  {id:'biporit', label:'বিপরীত', em:'🔁', n: () => ANTONYMS.length},
+  {id:'poribhasha', label:'পরিভাষা', em:'📚', n: () => PORIBHASHA.length},
+  {id:'shongkhipto', label:'সংক্ষিপ্ত রূপ', em:'🔤', n: () => ABBR.length},
+  {id:'prashno', label:'আসল প্রশ্ন', em:'📝', n: () => REAL_QS.length},
+];
+function renderChips(){
+  $('#chips').innerHTML = CHIP_DEFS.map(c =>
+    `<button class="chip ${state.screen === c.id ? 'on' : ''}" onclick="go('${c.id}')">${c.em} ${c.label} <span class="n">${bn(c.n())}</span></button>`
+  ).join('');
+}
+
+/* ---------- install / PWA ---------- */
+let deferredPrompt = null;
+let swReady = false;
+const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isFileProtocol = () => location.protocol === 'file:';
+
+function setInstallUI(canInstall){
+  const top = $('#installTopBtn');
+  if (!top) return;
+  top.style.display = isStandalone() ? 'none' : 'grid';
+  top.classList.toggle('ready', !!canInstall);
+}
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  deferredPrompt = e;
+  setInstallUI(true);
+});
+window.addEventListener('appinstalled', () => {
+  deferredPrompt = null;
+  setInstallUI(false);
+  toast('✓ ইনস্টল সম্পন্ন! হোম স্ক্রিনে আইকন দেখুন');
+});
+async function doInstall(){
+  if (deferredPrompt) {
+    deferredPrompt.prompt();
+    const { outcome } = await deferredPrompt.userChoice;
+    deferredPrompt = null;
+    setInstallUI(false);
+    toast(outcome === 'accepted' ? 'ইনস্টল শুরু হয়েছে…' : 'ইনস্টল বাতিল হয়েছে');
+    return;
+  }
+  if (isFileProtocol()) { toast('Chrome: ⋮ → Cast, save and share → Create shortcut → ✅ Open as window'); return; }
+  if (/android/i.test(navigator.userAgent)) { toast('Chrome ⋮ → Install app / Add to Home screen'); return; }
+  if (/iphone|ipad/i.test(navigator.userAgent)) { toast('Safari Share (⬆️) → Add to Home Screen'); return; }
+  toast('Chrome: ঠিকানা বারের ⊕ ইনস্টল আইকনে ক্লিক করুন');
+}
+$('#installTopBtn').addEventListener('click', doInstall);
+
+/* ---------- boot ---------- */
+function init(){
+  applyTheme();
+  setInstallUI(!!deferredPrompt);
+  $('#themeBtn').addEventListener('click', () => {
+    state.theme = state.theme === 'dark' ? 'light' : 'dark';
+    LS.set('theme', state.theme);
+    applyTheme();
+  });
+  $$('nav button').forEach(b => b.addEventListener('click', () => go(b.dataset.go)));
+  let st = null;
+  $('#searchInput').addEventListener('input', e => {
+    clearTimeout(st);
+    st = setTimeout(() => {
+      state.query = e.target.value.trim();
+      rerender();
+    }, 200);
+  });
+  renderChips();
+  renderEkkotha();
+  window.addEventListener('hashchange', () => {
+    const h = (location.hash || '').replace('#','');
+    if ($('#screen-' + h) && h !== state.screen) go(h);
+  });
+  const h0 = (location.hash || '').replace('#','');
+  const start = $('#screen-' + h0) ? h0 : 'ekkotha';
+  go(start);
+  // offline indicator
+  const upd = () => document.body.classList.toggle('offline', !navigator.onLine);
+  window.addEventListener('online', upd);
+  window.addEventListener('offline', upd);
+  upd();
+  // SW
+  if (false && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    navigator.serviceWorker.register('sw.js').then(() => { swReady = true; }).catch(() => {});
+    navigator.serviceWorker.addEventListener('controllerchange', () => { swReady = true; });
+  }
+}
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
+
+<style>#installTopBtn{display:none!important}</style>

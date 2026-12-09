@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 417,
+  "text": "৪২৬৩ -_ _ _ _ বাল্যয়\nআপা যা) |\nআনলাম ঘটা   BAHARJog.   ALR গলায় ফুক্তার | TF Boyd\nমাক টা a hI |] i I (দল\nJudi  - [দলপতি _         ৷! | FARM বনে সুন্দর, | Hw? wef\nসের মধ | Le 1 ol [yy\nA        azar                         TH হয়ে চাদে | wa কিছুর পা\np                                           Tra                চেষ্টা\nFR TEনমড়াই | স্যমনা EE        JOA মাসে তোরা  | উদ্দেবের\nIN          বিবাদ __ ___          পার্বণ\n[Ron         TEE পড়া .                  বারো যাস ব্রিশদিন | ধর্মিদল\nলেখা             hk hu          Tom তু                     wer লোকজন\n[ল্য           NEA পড়ে THD              বরের ঘরে নিলী | Sm কুল রক্ষা ক\n[CA Er CT Ta         Rik ch NL\nFL | অতিরিক্ত সণবালি _ | pe তন্ময়\n1FT Fur        Ee: i            বিষের পুলি\nIRE | Tye wT                      1                                      ==\n1314 ame                                  TE Fn ._ / সুসময়ের ক\nরা po —\nতুল বা      লা,                   বিড়াল তপস্বী           ভণ্ড My, WE AT,\nlav       — [সাহস _                                                    wf Ay\nees — গস _ Ta নাযান্য উপহার\n|       '           PETER fag         বিড়ালের জড়ায় না + wl\nশি           hall                            Fr ———\n\nFo ——— লা.                   বিভালের ভাগে      FTE কিনা / |\nপে -_ _ _ ক্পটচানী_                    | at) ছেঁডা          -| tes wi ক\n                  নিন Maas           /                   | ems              |\nFm             ATE কর                 wrk | avr my\nMwy ma fF —— লে 1       TF অতে TF     | Ey\nfr —   + TA প্রদর্শন                  Fg             frat দুখ            ||\nজপ [১a]     রেজার\na শী         চুন\nRPT | rr                 res                  |\niad nF ——    gt               | ToRT am | Simei কান্দি Ar |\nNT | সামান্য rom:    =     |\nখাবা আম        কপ বাড়ি”              mn ফলা\nযি নেছ তার   অক্ষম |        ভি বিড়াল             -\nsl চক _ hit                TSP | সর্থথপকরা\nvw omen —— বুকের বাগার Tweem\nGN [owes               ECL কম [মা\n\nRN ও              Sree বেল       mem\nmow | To Ser | emi) স্বাদ—\nনন ম্লমর            Zan) SR      EES\nদা মেতে সন EL —               =    ~ চে জার\n\nST [Sema    fe usa¥ [Hees J\n\n&\n",
+  "engineConfidence": 44,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 457,
+      "confidence": 44
+    },
+    {
+      "rotation": 90,
+      "bnChars": 26,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 14,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:39:38.721Z"
+}

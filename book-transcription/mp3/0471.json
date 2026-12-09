@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 471,
+  "text": "Worm moe\nRE ahd Bi ~~\nক.hd                a.3 =\n«303                       y. Ah                             Pe\n৯ RE TDR SE শব: Sedan                                 i\n7. খনছীন                 A\nof, AT                        ঘ. FTE নং                        টউন্তযক\n4 নিধি'-এর হিপ্রীত শন্ড কোনটি? ১০১ at ow সিন ৫ ser sh (Py em\nরঃ যা Fe\nক. fm              খ. wm\na. aur                যয. Sw                  Hr\n+ cra শব্দের বিপরীত ot কোনটি? Wa So 6 RN ay\nক. FASE                   +. ইতিবাচক\nof, Fmd                                            [.\n++ সয় এন নিপরীতার্দক শব্দ বরা বন্য মন দন নাদ গাছ এ: গছ\n= fim               LE\nশ. প্রতিপরন                       TE                              mv\nTO vr ব্পিনীতার্ক শ্দ ফোনটে! রহম বা মন সম Sar গগন: ow\n3. সোফা              শ. অক়রিম\nগ. wT                         সব opi                  tom\nbE এর Fei শম্ম- ধর্ষন i ঘন দা sho: দয\noan                    +, Wed?\nগ. কালে                   © তিরন্সর                       wen ক\nbz বিপরীত ca বি বল en ফর কয ৭৭\nfra              v.®a\nগ om                     wd                       re\n[1     FRET. এর বিপরীত =m ফোনটি?100 on OY নও 6 লাক (PURER ok\nবেন মিসর) Ad yy FO TTS দম সন Oo A\nLET                  ve                        আচ\nsor    Foo\nক uficn Fate শঙ্ষ কোশটি? Reps\nLE id            bybal                 =v\nশ.দাচলা                ps     a\nbry ag feds শগ ' লগত\nক চুর                   © চালা                         wr\n.     a            লম রোগটি প্রFw তাক. oF Sma wd of ক\nJugR 1 #5 GER         ae. ]\nক.সংলবী                © wari                      LL]        «\na. nie prod fr dn AR hi                                    oF\n’   ye এছ fret পয ww « vs                            &\n».               q wm                   আদনান\noa                                            &\n৷\n&\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 312,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 36,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 35,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:43:53.863Z"
+}

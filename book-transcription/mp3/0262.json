@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 262,
+  "text": "পতি Tua,\nowt শব্দের sft] OER AT TH wR দি ৮ gy\nEvo TT $0 (TE EEL                      »\nTL                   4, RIT\n« প্বনেতওক               TET +3\n$ voi নটর সন্কিবিচ্ধেদ কোনটি? et Rt পচ ধুম তম '\nব.লৈ- এক              «Ft\nPET             uf + বক              -\n+ হী এর i রিচ্ছেদ কি! (না SER গান ধন্য এ নন শপ: YTS বয় fy,  ধ\nERE           v.34 FF\nLRGES |           ঘ.রবে+ ইল                =\n€ rw শব্দের সি Rm হচ্ছে - ডন Ee Tw !১।                          ষ্ঠ!\na [acme            ২. pur\nA, WT                    ©, পির্ি+আলঙ                         [S—\nক 'কলোৌবা' =o সন্ধি বিচ্ছেদ কোনটি? Tw Rem ERR AE SR)\nভু হণণতত। /         ২. চলে LY\nগু্য্বইতওন?           ans 4%              [\n₹ কোনটি 'লব্ণ' এট সন্ধি বিচ্ছেদ? or rare ke? বর «GR কষ পয, চাল Fo eg\nVER 35 অন্য) RTA IRR |\nTOMES              5% + জল\nগ.লে- অন                 Tm                         me\n€ Sift শদ্দের সন্ধি বিচ্ছেন-ক্গ্ধনে শাক ৩\nক.স+ক ইফ                  «AT + ইক\nq@              ঘ.নবো+ ইত                  Teme\nক নায়ক লদ্দের সঠিক RAE. ডে Rh দলীল!\nLEER অক            Mew\n7 নাই Eww           ছ.নী- অক                wy\nWa সন্ধিনিছেদ হল্ে - ঢল মার amie Sony aT 9 te Rel\nক.বি+ আর্থ                ব.বা- 34\n.                       nt\nnA ad            RIE               ,\nTIS শ্ষের সন্ধি বিচ্ছেদ- ag মলম রত্ন বিষ Xe Efe\nক. মোন - এত               TAG TS\n1\nগ. মুদি « অত           স্ব. মোড়+বক                 টা\n¢ রুনি TONE Da - og ঘন্যযৎ Ty চান আিপ্রর ner-iouc]                 |\n2.           সখ. চির + উনি             লে\nALR            x Ts + উনি              &\n&\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 393,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 78,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:08:08.493Z"
+}

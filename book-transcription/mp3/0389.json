@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 389,
+  "text": "ono\nw— am\nRe           সাদৃণ__            Was 7m             wiry\nEE _ _. -.  ail            দেবতার gm        wae নর\n[৩ ডং                Lom              AE Am em\noa থাক\"       রা      ঘবিত/বৃংহণ       oom পাড়ার পল [Th      i\nTnI              EE                  TE               কার               ]\nকোকিলের OFF                z                   ক্র নি         ww\nসিছের নদ [ডাক              Cod                  বীরের গর্খন             ny                 |\nrw ডাক            EC ETE |\nFEES _        [বকন EC         [ow | 1\nTWAT (EET     | TORRE           কলএন শক          Wry          1\nOIE শুর.      | স্কষ্কান          RR          Eid             {\nFron) bey Aa | T™al ECVE NC           3\nbE ফ্বনি --- এক কথায় কি বলে? cor ATR চে oy pe edt            ‘\n= fogs                   মঘ. কমন                                   i\n0. aE              wfrge                  চা     |\n' ক কথায় হাতির TE মন “চিন Rad Raa                                          J\noom               কে              ’\n1. Gime                        n=                              Som «\nEET Twa ok Foy Sirf\nTAT a               থ ছোট গোক\n০. wii সাফ                     ঘ. ইতর বিশেষ                          we          i\nfen Sa, এক কথায় প্রকাশ বন৷। PREPS\nক. করা                     ৰ.ক্রেষা                                        :\nwm                     তা. জিন                         =\nকোনটি স্কশ্বের ডাকঃ eee                      a            ann          !\nmele      eA গ কিধ্যব     ৮৮\ndle                              সম্না-_| EEE\nচতুর 70 সংঘ ৩          [যে      Ei TT +o\nters Sc BE IT > I     Es =i - Te]\nচতুর দেবা মাচ এমম FET MM —————\"\nচেখের gs না ফেলা      afr    চন রা\nfey wo এর wT TA                                                              s\n)                        সখ পরেছে                     den»         J\nও. we                9 Sere                            &\n4. dure                      A                    Ka\nws সংন্যোচন করুন চক্ষুর TT সংগঠিত ক        ure          tm  &\nERE]      4 DIE                                          A\nnN\n&\n_ / লং এ\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 300,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 34,
+      "confidence": 32
+    },
+    {
+      "rotation": 270,
+      "bnChars": 41,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:37:00.999Z"
+}

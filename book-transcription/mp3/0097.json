@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 97,
+  "text": "MRL তত ১ evi\nসার্ছিত্যিক শওকত                       দাগ\n\nদা\n\n«TAs আল FACT        মঘ. গেখ eR Tm             a\n$ পুনাসন্ধ কার EE RAআনে পি ঠন্ন awh ory op                   *\n\nকক. চারুন্দ CHAS               সখ Tm বসু\n\nএব. বিমল oT               9 আচ্গ্যক্বযার সেন              fo\n¢ Fm গঙ্গোপাধ্যায়ের চহলাম - I Fea wa) কাম রক ay\n\nকক. Fed                      ৰ. নীল লোছিত\n\n«Fpl                        u. জালপেচা                            [ম্পলে\n+ সীল লোহিত কার হানায়? কেনা es!\n\nকল, FICE TET            «7m a\n\nগ. রাল OTR নদু         স্ব. সমর সেন              me\nক 'দাদা ER আসল লাম কি Ae বিশ্িলের J i (Eo Re oon\n\nra, zu Sat ৫ রাস বটলেদ Af Ave al\n\nকু. আলম্বতী শযুন্টীনে           A, ওক এ ওসমান\n\nগ.ক্কান্ছী মেতে হেলেন        WU বোকপক্ছাব্কন বাল                  ক্স:\nbr ia ইনাম? ত্রবাযর Ama স পর MOF oy!\n\nকু. স্যযাবীচাল fas               A_ afr fd\n\nA, Mafams un               খ. সমরেশ বসু                     an\n₹$ ছ্্বনামগহ্‌ দুল নাম RAD সঠিক? Re নিপুরিদাল্ of be পন for cal\n\nক. শ্রম Eff aoa         1, THOT কসু-বীয়্কণ\n\n1, TA A017           স্ব. 4 Tw. গোসেন-কাছ্কেরম উন: গ\n++ ধুমকেতু কোন কৰির TA HR don নি গলা মন জব ১\n\nক. জঙ্িমউনদদীন               «, Bremen দাস\n\nপ. কাঙ্চী Tz ছসলাম                                                Loh\n* wen সিংহ এর চ্রনাম কোনার্ট? ল RTO HR\n\n* TE                     NIE                       an\n\nগা. Ff                      OT প্যাচ                           ’\n\n&\n&\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 443,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 12,
+      "confidence": 29
+    },
+    {
+      "rotation": 270,
+      "bnChars": 30,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:31:15.984Z"
+}

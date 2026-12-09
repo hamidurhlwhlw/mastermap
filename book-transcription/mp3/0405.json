@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 405,
+  "text": "2 aman\nদল মারতে ——\nL]পাক তাবে morn [wae               —\nfeds নাথ খাম আহে ঝ/ণিতে            _                         এ\nI umm\npa                           bisa]\nবান নিক কোনটা FAT এই safe লাই যাহার | Ney\nFE Lo             .               fh                        :\nFamamne\n[বার cd ds BE           fa         i\n[বেল ঘর Ben Ede কারে য়ে                  AF                            '\nGR 56 হয যে FAT, (Guam)                favre\n[exmmase               Ce N—\nকরনে 3 0 ছে         —_               ,\nবায় কিছুই নেই                                                                  Rev\nOT CT যে         ___ এ     নন নান     ;\nRE am পথ দেছান                                fie id                        ___\nfas                            [oT\nTRY RUOTR TO NITE                        2 pp\nTe উপর যুদ্ধ =e                      raf 00\nRRA কে ফে বিদেশ চকে Tee          Fa]        —_—\nWa SOND প্রা oye                       প্রকষ ১.\n[Momma          Tf       .            _\ni Tyg TF ima Bros                                  Te\nIMR বত দেখা থা জান: | এড                    —\nNXE সধ্যোই re               Tow\nJ Arne Sy Tia 13        |=          —\nটিত্ষচমের ছিতকম Thm ১\nNE কপ.         -—\ni Ee কৃ Tas] — 1% ww\nPEN) afm em                         oe 7\nমুষ্টি বারা sera ne am              a                 —_—\nলন ———\nLE যার         re     1\ni LT os lh\nNam    Tar    ’                     ——\nW rm li = ছাতড়েমনে _  _ . পরার\nনখ সুদরঙ্ধাদ ৫                 আপা\nনিছক ছে নিচেই সা 38.            আআ রী\nথে Hear নু নং দারা   J _ ঢালে\nAha লেম fon       রা          আতা\nNave বাবা gry ভয় যা, gg gw HOLT TTT ©\n&\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 261,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 17,
+      "confidence": 45
+    },
+    {
+      "rotation": 270,
+      "bnChars": 36,
+      "confidence": 43
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:38:25.343Z"
+}

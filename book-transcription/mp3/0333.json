@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 333,
+  "text": "a,\nin * অন! োন কান মাত! FI mr\nLE         সব. শব্দ শ্রত্যয     1\nx Fe                   ©. off প্রত্যন্ত\n, মকগ সাবিক LT কোনটি! ve comes rvs Sone 6 a ww  Bigs a\naC           15 + ক্তি           rod\ngE +E              NE FE\ngq CHR TB যোগ পঠিত স্ত্রীরাচক শব? eee co                   ৮৮\nLE                            দক্ষ টোল ৪ নে গা 2 vb\nFam মেপেনী।\n₹ TRAE প্রকৃত ও প্রতায় TTA > Mer cow স্ষির\n7 fro +m                 4m   Pe ney eta\no fro + এ                 ঘ. শিশু + ay\nf   Fos ফোন শদ্টি প্রত্যয় সাবিত 2 (2007 BR                  Fe 1\n» form                     v -\n4 fs ও প্রত্যয় বাংল;              ন                                   ড্র: খ\npad          ATCT A অংশের SCR বিষয়? A SR 9 ২৭\nn শর্ত                     - ৬৬৮১\n+ savas       PR হল ভর                  উ্‌ল'\noo pdbCm মরন নস নিল Tc FANG বম Se Td 0        ~\nR   গ. ৪ গকার                  by র্‌ ily\nকরি a প্রযৃতির সাথে Tas Ea mR *\nhai I হাঁ               o. Fo প্রকৃদ্তি\nLECT\n+    নিকা যা কাট wg বা শের - re       i            Pi\nby      i                    TE শঘ গঠন করে তাকে      i.\noma ema dd            hi\nক    firsts                     hil                          som\n~                             oa    y         a                                       hl\nআনন চকে পলে- (ঘড়ে শট1a 107 ya সদ খন মন্দoR এল\n7 fry       নল doko PT en i লী সন চাস tee দিRa\nন্‌ প্রকতি                 LAT\n+ waa                      6 কারক                        iad\nTR শেষে ্রতায় যুক্ত কমরঢুশেশা কিঠুক্ষি বলা গত পদ আগ শ\n২বাঞো Brie FT              +. ms fm\n+    নিয়া সংগোধন                 nag ow গঠন                     Son ও\nI cer sf wd ¥ gre ঘুর ri মিল de ঢালা পণ\nby hil            «cori\nPEL                   o wos                       bemr\nTP TR Faved ধতারের প্রযোগ \"দা\nFei                        v. চালনা                             wo রী\nগ. দিযখঞ্জ                   ঘর AE                         &\npe\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 404,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 38,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 36,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:21:08.067Z"
+}

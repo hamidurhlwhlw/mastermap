@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 89,
+  "text": "po স্পা\nhn সাধিত\nFirs FR\n’    re se        WWW.90 orm,\na      PPP                          [4\nq          [5.88           lg                             “\n¢    wm ২০১৭ RTE Ae        জাতে ST wen cy Tr Te mnt\na wo              A. Tf\non মেছদিদি                   9 for\noT STOR RT ST নাম Reva ieee        Yan\n» FOF ও FAG    ৭. দুরেণ এ চলা     রত\nশ. ম্ধুদুনন ও FEN          9 (গাদিন্দলাল ও are            ডঃ,\n+ কলা সাহিতোর ষ্ঠ ক্শোর চরিত্র কে? en vod few sto 0               নখ\na Iw                1 Ham\n1.99                   ua                       . We\nHVE TET আপজৈবানক BEI TE এর mw পর্বের সবচেয়ে a «\nআকর্ষণীয় 4এ Hem ' বাংলা লাহিত্যের of কিলের via Te\n& SET শরৎ্চত্ত চষ্ট্োপাধায়ের কোন উপন্যাসের Wi ? 7 ও Jom রা আন ia Tey\nরান! 0 cher dr oo)\n« Hrs            «for\n0. TIT                        ছ. মেবদাম                          [LR]\n+ TPE চরিত্রের 3h ARP. fo Ae nba mast নও\n>. ras            + RES\n1. ভাবাশত্তর                       TOY ge                     LL]\n₹ RGEH Tho মহেশ we প্রধান সরিত্র বে\" IT ERE\nক. চানিক্ক              FR\nn. WIE আলী              «THE                     wv\n4 few বোনটি শরৎ sis চরির For bow রুপ সলাত\n3 a=                 In\nT us                ঘ. সাকিটি             x\nAMY FEARS) TIGA IED avg এki’ar ao sfx      .\n+     hijel = উপন্যাদের চরিত? ১575০ পয] বন্যা থাং I x 06 চল না সদ\n»*\noad                     7 nttion বাড়ি\n. Was 7                     x. ar wm                  Pig *\n* বিদ্রোহী বালিকা oy fir কোন উপন্যাসের চিত্রা ET REN\nNT সংসার               PR)                   Per)\nগ. RE                  এ. চাঁদের FWP\n4   কোনটি লাল py উপলাসের off RTova IE\nq offer              [Rs               (1.0\nwwf                qu, IRE          N]            §\nক আলা Ga কোন উপন্যাসের Af:লা জল জমান                &\n¥ qq                           ©, দেনা পাওনা                       LS\n9. asm                        x. fds                        রী\n&\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 398,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 55,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:29:30.194Z"
+}

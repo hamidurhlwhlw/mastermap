@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 289,
+  "text": "৯৫\nসস কে suum\nকোন কোন ST, ed wang\nCRE ভোর\nwl                 |. বাংলা ode\n\nA. ft৮৮৭ কোন RCE মিলন (650 লা dm চাদ আতdyna Vy\n+       দনীদপ এ                         hid\n\nwn               র্‌\n\nar wh              vatdenn\n\nRTL          AERA ITY          aa\n\nহেড দৌশডি' কোন কোন ST WT গঠিতা Kimbo fave\n+  ক. ইংর়েদি। ফাসি           ব.হাবেছি + আরবি\n\nwo + আরবি       1 ইংবেন্ডি + agli       wero\n4 fr TOE  se 4 rv AR Deel re de or\n\nক তসেম শব্দ                      A. মিশ্র শব্দ\n\niT শছদ               9. ToT                      উত্তহৰ\ncolt সংকর শন্দঃ fam de oo\n\nক. গুকমশাই             ¥, WF\n\no. THAR                      স্ব. NIWA                         (= 1]\n4 চাকার বাবু' কোন শ্রেণীর শব্দ; meee)\n\nfy                        EW                                  :\n\n1 adzar             v. wel                  LLL\n1 নিচের কোনটি fig শব্দ নয়? মদে হমনমে৷ধানক ও)\n\nERLE LICE            ARE Hdd)\n\n[RTE             য.র়লিকলত                CL]\n\npe\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 208,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 22,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 26,
+      "confidence": 21
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:12:47.784Z"
+}

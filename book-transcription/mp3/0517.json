@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 517,
+  "text": "— ২৩\n\n[আআ     BAO COT Yi\n§ ম্সুপন পতের CTE কোল ART Tere awh sew লাত করেছে? [%]\n\n3, aR             vale\n\nLICL              গমনের                   Tm\n& জলঙ্গার : ভাগ: Tee Ghd বুদ্ধিতে ব্যবহৃত SEF জব RAPD পদ বিনাসেই oe\n\nTHEA EER WD. TARE ও আরাফ ,\n\n7\n\nক্র শদালছ্ার : যার TT শছের চচৎ্সরিত্ব 1 F হয়, তাকে TEER বলে: শদালঙ্কাড়ের হথ্য\nAAR যত Q(B\n248 একই শব বা শন্দ:ংশ এক বাক্যে Fim অর্থে ATF হলে, OF NE যৃযধ।\n\n& ত্তর্থালক্ষার : Te Ta ওলার্থের চযৎলাবিধু % TU তালে SbewR বলে TTR মগ\nTTI Geom, SEER, AEE, TOTS, Awe, frm gee £7\nরান ।\n\nFEAT : BET ও Boma অভ়োদন্ু LTT জন্য, উপল উল্লেখ ন। করিম তলে\nউপয়ানের Bory win afer ডি অলক এয -\nTARAS : S01 ছুলে (বাজে) Sn (EE) Al প্রণলে WRT TIS জমার\nww,\n$ প্রহিতো we প্রধানত কাত প্রকার? LA\nES               13\noa                                ce                                      Laid\n& fem Fam ভদ্র we args ফাকে শি বশে! peregrine\nibn                4\n=. বাল সে                 « SCE                    S|.\nশু মুভাযণ             wor\n&\n5\n&°\n&\niS\n২০.\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 316,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 18,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 15,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:47:18.051Z"
+}

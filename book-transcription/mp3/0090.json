@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 90,
+  "text": "লা —\nতর          owe cote __        FE.\nনল | emes\nRT eoe<m VR      .              .\nwomen ~  Tepesw | ___ _\nআল্মওল           চু.       —_—\nJase TT\naie দিত             * বাংলা SEE Em\nTames _ | 4 yes of (ore তিনি mam ag 7\news sen করেছিলেন |)        _\n1 + few তার ইপাথি।                         ্‌ঁ\nEy শখ           , * বংলা TR TW |\ni                          + fz যা বিরায়চিছেন: যবতও।       রানা\nWE RTT        + wie,                                      -\n| * Wn ATT প্রথম SND ওপনা সিএ ।\n+ TR ওটার WE ।\nWPLRNRIT | + সপরাজ্জেয কথানিটী\nসাইকেল মধুসূদন দত্ত       ; * বাংলা দাছিও| fares Sma -\n* আলা সদিতে FR se .\n, * এতক্ষন ছন্দের edn,\n' + বা” TEE re Fad কবি তালণ মার্তাক ও\n+ সর্তক Fes তিনি! ar ThE,\nরা                * 'দ্তুলোস্ধব' কনি।\naah      [ * Bh রীতির ded | (চদিত Mars om ovr Gt\nআয বু হলো co TE Er\n_               mag |)\nEa]         Aner  াা\n| * ফোবেৰ পাখি £ পতিকবিতার owen Tym ঠাকুরেন A\n1 ছিলেন তিলি। তই day ঠারুর ভাবে “ভোরের ote বলে\n'ববীখুনাধ TT Te                 _-\nThe ঠাকুর        RE SFT rE ey\n৷ ক Hany\nFg A ছোটপনকেব পলক hms, |\na                 2        pr A)                 5\nFr tC গণ (ফচ নে i ee]\n5      রে ৮০ * I eg              বের\nTH ২ সারত পির —e — -০ —] রগ\nRR 1Fre Tm বেল,\n—_— LEY                        S$\nরর\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 317,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 25,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 30,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:29:40.663Z"
+}

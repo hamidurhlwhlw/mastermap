@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 516,
+  "text": "MP3               — A tg,\nTTT      vb AEE (Senne)          রা\n+ FCT RITE WS | 47 বাংলা রূপ Que পবিতা।              - -——]\n» Tomer Th CE এ ধারান wt কবি।                                         !\n+ TEE VERA WY বাংলা FIRTH AB প্রবর্তক |\n+ ইহাতে চৌদ্দ চন থাকে।                                                                |\na pire oft xn.                                                        '\n|    TIT. প্রথম AD বলে JET ATT                                          N\nMeme Ate, . . ___ |             ”\n*__ _ ___ Cr A TY Ee rE\n4 What is 2 Sonnet: Nagi\nA. & [1500 spraaal mwre YA rilicism of a poet\nM4 saced sen? of epuied poet খ. A poem of fourteen lines     Sr\n& সমোতে ফবটি লাইন থাকে? Fw wR গুদ a NRA\n১০                     LE\n1:                     asl                           Pm v\n* সনেটের কাটি 'বাশ? dow ধম RY সরল i ER দত? fe LR rd সেক নদল ad\negy নোটে ae TER eR\nক act              «gn\nচে                 eT                       Tm\n* we Tel ons ভাষা থেকে Some Re ARPT a\n© ws             2, Tua\no, Fer          © oF                Aad\n* সনেটের স্রধয 'আট ef Fh হয়. ARATE RE a\nTF mo                 . $=\n«=p                         vm                                Lh]\n® NST শেষ ছক পতকিকে কী বলা হয়? Rien\n₹ wR              LI\n“I. 55a                     CR)                            Fam\n*$ পূদ্শিমৃদ্ত সংপ্রথম SG কে বচনা করেন? RSE coo\n২. WEE                   (NER\nতল. arm                       ©. woe                              kaa\n# Sonnet was first introduced in Bengali by : PX wal wei\nny\nFINI 7770 0117 KTE 10 ede oi দি sn টি WOR, Rel\n©. Rabindranath Tagore ২. Miche! Modhusedan 17313       “\nশ. Nazrud stam            ©. Sarynendra Nath Data        নয\nক iS3 করিম\n€ 10 ছুগপ an             নাশ কা\n\"61332 20303 5       ₹ 334cam (35                wm চি\n1     0 =n ক্ষেনে মাইকেলের আদর্শ ছিলেন- afin ty an ০\noY                        on                            &\nBLL               . ফাল                  তা\niS\nSl\n&\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 245,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 25,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 32,
+      "confidence": 30
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:47:22.149Z"
+}

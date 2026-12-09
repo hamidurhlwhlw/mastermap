@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 28,
+  "text": "Mera পা পাস্তা\nwww.bdniyog.com              fr\nর্‌         58,08 PREAH মণ aw\nom mm ice off কবি কেরন\nক চ্রিমন্ত                  M  phd                         চর: খ\n\"arm             লেন ene\n© কড়ুচা_হ EFT TR rae ১১ siic বা FRR | a বাংল সাহিত্যে tower\nSn wes IA    রমন     চু\n|'নানিদ্মা পা   Sn] mm pA rip J\ny Ter,        * চৈক্যালাযানত . বা Fo সীচডনোর ST rites . i\nTEE __ebwen LL —\nTu CATE 4 (ewes: mes ww dan Biden def\nক suid Fad সাহিজ :             _                     .\ni         A TI ER A (প্র TE) + শরুই-ন্মবাজ          + Tries\nLS]      ক UTI NED পরই TEE     H\n[oo      টা\nLY Yrewva           HRT FB কবেন। GTR ২০৭৭\nY=                   — . ১০\nayo av লোন দাগ   রে\nA wae    Bay                  স্তর: ক\n        ¢ Tr gal কে রচনা VRP ce BF, ধক rb, [or লাক\nবল fed Chew ToT wd বক্র cory arr Smet aot'১৬৭/আললার 6 তিল\ni                 FE 2ier WATE ; ০৫) Tw লিলিপয of om, «যনে! wo!\nক UP oR              © WW cm\nJ         গ ree ফোেসেন         স্ব সৈয়দ সুলতান                       কবর: ©\nএ দেশে gE কাত খেকে লিক goes\nআনলর্য vege শাক ফা ta coi FO স্কুল, তাদের ধর্মে wm\nHER wha,          CITE ANTE WT amo লাছে aff. ০০\nLIOR TE sb agg ও va                               o\n.                   :        3         আদি oy,                       of\nTI Desa ag gfe       of                 oF\nSS\n&°\n5°\n&\nকী\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 258,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 16,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:18:00.061Z"
+}

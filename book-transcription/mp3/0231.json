@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 231,
+  "text": "_=3\\ ই\n3\n*\n=\n; ও\ny ১\n<\no\n=\n০                              -\nরে\n৯১,\n%,\n৬১\n",
+  "engineConfidence": 47,
+  "orientationDecision": "rotated-90",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 0,
+      "confidence": 30
+    },
+    {
+      "rotation": 90,
+      "bnChars": 10,
+      "confidence": 47
+    },
+    {
+      "rotation": 270,
+      "bnChars": 1,
+      "confidence": 45
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:01:27.011Z"
+}

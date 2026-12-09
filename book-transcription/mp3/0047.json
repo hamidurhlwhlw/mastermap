@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 47,
+  "text": "এ৩\nনাল নর |\nmm আনত sti wi samy\nসন -___         TFA : CUT ART hres pee\n০                ও ar  |\nবাদ্য বম     নন\npk TRE]         aE       FT           Fo    — শত এড\n| A aT_ শর        ee আনা]         )\na                  য়ক্মজন্্য —              !\nEr Eat cu RE cio TE XLT\nসম\naE কর্ম                          পত্তিত্রাণ কাবা.\nচি              জাজ\nবিভিল afer              পরীক্ষার\n$ Tae BEE অন TAS REGAN যত মনা IN Sire\nক. মোঃ WOES TE            1. am Ee ¥\no ডঃ grew IEE            ম. WR] WEAN শা/               oma\n+ mam খী রচিত Em চরিত প্রন্থুতি. (ted wm grad dee)!\nক ৫৭!               সখ. LEE\n[৮                 wv fray                  উল্যা\n© com মাছটি মোহাম্মদ wren af wisp jon wre SE Tr বদ rod)\nRg AE           A fad:\nTREE 4 ANKE         Ny Ag SET                [8]\n¢ কোনটি হ্যবক মুহম্মদ (সঃ) এর FE an as SRE Taw Dem eR\nTET TOS 317142 0a, Ul fem ৪১ olor BES; ool]\nক ww                          শ.মরু ভ্ষর\nTerk                    ww PR                       wa\n¢ ন্সেল aft এয়াকুৰ আল চৌধুমী are da a mA\nwm চ'রত                   স্ব. লম্বা AEB TE IH\n+.   প. fog                           TATE           ]                Ld\nTR TH Efe Afr কে? Io vor যয ডান যেন Lo\nF মোহাম্মদ নাকরাম থা        খ. aw আলী গৌধুরী 5           করল\nপ. <q             x, CAE ATES জপ pon ¢\nForet afb রচায়িতা-. ছ nr হবে সং আঃ. wi peer ER fad\nA S017 vio 5 FRAN GT EATER TRL\nক, গোলাম cae                + age T= আগমণ               fea\nI. আবুল wg         '. ox; জাবদুল ২টি                A\n&\n&\n&\n&\n&\n&\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 286,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 21,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 22,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:21:02.629Z"
+}

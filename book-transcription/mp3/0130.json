@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 130,
+  "text": "দা\nদা                         Sou                          বা fy\nHATTA লেখক/ MoT TOM\n+       মোদের গরব যোগের আশা . আ-মৰি বাংলা ভাছা'........................... NONE নি\nTERR TO ভাল\n0. জনুলপ্রমাদ্দ সেন few গানেন Rom প্রায় ২০০টি তার TERM, মাড়ঙাহ৷ ও স্বঢাতির\nউদ্দেশে] নিবেদিত গ্যনগুলো wire ও ITE SMPTE জনসাধারণ wo\n(ofa CUT | পরবর্তীতে এই গানটি amir 23 আক'রে প্রকাশিত হয\n'বিডিন্ন প্রতিযোগিতামূলক dwn separ\n++ THO TH দেছের ACT, স্তা-ময়ি বাংলা 'সাযা'- কে লিখেছেন সপ Saw ৰং. বল\n0278 টান ও না wr টপ, XW TUR TY 1074]\n=n,\nTACT FR, ঘোদেৰ আশ Xf ব্যংল্য ভাৰা'-এর SHE কে? ave fines ™\n| ARR STE AY gwd; TITR TER AWRY sew আক, She Ney ॥ fly\nFES TET ors! RIPE FP S09 FAT FAR TAD 2500)\n3 Ticwmem ঠাকুর           ও. পরী ema ym\n     এ অবুলপ্রসাদ সেন         খ. কামিনী বায                 Tom ণ\nC=\n+ মেরা একটি ছ্কুলক্ে বাচাবে! বলে যুদ্ধ করি'...............................জাপেল মাহমুদ\n+ প্রাণের ATH রে বুড়ি হইলাম BR করণে ।”......................................, শেষ HT\n\"সব কটি খানালা সবলে দাও না WHER TET\nTNT RN, আয়্যদের এই বসুষরা................................. TSG যয\nFR IS TH একুশে ফেব্রুয়ার'.......... ১০০০ ১১০০  Pe 4\n©\n&\n",
+  "engineConfidence": 47,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 412,
+      "confidence": 47
+    },
+    {
+      "rotation": 90,
+      "bnChars": 17,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 9,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:38:47.187Z"
+}

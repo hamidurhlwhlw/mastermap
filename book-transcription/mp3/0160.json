@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 160,
+  "text": "পি না\nক শেখের কবিতা Aly SERIE FT\nক. Pre                     vei\nপগ শবেল                  ~. fev                        E\n¢ com Sm Tier Fm A Sl                             Fy\nক. fing                      ১৯৬৭ on\n© স্তাৰণ্যক                        © মাবে\n+ \"বে বাইরে STH মূল Bondi ছলো-- SH, FUP ও ঘড়ি, ফালা ও a\nrep কবি ₹ ওল দে Land FE TUT (FT Sr vag ph ঢা\nকুষ্ঠ বায়ে? over FORSTER কেন:                                               নখ\nক্ক.আতিপ ডাবের Teta       রঃ tam\nগ. aE                   যব. afin এন্রার কাহিনী\n$ Tet Th বালা? ia Raa                                         aa\n5. sir            IRIN\nনা           veg                 ba\nক চুবঙ্গ tal i Lh                       *\nঙ af                           1. ear\n1. seanrfadt            v3\nক TEE ঠাকুরের রচল- বি. মি\" Seed SOR er ০৬!    ডা\nক চড়                         «sé                              )\nryan                      © Iam                                mv\n& for A nm WE ফত্র AAT নিচেন ন্নকে Ber করেনছ A 3 সাজ ৬৯৯\nক. সুভাঘ চন্দ TS                       সখ. লোকনাথ পালিত\nল. Fey hort?            =. কালী TFA ইসলাম                   [>\n[3     wh ary তার রচিত কোন লাটকাটি কারী we ইসলামকে orf করেছিসেনা\nএ rere Eve «fv we রদ ART pos 3 দল TI OR WR a\nগা! WR AT দশ ক ধান TE যাবত\n3. মিস                             * ডাকঘর\nqT              ছু FPTEER                mr\n+       —— কোন ft Ty 03 Fiz; ow দস afer Fra reed ২০/৫/ ew do\nA. oma বালি\n© wana                     > hau                                  Po\nক যৃক্তকরবী Sd fon to\nx,       A           -\nরবীন্দ্রনাথের নাটক            2 তারা শংকৰ ATER STATA\n©. 190 বসুর Fay              >                                                1\n.               hv 4                ঘ. সৈয়দ শ মসুল হকের লাটব             Ww\nবট ro   কার লেখ? 0 i: ht Le Fs ফল\n«               had           2. মাইকেল মধুসূদন দত\nTrym ঠাকুর                                                                     4\n৮ কোর্নটনা টায়) এল ger সম গল গিরিশচন্দ্র সেন                          তর\nLT                    hou                                                 3\nx ~~          MCA                                             5\n3      =        Py                                      a\nরর\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 412,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 33,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 20,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:45:34.153Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 454,
+  "text": "MP3                          6৬০\nবরে ১১\nবিভিন্ন/গ্রতিয়োদিত্যমুণ্য গেরীক্ষার srw\n$ afi শছটির অথ Res ER শু বর adn ge             =\nTan\nENC]                   oT\nগা. লস্দিত              ww                   টয়\n$ “আনন্দ এর সমর্থেক শছ নয়. যা পদ দম দ্ুং:                            !\nLR]                        LR 5d\nপ. সূখ                                          1. fm <7                                           [\nও 'আনন্দ' এর সমার্থক WH নয়. fn ven ey\n3 THEW          Pe            1 Tm\ni, He                                             LO 3                                                     kL]\n© orem অথ fir কিন্তু mer অথ কী: wd EA ER ems aa\nFn                             দম ক দই\nERT]             war                 Wey\n§ TT শব্দের গুতিশব্দ নয় কোনটি” ছি মিমায়দাঁ fed\nক TH                             4. Seine\nশ স্থাত                            খখ ‘rem                                  wt\n& rou ডাচ শব্দের এতিশছ ল্য? জনি দিমাধল te Tie]\nকু. Fm                      Ll\ni. pai                             দু il                                      hid\n& ITE wu প্রতিশব্দ নয় CES ee mA লি ৷\nun. IT                          oq TIM\n0, (=e                    w fr                        Wn\nwig পন্দাটির প্রতিশন্দ- mARretiead ©\n& Tv                             Ten\n1.                                   0 TE\n& wa wf অথটি ফোস wr লা oie\n* To                             x                                                ‘\na pA                            wu dng                                   ha\n₹ -অস্িনিবেশ' শব্দটিব অর বি? pede ও ফ্ এ\nকক. অভিকচি          Fr              po\na wERTm                        1 Arms\nও ফোনটি সমার্থক গণ সয়; Pefierinsat\na, A                        ERG                                an৮\nTH                            ৬ Gam\n|           ++ কোনা সুল্লযের লমার্থক শব্দ সর prion Sot\n- Te                           u                                                ’\n3                      “  oH                            El iid                                  Ai&\n            oe reece)                                    oF\n‘             3.9%                Eb)                         Se\no stag                     x -                         Ela\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 321,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 12,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 18,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:42:30.817Z"
+}

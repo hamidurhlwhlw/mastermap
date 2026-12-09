@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 263,
+  "text": "-                                     ব্ৰ্ত্রন সন্ধি\n| WHT ও AAA -NXF য়ে সন্ধি হয়\nhihi        waif dniyog. crf       তাকে বান মি বলে\nwaa    + Teas\nAE খালি + বাক্চলংবনি\nes Tit SARE                     দিক 1 RT = Frfadn ৰা দিঙ্‌ নির্ণয়\n26 + WE = ITT                       TT « aR = বাগদান\nবরি - ছদ = পরিচহদ            দিক্‌ + ওল্ড =m\nBR + ছেদ = SOR                        EX + বাধ -তদসদ্ধি\nBe + শ্বাস = SHE              TR + মতন - তন্ময়\nকু + হার - উদ্ধার                     2% + WNT = Brey SAG\nউৎ + লাস = 3             তৎ+ রূপ 5 TM\nউৎ+ যোগ TAT                   সয় + কার = সংস্কার\nBe স্থান = উদ্যান                         TR + বাদ = MAM\n5 + B= = FTES                      FT + মাহ = WAR\n4+ নত - BEE               T+ চহ - Wa\nস্‌ * TER = Tg RA                 সম + ডাপ = দল্পপ/্‌\nWAVE =F                     TE r NF = মোড়ক\nLE                 IF + A = wh\nTHE - TR                  )      ws =8\noq + কাল er              ms + নাত যাচ্ঞা\nid না সছ্োললা                  পদ + হত সগন্ধতি\nFg NR = Tie                  7 + পিণাসা = FFE\noff - Fre = পরিক্ছাব                  বিপদ = সংযুশ = Reign\nRema = wry                  নিচ - = mw\nI - WH - AFR              FEET, ঘ = AEE\nসাদ * উনি = FMR                  হত তত = TAS\nফাদ « না - ক্যান                     চা - ধান = স্স্কাদ\n+ অক                            পানি + এর = ff\nERIE = অল্ক্কার                  বদ - GTS = FRE\nMAREE                       wo + ইসা\nRT = age                     £09 = 5%\nRARE CR         =i + হন্দ = 09\nএ  কৃষ্ণা দত _. Turf\n? নদ            বিভিন্ন প্রতিযোগিত্যয়দক পরীক্ষার EAE\n. a কোন সাক্ধা গলেনি fo Foe : পরচায পলক গর! aie        Ra\nhit                 4 হর সন্ধি                       re\n+ Ny সস্কি              ম. কোনটিস্থ নয               &\nhy al পায়ের শুদ্ধ HEATH কেলটি 7 foo তম বি.সি এস        রী\nfy  SR             o Gio IF                 my\nনস্ট             x, vr w=             oF\n",
+  "engineConfidence": 53,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 432,
+      "confidence": 53
+    },
+    {
+      "rotation": 90,
+      "bnChars": 18,
+      "confidence": 29
+    },
+    {
+      "rotation": 270,
+      "bnChars": 63,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:08:17.489Z"
+}

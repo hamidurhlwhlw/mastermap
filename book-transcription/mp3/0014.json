@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 14,
+  "text": "o                         wn fe ;\nMer\n+ tm থে বাংলা জমায় রচিত এটি AN BECHER GBCwhem           |\n- দযে        hil                           3 boo BAT ।       |\nwe                      ৷\nha 5১০১০ FFM WE 1 ৮৫০- daca BRT ।   |\nam wows walt পদ ৰা পাল er\nvars $: Fe Emm we: caf\nHI OTR হে      : oft\n«a PI Ed EWA\nRel; 5 gem ATTRA মতে: 30 কন।\nIE (HE TE         ; ১৪ J]\n£3 FR awe ite fe কে?\nTW : 5 IWS AEE Wal TR ৷\nhen মাকে         + শূহগ্য ৷\non pO বাড়ালি TT কে?\nTET AT                           Le     i\nWE FUN কোন WO রচিত        আপা\nEn Sherrer a ফেব চুকে রুচিক বয়েছিল কা এখন বলা সভ্য নয়। যে\nwire সপে ফিচারে ওকে WAFS TNT রা\nকেনে\nবিভিন্ন প্রতিযোগিতামূলক পন্মীক্ষার oa\n₹$ সবে বেশি RW TW গেছে ITA কবির ?।(৩৫তম কি/সি/এল।\nwa        «van       a\nail      Tt wwe তা                Pra\nক we সায়িত্োর WER gon fet: কোনটি 7 (৩৫তম Ra\n=. foray =m             « দোহাকোন\n+. erga wm       © ঘলোমতির গান              ECR]\n& ছাপা সাহিত্যের ae feta কোনটি! eg ye ॥ 18 co ca\nআফা _\nবংলা WD সবচেয়ে FRA থে পৃথির সন্ধান Wem পেছে আর ন্যে কি? দল মদ Ed\n[AT\nTR ANF wh মিদশন বা? Thr Sh ও Som worn adধলিঃ থান; ২০ ডানাদা‘\nSr: জোন ওজয প্ঠ FR E85 oF 8 ft uy নী খু L127 ২৫২ গস RK,\nTO PR oy ভর্ম। জাম লগে TR sy                                  i\nERC ER]             খ চর্যাপদ                                    ট\nR   \" Tha           LEE                 POMPE\n৮৬ দক্ক ৯৯৬;        গুলো DR TERY ANT করেণ? ey dre Lhd\nvara                                           E\n৬৯৮ গু                ৷\n৬. কোনোটিই *                               তা  ot\n&\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 382,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 57,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:15:47.125Z"
+}

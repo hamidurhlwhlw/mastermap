@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 411,
+  "text": "৪১৭\nMey —— ৷আআ ০০০০০\n’         পপ 1G Iniyog.  cut সদ দত  _\na rr   = EL -\npn                    =  EES          0a আবুল য়ে\nচো Ri | mew Rew\nআগে         oii are           EE ET]\na                Hua favs                         [ AT ডোলা           EE\nফেল | ওল\nলাশে বা্দলা            FBS IW                   Ela sd\nwm                                       পা    had\na ছলের Tm | 750A ঝাকি                                        :\nwns | যাব অনেক বুদ্ধি       | fm তিল,\nডলার              IE                 FETT TPS           ০৮০১৬\n-         আছে _ .__\nসদ ক fee\n|  pata             husk            =e, ধর\nfide                    [ Tee & [awa\nuF দি চল্য     প্রাণ বাড়ানো\nann                              am Ay\nঅপ [রা Cs]             | Ea RL IE TE)\n—              tam         Th                                                FTE নক নক\nmmf Tew IT |\nদপে হ্রস্ত লক্ষ | অহংকারের vw         |          .          7         »\nআটফপালে                 TE a\nbr শািহাস | ভাস্যের                      fan me |e\n[es            মা খাদ্য দে\nWire mics |r লোক ve              er                  ons\nপাজ্ন নত              Fiver SOIC              | -~ _\nacs যা          একমাত্র TE            eh       by ha\nআৰ সড়ি                                          | pam নম\nIFAT ছিল মারা | আলদাম্দে কাজ করা          জে  মস — Tamm\nRCT [তত          ”     == রা\n২      .                      আধা খোলা.\nng — mm) RR Ee\nRL ck |] [পভ 1 pu\n—          পদক্ষেপ                     ptr ol\nEEN] SAA | A Ew       (আত [foie\nচু o's rey         করতে AND শলি_       | re           fmm\n| XWin চাদ       Ci       BL gla Rg         3\nEY cana                on TTT               | অত অনয | অতি পস্মজ লা পুন            &\nEe =   Se Poe    lm Lm\" রী\n—      [আকা 7               &\nরণ\n&\nকী\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 281,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 11,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:38:58.029Z"
+}

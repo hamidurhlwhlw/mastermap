@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 432,
+  "text": "MP)                                Fob\nEE মঞ্চ\nERIE FORT পা]\nহাত AT (FET)            :          TH TT FATT কা,\ni                                                                  & হাড় apy\nছাতে WOT (WE Taw):          TEER awa WS www        '\nTe od (WR আলা)      :        সাহেবকে হাত TA শব\nহাত গুটান (কারে বিরতি)       :          হা ওটিয়ে বসে আছ ৮ Te\nহাত ছাড়া (TEE)          ঃ        BU) হাত খাড়া কারা না।\nহাত থাকা (প্রভাব)           ঃ        এ বাাপ্যাবে আম কোনো হাড় সেই ।\nছার পাচ [শেছ সমল)       ঃ        এ টাকা বটিই Rey আমা হাতের পাচ।\nMi হাতে wf        :        এ কাজের ২; ALE ফল পানেন।\nহাতে AF (fmm)         :        এ WAY খোকা হাতে খড়ি হবে।\nহাতে কলমে (FMR হবে।          ACG TT শিক্ষা কোতাি পিক্ষাহ চেয়ে La 1]\nহাত.ভারি (কৃপণ)              :          এর TR হাত.ডারি লোলের কাছে চদা ছেয়ে ঝ me\nadem (চুরির অভ্যাস)       3        “iced ছেলেটির sri আছে।\n         |       |\nAN TH (FH DTH      i        4 ছেলে বংশের সুখ TH eA\nমু করা [পাল TTA        :          এখু OY CRETE Tr করছে কেন?\nসব ছুট (পালগালাজের অব) 5        এ বাব গনি মুখ ভুটেছে ।\nমু ধরা [মুখের Tw AE ২ওয় ) :        Be বে J খাবে TR\nTY তুলে চাওয়া (জনুমহ করা) :          TMI তুলে চাইলে ভ্রবপাছ ব্যবসাহে লাজ BA |\n(FE)                      ঃ          Uz বড় TV নয় তত বড় কথা |\nERATE +-১ FITTEST এ পাশা\nমাদ খরা                [Elk                 meg             Tmefe .---\nme রাখা                  জ্বঘহ __                মাপা কারা Mem ART ___-\nমাথা শাওয়য        মবনাণকত।_ ETE বন ls গা.\nTH Tov        mwa 3g eal | RTT ০০০৭\nদেখো দেওয়ে         un EN চন EE\nমাতা ঘায়ানো _         Sr কয                 বাপের মাছায় ইত কেশ\nTOOT | বুদ্ধি খাটালো              mewn _ _ _। ক্ষেস্ধবা\nFo তাত বট দক        -        দ্য      ৰা\nre ০০০০0 o\nmm আম              flove ani      কাত wal enid\n| কল Torna fl mE ew\n| কাচ @           সামাল! সকার TR       ৮৬       Tn চুল যা,\nকচ বয়স [afer Ml mom _ [heed\nকাচ লোক: EE কী গাছ কা Es\nকী\n",
+  "engineConfidence": 50,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 611,
+      "confidence": 50
+    },
+    {
+      "rotation": 90,
+      "bnChars": 58,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 29,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:40:50.709Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 441,
+  "text": "wy very\nPR adhd সমার্থকা (রুপ PH) শিক So (de!\nছত্বরা |\nকু হাতি                  «am\nof, হরিণ                    w কুমির                       [TE]\n₹ সারি পরদ্দেব প্রতিশব্দ RAT? wr cre fro বাড 4 Wwe A 9 ar nk\nবাক মিছ ¢ TR wo\na.                      v7\nগণ. ey                    x. A                       উর\n+ কোনটি প্রাতশদ নর; বট” Reval On\n= Ie?       র্ল              স্ব. ল্যল\nof fen                   wa\na, WX                                                                                        LL]\n* 'বুরুয়' শদ্ের অর্থ কী oR ed WR চনত ৬৫\nক হায়ি৭               সখ. wm\nare                                      © afe                                            wn\n¢ far of কি? দি romeo saw and cd\na ame              কব হাতি\nগু BLATT ধান             uz                        রর: ৰ\n++ সপ own লযার্মক নয় কোলাটি? Nude apie এ:\nFe                          aE\ney                  v x                          [LX\n+ dtr av od ১\n=m                     ২. মাত\nগ ছুতাশল               ছ Te                    ছয় ক\n$m অথ কোনটি? AS\n=. Wn                        qT\npes      Fa       রক্ষক\nক রণ সমার্ক Aaa\nক সাগ                      os\n=n                    5                           LL\n৬ 'কাকেদর' শব্দটির wate wx. eran\noN                         প্‌\nof. gar                    ২ pt                         Son?\n৬ J; ed Fe ARTA ope\n& NK\nগা lent                             : : bed                                 sem\n& প্লে TON TINS fay\na am                 .\n\"ag                       N ঠা                           Pr   &\n$5\n&°\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 230,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 13,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 29,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:41:30.761Z"
+}

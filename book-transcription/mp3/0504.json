@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 504,
+  "text": "MP3.         - ew ০— Tt,\nA MEARE : বাংলা ভাষায় লচলিত বিদেশী শব্দের 0 ATR e প্রতিশতে পানাম\nশদঢ বলে। এব বেশির ভাগই এ কালের ওয়েল উপাহ্বণ .\nবিদেশী ww            tigate we    ৷ বিদেশী শব্ধ            Mesa\nAbgzig:nal      war         Lal ac ly   ঢা FU সম্প\nAnon0047    = |  San a     ’fra -\n' Amplnade                             Miviclche     HTH দি\n* Amplification    | iy Mince       Hw\nAllegory                           Mudemisn _. _ foes\n    Meteur          To\n   ]               Rehan ক্স\nডল |   ওল mmm _\n অবরোধ           00106              চু]\nBiography    Odds ane vey মাকে মাবে\n[Cumail  [wiwsar J Purdon [aso\n    চর ___\n EN]         Braman _     TYEE _\nCuveman|        FR             Provoke       [oem\n=] =\nCanleon         বা               Play uaa | Proves\nClimax       Ea IE   __ | বিদ্ __-\n[Deadlock আলাম JW Quack | TRE\nEyuativa        নেনে           Criarterly ___   bi\nEradicarion        উচ্ছেদ               Raulio            =\nUsecutive          fd)                 Relevant [প্রসব\nFase duly     আবদারী ও     51011. ক =\nFinal              ats               ৬0৮ Leave __ শিক্ষা\nকাত                                             পের    Li\n৮০ ক্ষত _ কু এ La\nEpicansin _ _ | srw         অল চর\nGeneral inanzger  মন্াবাবস্ধূপক     Sigma _ .. ০ TR\nGraduate    __lm=m         Sleeping panel 17 পোদ\nGlossary ___ _ Brorrie           মনও _ এ.   ie\n1Hydrogen  waa           Traian   Ee\nie - বান সরি __ লিল\n0)          WTS Tw        lake to tank রেস\nল্য\n&\nও\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 223,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 14,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 42,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:46:23.935Z"
+}

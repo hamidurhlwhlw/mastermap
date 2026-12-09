@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 173,
+  "text": "        srw ইতিবৃন্ত বইটি রচনা 0A. গা পরান deg\nবাং রক্ত                       wRID দ্ধ এ begs\nদীন ১ WWVORYRRG GOT\n, aaed টেন      _       ছ.লবে5 [ধা                 তে\nবদিকওয়া ও ভওয়াব-ই-শিকওয়াহ' অনুবাদ TBA 70s ফে? ikke মন im\n                                                                                1\nw\nক». ag কালায়                AFH TTR ইসলাম\nগড. মুহাম্মদ AEE             ETE গঙ্গোপাধ্যায়                    Toe\noma adeলে ye woe,\nক ১২2 Wim ব্লগ তত  নে LHe AT -\n+- বাংলা সাহিত্যে অবদাণ\nBAR| + প্রানাডাব (43 নার - Horm উপনাদ॥\n™          $_মাশুকের দবব্বাব               রোমের\nTO | + ভবিষ্যতের বালী Aree SEIS দেশ Bm Are fe.\nমুসলমালদের একাবদ্ধ হবার আহবান স্বনোন ।\n« area শিল্প\nক্লে 'শুব্ব্যতের বাঙালি', 'আন্মঘাতী Dud, wed Aww, wm wer 'বাহশি «\nবালা স্মহিত্য' গ্রচ্ুলোর রচয়িতা কারা?\nEn ভবিসা তের ব্যঙালি | প্রবন্ধ) ঃ এস ওয়াকেদ আলী\nAFD বাডালী (প্রবদ)ঃ? And চৌধুরী\nবাঙালীর ইতিহাস (প্রবন্ধ) £ লীহাএন্জন IT\nসাবাস NEE (প্রবন্ধ) 3 WET বু\nAR ও বংল সহিত (RG): © আহমদ TE\nবিভিন্ন প্রতিযোগিত্যমূলক পরীক্ষার                          |\n+ প্রাচীন বাংলার woe অর্থনীতির পরিচয় প্রথম কার জোন I OTP উল্লেখ কা ঘর\nie গন্য SO TFET TE? 203)\nFes ame are ইতিহাস'\n২. আংযদ শরীফের 'বাঙালী ও বালা সাহিত্য                              ঢং\nN pa সুৰের 'বাভালির নৃতাত্ত্বিক পরিচয়                             জগত\n4 TG মেনের 'বৃতং্বঙ্গ' deol   &\ney মাটির রচয়িতা এস ওয়াজেদ আলীয়২৫৫ Boy STREETER\nhaySFE Hoel       খ, ভনিহাতেৰ বাঙালি        SE wm\nBae &                     -           &\n$e EE ed!\n",
+  "engineConfidence": 49,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 621,
+      "confidence": 49
+    },
+    {
+      "rotation": 90,
+      "bnChars": 36,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 34,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:48:45.762Z"
+}

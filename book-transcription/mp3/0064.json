@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 64,
+  "text": "পাজামা\nঢেলে ট্যটো FRE\nre আপ [ef Te শত তা\nIf rem বশর       + Com ছে জাগা —— —— পাত\n(তাস        ই wd ঢা যারা\n[চা রা\nww ___ |  ——\n1             + Profi      — যর লাই wi ey\noe et  7  de           দেশে | ge RR TER A (en\n[বন তত [owoims (সার্ক খা ও\nমক\nvem tS fA em mei) রর\nERE)       [pool S—\nOw coo (A | * খ্রস্কজ ০ তে ০\nbe        sre             + জাত যাত্রীবপত্র\n|       Fp St TI\nfree [sof\ny                        « প্রেম Tra vy\n!                     « পালামো                 _                 |\n!         fia 1 থেকে ব্য                            —\nভিন্ন প্রতিযোগিতাম       সক্ষার ATH\n[3    Frost oth আগকাহিনী!Lo]৮WGP Fades ২০১৩\no   পাক্কা           ¥.\nগ. দুই দেখ AT নাম               LN]                                      Tue\n+       i ভণ কাহিলীযুলক Ty কোনটিঃ rd সং Fy Few 1\nৰা. feces ঢু Fv দিত     য় ০৯৮৭                             |\now টনের 'চাল মুদি              দর                          wo\nr hii wf কি ধসের রচনা? br Ry 1০৩                          |\n০                        ঘ. উপন্যাস\n7. ভমণ ald                      TEE\n$ স্মিচন ক্োদটি se why;    ৮০২                           bl\n₹. দুধ ছেশ, দুই মন       “ Tn as ol\nগ. জম                        ॥\nTE যেকে গঙ্গা                           উর:\nজী\n&\n",
+  "engineConfidence": 37,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 280,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 12,
+      "confidence": 50
+    },
+    {
+      "rotation": 270,
+      "bnChars": 39,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:23:41.402Z"
+}

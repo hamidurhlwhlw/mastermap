@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 287,
+  "text": "প্রা         nL\n—— WT\n,    a বোন আমার শব্দ? NE SE a oe meal\nকেজি            সখ. TER\nদ যন                    v. Pr            -                চক\npote BL ক্যারি sl\nhr wf CERT ভাবার? re Tn বণ                 ve\n¢    ৯৭] একা পিছন লন Te Iyt ৯পি prac xt   ’ ৮৮১০৮ hod\nLa ও মাদাম নিব CF TT. i OR                       hind             তু\npo                   একদা য়া ব্লাক খ de\nচপল                         VF\nvel                            এ ow\n1 ET কোন অদা ছোকে আশত? টেন       শিক্ষক             a. N\npi                             is           রত্তারি         Ae ও          wb\nLe                               Hi\ni       vee\n1 wr              ; Wren                                    vom\n»  TR I পদ্দ? La]                           A\npi                    , fet\nbe কোন দেশের zo Ss SS.)\n.ca           wrh                            i\n৭ পাLp     দ. যোঝকা                           LL\n»          3              বাংলায় এসেছে? on Fa Td Yom 5 ৮১১\n[ENPAR ct Ie cd                             =            -\n'  he                    vanh\nপদটি                        1 anh                                  LA\ni OI থেকে বাংলা ST এসেছে? tip dead\n৷ * চু                             সখ. ফারসি\nPo. Beda tore   a                                 =\nতে               ERTL)\nhid wit নেন                     AN Te]                                          Lad\nRL            ফাষ হতে এসেছে? meen\nPEALE]                            A\nTer a                                  wn                                                    ha\noa Nl)   কোন wy দেকে আগত? চার্চিল eR\nWor কোন,                      নি fad                       Py )\n৭ Prag শাখার শব্দ। চল জল 0 গণ wire wl দিন্দ                   g                    &\nay                      « iad                 mr              &\nঘ. বিল                    &\nওলী\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 246,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 40,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 44,
+      "confidence": 43
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:12:20.243Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 46,
+  "text": "www.bdniyog.com                       A\nMP)                             i ’    — Tay\nবাংলা এক্াজেমি (Hangla Academy)\n[7                               ঢালা বিশৃশিদ্াল্যযকুরে\nএন্চিষ্ঠাকাল        চর  _ 3\nrf   Te                om se ০০১1]\nকলা        3      sow সালাদ I\nSor reir va ore | mga ৫ - |\nবালা aEe Ek, |\nTFT eRe onan oy 0 RTs SUR OTB XE Ee পন্য\nSH fan ২০২১ সাদ RE ETA A ১৬ RRA evil: Many ছে? my 14\nfo fo TF oy কে গালক Eo Re এ\n= ১৯ Fore, ১৯৭০          * ৩ ‘Tm, ১৯৫৫\n33 eT ১৯৬       ছ ১০ TE, ১৯৭২              উত্তম\nক বাংলা একাডেমির মুল ভষনের বাগ ভি ছিল: এম Se ঘর oR দল নানা meলন\nTR, AL FT লন $050 লিয়ে RX Sy\n}            FW mkv               <. dlr করন\n৭ WEE apr           9. চায়েলি The                  Eo ক\n1    ক Which of (be fallowtny institution was creared due 40 language\nmovement” UF bee ও হয? om ave.ar)\n=r,\nETE আন্দোলনের ফলে ক্রেন AFT AR হয়েছছিস/ werWem ধা ৬]\n₹. Liiversity nf Dhak (ors বিশ্ববিালয়')\n¥ Bangla Acaceiny ঝা Fen;\n¥ Asiatic Saciery (এশিয়াটিক comin)\noes ARE GER)                       Fa\n| Saab vr tof vein rods sy\nfv a ME তো রা te ips ete cp A\n— TODA est own\ncaren WD of ঠিস ——\nPRN, = & Sai        হাল তক en প্রগ্রোত্তর               রা\nanil ০      ¥               &\nক. গোলান :ছাসেন            ৯ প্রেত নী :        &\n৭ ফাযিল ow             ম হা i Prt            nN\n- যার TE ছোসেন                 EX\nSl\n&\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 289,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 56,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 35,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:20:53.952Z"
+}

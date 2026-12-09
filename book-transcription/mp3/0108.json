@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 108,
+  "text": "না 0ট\nআ বাচতে কলে men বর AR oom OT TE ঝা\n® তেকাছে লিবেদি বাংলা oft টপ ।                 য়\nদিক পরিপ্রম ভোষি আরে AR | খত জিভ তাত yy “fa\noO সেই কানে কবে ACN\nসেই ACH বুঝে প্রন TRA FR | eo পপ THT আৰদুল fy\nBRE গ্রকখাটি Wa না জার,\nকেন পারিবেন তাহা end ওকবার,\nMw স্বরে mw,\nfaa পা তাহা,\nNel প্র কক যতন আবার\nDOG না MT দেখ শতবার ৷ ০০০০-০-০-------পোবিষ লা কালী FE rw\nআ। ছল Pv গা ডেছ্কা শিশিরে.\nTOC IMRA eevee tm না, কালী প্রসmn\nছ দ্য আচল হালে কি om\nমাত বেদন সহিত শবে?\nfor যাতনা বিচে Fla = fom            i\noy Wee দংশেনি য়ারে। -_...__remem FUT | যুষ্ণচন্দ্র যঙ্যদ্য\nআ লেন প্‌ ক্ষান্ধ In হেরি Ay\nBx নিহনে ফর পুরে gram,   EL gS TEER\nFat vrs op Hy\nTARR হয় tira, ..........._.ee RSE TEWR\n® TER ভাবি wy oe,\nকুড়ে ঘরে gE তর werwy,\nTF ধালি Torte i পে\nবদি বত কর পাও রোজ wm ................war সুখ, TET গে\nTEE raw ex ng\n2 শ্রিচ।\nএকড়ে A LE +R RW] এককে                                            &\nRi 3 TON                       i\n'           রে eT Fo\n1       = Te                                                               oS\nIRM ঘুম আসে নঃ একলা ছেপে রই। ........ককাজজলা দিদি. wrof\n&\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 379,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 38,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 71,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:33:47.046Z"
+}

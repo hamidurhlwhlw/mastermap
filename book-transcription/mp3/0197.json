@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 197,
+  "text": "২০৩\nMe            TT fee\nক নাগা FETE ETE কাকে বলদ রদ! AT\na            ২. RE\n+_ ৫ ধবল TTF          ৭, € লন TERE              প্লে\n+    a fa পজ্পাত্যলানের এককফন* STI 1 ল্য                 }\n5 সমংসেল                    i aE\n4 মোহিতুলাণ THAN?         ©. TEU                   চরর'খ\nজমিয় চকুবতী\nof ad Aes AFR SR TE IR Seven oma wos এত\nTh, মাটির দেয়াল . অভিজ্ঞ বু, MITRE TR রফটর সিল, THT Sie পু্পিত Troms,\nele y প্রতিযোগিতামূলক পরীদ্া oars\n+ RoE ছৃখের TET প্রমান আধুনিক কান যিনি ববীস্দুনাদের wf afi fee . কিনি\nহলেন-রবিবাগমন ৩ পাসপোর্টে JI TE পবিভালক-২০১৪/\n3, fr দপ্শ                   «TO rE\nদ.বিস্চুদে                           TFET বৃ                         Bw\n৯১৪ মালে ১৯ মে ১ ১ Tage ATA TER.             4  =\n:MATA ৩ স্তিক্ডের moval এয মুত়াৰরণ কাষেন                 |       !\nTR Gt Sn Seq ৭) এ \"ক করেছিলেন               রর     |\n[Eg\nLo)         pr a          er\n+ mH টোকেন ে STL ace 37 Zoe\n₹ পদ্মা AR WY EET AAT AT ATR\nউপস্বীবা তগল্যাদটির প্রলাশকাল swat |\n+ Tm নাচের ইতিকথা\n+ Svat কাব্য\n* Ergo জাঘক\nSome OTT agree যাকী\n[]   wor          ffm প্রতিযোগিতামূলৰ Citedrer Loh\nনি WMH কমন op লেজ wre en বর গত                   &\n.                   RS\n11 Basic দাপ            (rule Ria         LL\ni egy                (01 Tage TT       a\niS\n&\n&\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 366,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 26,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 25,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:54:20.114Z"
+}

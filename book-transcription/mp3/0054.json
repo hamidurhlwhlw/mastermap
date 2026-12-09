@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 54,
+  "text": "ape যাছিত্য\nMR ee যশ\nwww.bdniyog.com\n€ কোনটি town wp Ty thai ck dw x\n7 wu Aga দিন স. ফল্লাধে IIT                            A=\n7 অনুপ নিন        own নৌ        i\n& pm কলার কার লেখা? বি aR ELL CL]\nক. পুৰোধ ore                   Ll aden of                          ভর ও\n. ইমদাদুল ছক “মলন        u, \"eT\n[3      om oe  লেখক থসান আরিলুল wr চাল FET ot Gr\nক. যাগুনপাখি              x, Twa ললী                   _—\n+. ফামো নদী Fn         © tem\n& 'পাস সার af সদ বা বইটিব পেশৰ- lero চি গছ. ৭ 180:০6-০১।\nর₹. WTR TE              o FUP TO                         )\n«FE a            0, (T&T TEA dm ote:J Al\n+ amine সাদে ae FW ori                    of\nকু. TR TIE             oF IO\nof, FE MATE              © wr হাসল\n3 wm Ke?                                                     IY\nক ET STAR WA লেখা লং Rr কঠনে সাদা পরল ed!\nক. বেদম ome               + মোচাক্রদ লুহঙ্ষর রহমান\n4, 4% ওল্তনেদ সী            ম. Fl orn ছক                    উতর:\nক বেনের মেয়ে RT রুবিতা- ছটা ne হুড en at\n3. rm শর্ত            «, wed\n« WEE দত            0. TER IME              7:3\n[| “ARI JIT  j\nজআ লাকা PETE Ae বে Tia ith আঁভিনাযের Sen frm করা হয় ce নাম\nACE TAB Blan Fro জড়িত খপে, তাকে TO Loom ।\nজজ সাটকেন pk fam :\n+ Fara চিক vr নাটককে re চিল oft অগ কৰা যয!\nStade নাটক 3. Afi ate           a. শামান্তিক 70%\n+ 3000 Br ডেকে Taco পুলাগে EM জরা সায় :\n১ নাটক             ২. গ্রহন\n+ Wem fon একে দুই an লাটন fg:\n3 Ty             3 পারা\n+ WIR দিক থেকে নাটিকেৰ নিলণ দুটি :                                             ঁ\n১ wa             ৭ নাটক x soem,                                     &\nO°\n&\n&\nIS\nSl\n&\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 379,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 22,
+      "confidence": 31
+    },
+    {
+      "rotation": 270,
+      "bnChars": 37,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:22:11.970Z"
+}

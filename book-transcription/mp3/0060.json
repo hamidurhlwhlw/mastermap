@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 60,
+  "text": "Mes eT\nbaniyog.com\nFamous writer of Bengali Dramas বিদাত nif ABE fog\nডাক ead awe as)\nক. Nurul Mumun        নে মদ\nপ. Musiaha ali        স্ব Aby Zafar pbuidillah    ইতর্ক\nক নেযেসিস-এং লেখক কে Nie oh জন ভন oR Dey গা) দে ২৫\nwe.\nTITRE নাদেত্তবের লেখক Cor pul রক Wid 0 বিজন TR ৭৬০ « fs oy\nowe, স্বে odes শর TN | 4 OH PER ER TUR AR ET 160 বশ ধুগরী\nLoa BUSY\nIP om           «. দেলিম অল শীৰ\nn. Ph চৌধুর         ছ. আনার hed my          Tam\n* 'ম্যেদলিন' কোন জাতীয় ET 1১70 Haste am fives wed de 1016!\naw           «7c\nপ. Sem                  x fz dew                       =r\n+ GIT TRE FR চেন cy STE oO ১৬২৯ কিন্ত\nক. hep Sop            ৭. BaverR TR\n৭. AGHA ATC ৯ শ+       © SEER Togs                   তত্ত্ব\nব্যাখা Fw কোন Tres wR VR হয়েছিল TT ।                   :\n& দেল কম নাইকাটির mfr কে? Ge eo Yo ood\nvn gi           CRY)\n৭,৭৪৭ $171           Yara am ams              on\n++ বংশ্াদেশের একরূল ar TTR. i সর বং (গছ, gr my.       ্\npic bid            XT TH সৈয়দ\n+  neন্ট  frre যা মোদেও            TRA\nvan. rea rar wp বদ গণ TEL hen\nক 3h ont         paid    *\n7 Tan    + পলা ফল যায\nLO a TOT নাহ ছ, বাকক                   Ry\n2.                      IAS er wares,\nnga                  রঃ m\ntae ty           75 এল Tp                         i\nক. আস igh  TT I 3 রঃ ic ty                 sma\n©. মুল্য চৌধী                  v ভু লে\nTorus         hd\nক. Femi gলো TOV. দান oem a দয়,রঙ মনও০/       ঢা\nen মোজেন                হর To              \"                 [4\nTwn ras:           .                                       \"\nhemores    পাক কে রনা 20 orm ry i     bye ¥\n\"Yn ag               AT by ty      HE dre oo      ¥\n8. FreremyEY                             «\nআফর               ET I       &\nLS\n5\nKS\n&\n&\nSl\n&\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 296,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 27,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 29,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:23:02.492Z"
+}

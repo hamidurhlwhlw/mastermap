@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 115,
+  "text": "—_—\nকথ __  -     A iy\na যে খাকে TOTES        EE cor\n৭    পর বরেছের লাল cots ফান ey or যে rf ame\nnent                  A, mre d\npl                    uA Tey\naro SRT এক ব্যাখা TR CE fm av,                            os\n$ নক দেপেতে ঘুমিয়ে FTE Fray FR পংক্ষিটি ar কবির av ।\nPAT LEE                                                                                        bea\npp হক                    খ. গোদাম Ca\n«gen TEA               uw উদ্দিন\n+  wes পাগ শিদ্দু TF TE ।                        a\nPd fie 78 উলঙ্গ ।\nদ্তিশেছে নিশাচর গ্রাসে fy,\nama weer TAR পাপী যত নিঃস্বে।\nপাংক্ষিটি কোন কবির রচনা? সঃ foci we দল লে বড রগ ডং 1:\nক.য়যীন্লাথ ঠাত্বর             «. TRI To ইসলাম\no 2 AREA              WU. edd TTR                  LT]\n₹$ ow পথি ছিল সেনোর <n\nবনের পাখি fips বলে।\nএকদা কী করিমা সিলন হল দৌঁহে .\nHt fom বিধাতার 3c\nপম্ধক্তিটির TIE কে? 057 ঘর্ন ব্রি লা\" es তে\n3 রবীন্দ্রনাথ ঠাকুর             x [421% চ-+ভ\nএ মতোন্দ্রলাং দণ্ড                স্ব. অফিয়। am                  BET\n++ 'মনিভে ১াহি A wif TR ART TR AGT IE ave dng a সারদা\nEY)\nক. নিচার়ীদ ।ল চক্রবর্তী             ম. Ew ঠাকুর\nগ. AY মন্দার             © ¥&F ZS                          iv\n* ব্রে নস্রীল or আমায় কাঁচা ,\nTH ওরে অবুষ\nআধ-ছ্বরাদের ছা মেরে তুই ot\n- NM কোন কবির রচনা eT লগ দল সাপ ATG,\n3 Wma ym              «EF Ee TET\nগ গেলায় মোস্তফা             © TT যায়                  fons\n++ 'তবও বামে ন! যৌবন বে, WaT STA এই চরটিব FE নিচের ফোন Ld\nক. সুষ্িযা হায়ল               ২ eo wep ইসলাম\npe                                 উল\n+        ট্রাচার্য                            ভাজ শৈল আশত\nনস দিনে থেমে শিশিরের শ্ষের মত্ত সন্ধা FRA লেখা পয গা রী\nMy                                                                               Ng\nসু. শামসুর Tag                   «Es                     She\nTR দলে                  ছ. লীৰলনল দাশ            দা\nও\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 553,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 36,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 24,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:35:31.062Z"
+}

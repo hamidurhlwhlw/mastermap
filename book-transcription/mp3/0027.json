@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 27,
+  "text": "RL\nপা                               — সস সণ সাদ\nTET ¥% নন কে 7 [aga  Wav\nকঃ কানাহরি দর            খ. যানিক wy\nপ. ভাৰতচন্দর       রি          ৭. mm কঃ                            [A\naxed MACS ছনাতম        -l    IY           y\nক    Brak)                                 WIN rr den wa\nক. gpa ITE           শখ. sl\nগ ছোটপ্য                    NTE                      [CL]\n§ কে বাংলা STA কবি নন? VY en ee Wr SRL\nক. জ্ঞানসাল                 x ho 7\nn JPET            A                       Ll\n& Ow Tr সমুছের Reap মূলক- aim                             he\nF. TERR TAR ATR বর্ণনা খ, লোকমস্বীত\nগ. ধর্ম বিজ্দ্বক আখ্যান            শশী dork                        ty\n++ কোন ori fen Fro aoe ক্যবা রচিত! we yw ey\nক. লম্ষীন্সবেযর নেমী               wu, wd দেখা                       Le\nWAT দেবী             ®, বেন ও Br      ছক্নাগখ\n₹$ মদলকান্্র রচনার মূলে চলিস্গিত we কি? i ae ol weve der মা ন den ok,\nক. বালাদেশ পরার         - মে. ঘা দেব কর্তৃক ATS\nnF ও সকাসদের TERE সব. IHW Age CL Se\nক TN FTE AAT কো ছেল se দরে তন ed, |\nক fawn wy                CraEe            ’      \\\nগ. TTA wa                 ERT:                   Red\nক যনলামঙন্প'- এর লেখক mR                আপা\n=. কাত্তিবাম                   ৬. মালাধর বধ .. -\nগ. TEE ug                  *. কানা ETR        Sm\n* ৷. ++ Tm wa ছোগ পরার কবি? ie Od ow EN\nক দল্ম|য়ঙ্ল           ১ ৮\nLET TH                   TELL]                        [LA\n$ Tv iro when om কি! paid           -\n=,\nমঙ্গল কাবাধারার সর্বশেষ ক্রি A ফি ew en এ বি Jee\n-          #. fee aa                     ক TING বায়গুণাকর                ক্ম+\n»        TEI bs           © aff দর                      :\nচু   4 OT পরণনাৰ ME গ্রামে EA করেন- ee ও Te afican word\nv     পরিচালক.২০১৪!\n3          ক. «fous gph চতরবন্ঠী ব NOSE TOT                Fe\nEen gy                   হ. জানা eR\nচু ? বাল নিতে mig শেষ কবি সে? iw গাদন PS                  Ss\ng         ক Tummy an       Lo . * আর্ত IW                 ছল\nগ. রায় বায় ।                     © en মীর                      $\n.            oy                              KS\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 455,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 29,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 15,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:17:49.820Z"
+}

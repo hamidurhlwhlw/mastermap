@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 480,
+  "text": "P3                      8৮৬\nজা  :\nসম্বোধন পদে কোন ঘতিচিহণ Ane, si fw fmm Aw. 10)\nEF                «gm\nA. সোমিকোলন                            ম. SRE                                          Yo\nNTN ATER পরে কোন Wer ৰসে ?!        1                   :\nhil(মেদ AE al)                         Tp bs vy ve sbPee)\nক্.দাড়ি                             +. কোলন\nwT. FW                       w. ডাল                             =\nTTY সময় বিশ্রামের & Wa যে ফিক্রহুলো বাবহার করে থাকি              Pokal\n:                    , সেগুলোকে ক ap\nক. বিশ্রাম চিহ্ন                      স. বিরাম fiw                SYS\nগ বিভাজন চিহ্ন              x, TT চিহ্ন                 উত্তর\nদুটি পদের সংযোগচ্ুলে কি বসে? বে a 'চব)॥\n৩ ডাস                              থ. ETA\nগ. কোলন                                ©. [ERA ড্যাম\nকোনটি কোলন? nT                                                               he\nBos                        x1\nগ.:                                   w=                                        Ty\nব্বাক্যে স্রিকোলন VHA FT থাযতে Tw ace mck iowa fam svete\nwR (তরু শ্বীটি এ\nক. ১ বলতে [যে সময়             q, এক (TET\nপ. ১ বলার দ্বিগুণ সময়            ঘ. থামার SATA সেই                  উ্তয\n'লিচের ফোনটিতে বিবামচিহ্ন যথাযথভাবে বাবহৃত হয়নি? ux By;\nবা. TOE yh ১৯৭১            থ. ২৬মার্চ, ১৯৭১\na FF, ২১ ফেব্রুয়ারি ১৯৫১     ছ. পরুলা 2, চৌদ্দশত সাত         উত্তর\nগুম বন্ধনী সাহিত্যে ক্কি অরে ব্যবহৃত ইয়া? TOR RET বন! 1৫!\n© ads অর্থে                  + প্রগ্নবোধক ভর্থে\nof. বিরতি wt                       ম. rg Wd                         wR\nচারটি বিরাম fr মধ্যে পূর্ণডেংণ কোনটি? 1 GR FR TE ৫5 Yue)\nক FTF                              ছ দ্েমিক্োেলন\nগ.দড়ি                               ঘ, হাইফেন                                Ra\nস্বাংলা বাকোর শেষে ব্যবহৃত হয়, এমন বিরাম চিহ্নের A € WTR\nক.্৫ id                               *.৮টি                                      -\n# 4%                                =. 3T                      ]\nTR 2001 করতে হলে কোন চিহ্ন or rr দয রান পম)\n=. বিস্ময়                     «ANE                            a\n\"Tw                          v. ছাহফ্ষেন                       Raa\n&\n&\nরী\nNd\n&\n",
+  "engineConfidence": 50,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 576,
+      "confidence": 50
+    },
+    {
+      "rotation": 90,
+      "bnChars": 39,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 19,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:44:28.969Z"
+}

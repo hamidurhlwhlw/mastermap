@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 543,
+  "text": "—  an\neR প্রখানর্ত মামা\na Pos             Adniyog.com       LT.\nI                              La\n«8                     ue\ngw HT হ পদের দুই প্রকার । যথা-                    -\n3 AMET -        দর Ener     TREY ৪\ndr TE কাশ্যার্থের জলাতকে  ১৬৯৫    \\\nyrআহমদ শরীফের J কোনটি ?       ছয়,ভডকে  hid]\n=    এ\n্                      থ\ni অধ্যাপক TTT শরীফ ১৯২: ২০০০\n      ১৯২১ দলের\nরহ কবেন। তিনি ছিলে” মুলত শি'        ১৩ ফেব্রুয়ারি Ming       koe\nrf গরলোকগঘ়ন করেন।   মূলত শিক্ষাবিদ ও Aw । ১৯৯৯ সা kt\nJUSS                             PA ২৯ দেব্রুয়ান\n| কলা ভায্যর দি নি   ডি Palo) - |\n¥ ২০০৭pa  বদন চর্যাপদ আব্ছুত হয় কত সালে?\n1.3m সালে                     =. Shad সালে\nLU          2. ১৯০৯ সালে\nবায় লিখিত নিন আপদ ORT সংকলন চর্যাপদ! এটি        fA\nhabia বিলি”    1 5ট্টর TTA         + এটি নাংলা সাহিত্যে আদ্র\nচর্থ বিনি্চয়' সায় er পু       শত্তরী নেপালের রা\n!  নু জট NL,= AT =m করেন।         'রনাবের SPR IE Jot\nid               ছদ্মনাম?\n\"af দেবী               few\n৬ TRE surest    'ঘ. ঘায়াবর                sn\nSi)         BREE GUT\n॥ Ere ap Len ied ces Ar কিনি নবীন\nWigner!            a চৌধুরীর চুষনম de few FO\n৭.গারিচাদ গম াসের লেখক কে?\nযা qn TT      3 ormছটেশাধ্যা        ডর\npr TRE            wep STITT\nweRies a PR শির্তের উদ গা.\n১৭  করছিলে সত) লাজ Pere dee om | 90 তিন \"\nPe 1 করা হে ভা 'অল্লালী তাঘা' নে AE লতি ব্য! a শট\ngy বি কড়ি দায় fe The Srailed Child নাবে।                ঢং\nThe re)   শত থাকার Fs উপায় (১৮৫৯)                      &\nih     Minds            « আখাত্তিতা (১৮৮০)                5\nসন লি! and Ryots. Ferd ag AT wt ht\npe\n",
+  "engineConfidence": 47,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 525,
+      "confidence": 47
+    },
+    {
+      "rotation": 90,
+      "bnChars": 19,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 35,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:49:17.322Z"
+}

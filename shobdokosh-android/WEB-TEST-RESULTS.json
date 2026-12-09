@@ -1,0 +1,16 @@
+{
+  "screens": {
+    "ekkotha": 1395,
+    "somarthok": 2673,
+    "biporit": 770,
+    "poribhasha": 1633,
+    "shongkhipto": 9458,
+    "prashno": 10142,
+    "quiz": 170,
+    "exam": 527
+  },
+  "randomQuizKeyChecks": 100,
+  "localStoragePersistence": true,
+  "javascriptErrors": [],
+  "scope": "Desktop Chromium mobile viewport; not Android emulator or real phone"
+}

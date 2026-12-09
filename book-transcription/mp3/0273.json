@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 273,
+  "text": "রা. লা\ngh           মাকে\n,পদের মল অর 2 ঢ্যু কচ সর) নিট ven করে, তাকে কি বলে! সু\n- as শা                (Fay শদ\nLR                    0. cto 55                     tans\nমী খ্রনের পন্দ? owed \"লে Fv Te de ae)\nye                            «wit\n3 cs               prod\no Ta                  SA                      F<\nfs যৌগিক শন? WSR A nol\nofa                      :                                LL]\nyee To av. BE AR\n2 fF                z. সাধিত\n» দীপক                     ছ, ধাতিপদিক                      toma\nger wh দিক হয়ে কোন.শ্রেণীর লম: i de aod\n5. TPE             = if\n«fe                          © [UE                            mm\n4 fb কোন প্রকৃতির শন্দ। sm\nক সৌণিক                  x. aff\n+্ mmE                       © we                             sm\nbam (TAR পন্দঃ | £ বদ ae RI oF এনা $0 TR hm rR fe\nlr I bn fro\n3,5             খ. সান্দশ\nLE                         nT                             ট্রাক\n+ ATR A উদ্যহরণ কোনটি? of vo WR মাযার re Ro\n৮৮               বব. ফলক\nব বনজ                            ARE                                Tame\nYR কোনটি amr শৃশদের Sore: [দি গনি Ae of\n¥. itwg).~                        « বালার্ড\ny LER                      gh)                          LE\n4 THO a কোন cr শখ? রা লিদিগ 8 পদ গা\nক যৌনাক                শর\n[]   ¥ toes                   w Sef                       en\n৮৮০ দের Ber চলল dg ord\n- গারুণ             1 Tepe                 নে\nন্                     x, সন্দেশ           |      io iwi\nWG WaT । ar সাধশত কেন ধরণের শখ। ঘা HE\nক. তারিগবাচক                 *.লংস্ৰাপ্চক                     mr এ\n\"iow                          < afferme                                    S$\nS&F\nK;\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 284,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 46,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 29,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:09:38.861Z"
+}

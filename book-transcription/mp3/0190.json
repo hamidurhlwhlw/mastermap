@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 190,
+  "text": "Mpy 0\n& ree wht men li TE ey\nERT oa                    hd        4                    .\n_—                  WR গান\nen Ee EGE THT SA AA                     Tee\n€ কোন TT A apy স্থলনামের A নয়* Tm FORTE Treg\nঙ (না                    য নয ঢাগ।                           টা\nখাতে              চুাসিছু Rew                   [\nTIN TITHE FCC খাদের ঝর্থহ TTT) ETE                        i}\noF TeE ইসলাম রচিত নয় ফোন 9% eRe Et tr এ\n= ব্যথার পদ                     x নীল Gee\nwe                        * (HTH TEA                    Bar\nTE ERA SAT Te FER\nEATON TE নড়কল ইসলায় রচিত নু? La Tey dey\nল TER                +. fry AH\na wn             x, Z%E                  করতঃ\naM TET TA গে লাম AE oe এ বাখহু ।\n+ কারী নকল, DET TA নয়- ফেলে জল রব aig\n= Fae                         থ. বালুচর\ngw                ত্য TET                     WA\nwy ব্লুছ AE জা মটছিন ThE কলাগাছ\nক Tum কবিতাটি বালী নরারুল ইসলাম রচিত নয়? (4 নিল ১০০ NS)\na Gord             ২. যুযলোতু\nগা. ১৪০৭ সাল                       ©, ated                                   LL\nTATE ১৪৩০ FR hue nee? একটি কবিতা।\n\nlr Ae ০০ TITY ITS Cr T= AER 3\n\n+ ১৯৩৫ লালের ) BIE ফরিদপুর (AFL TET আমে TAG করে\n\nক তিনি পলির am aT অন aces                    ar.\n\n* তিনি চাহ। TR RC iter (ETAT (eben ।    (FY\nER UHL চালা TEER একটি SET                        চু    dl\nABEL ৩০ T THAT FTTH                                          )\n\n- FE meসেনের আনুখুলা TREE TATE\nwife সংযাহৰ পদে Ff Fa করেন,                            FP\n\n+ বিশ্বভাতৌ Rlawms ডাকে স্থালসূচক 5.6 fly           চ =k\nপ্রদান শর                                                              4\n\n+ ১৯২৬ সালে a) দার Fen একুশে পাদ লাজ ফর ———— |\n\n+ ১৯৭৪ সাপের ১০ য় ঢাকায় প্তলোকগমণ Tr                       BE\n\nNH\nKi\n-                                                              &\n-                                  ES”\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 384,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 32,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 30,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:52:35.135Z"
+}

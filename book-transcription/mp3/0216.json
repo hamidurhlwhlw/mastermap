@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 216,
+  "text": "MBS ay\n¢ Et RE Te, A ER MET Fo Ren Sef\nদ্য রফপ বিগ ২৫,                                                       টাল\nকব. (A ফতাটিতে          + রাখালী\nপ.ছাতছেনিণ                      ক সাথের মায়া\nক 'বাংগ্যদেশ Ty দেখে WHI FW TM Ee faim যার -~v\nFOE FOR ae] WTR TTR AE বাগ IE নৌ fie নাল  -\nহাম ao দল কমিশনের YE ARETE RARE hw ay pe ~~\nক ড.জাশরাফ Sid        « সৈর্ঘদ জালী আহসান\no, শামসুর TIA                 *. সালাউল হক                            Pe\n® TOE রহমানের WEY FR ET RET 055 ora SerF657 fr,\nফ. লোক TORR             + সহসা সটকিত\na Baie?                x. প্রথয় গান দিতীয় যুত্যুর আগে        বে\nক 'দ্সমন্কের মুখ্োদুখি ATR লেখা? সু ন্ললচে বল wen Fa Seg smhaig ]\nT সানাইল হুক         =, লামসূর রাহমান\nপর. জাহসান হাবিব       ©. Am শ্যমসুল সক                        Bo +\nক শামসুর FET কবিতা বইয়ের নাম. (7 ট্র Peg TE পালন aa)!\nফ. লোক (RR            1 স্রতিচ্ছিন wit ছলে\nশব. জেবের নদীর মেন ORT ম. ঝ্যশার PE                          me\n₹ \"প্রতিদিন ঘরহীন ঘরে' কান্যয়ছের রচয়িতা, TE ET SE EE ih oy\nক WRAR ART          § ATER IRIE\nPARA মহ।            খ. SRERR Af ২166           Tm\n4 শামসুর TERE GTS গ্রন্থ - (NT ¢ FREE SRT SIR NI (a ol\nFR fs         5. Tage Niexr\nগ যাগ BNE কি দ্রদাহ়স    যু জানের waved              [1 3)\nক Which of the following is a book by poet Shamsue Rabman!\nক. Roklokorobi          x. Kritadasher Hashi       দয়া তমরণ\n9. Bisher Bashi            2. Chilekather She pai\na. Bondi Shibir Theke                                 =\n¢ viv কুমি' RM কে রচনা করেল! vi mR vate x fw ewuw Ee\noT মেনে og Th oe ee শষ্য ww wh) শরণ, রর 4 AS SR APRN\nEi\n3. যেগম SUN কায়াল            ৯. DREN WEG                        a\nগ. শায়সূর রাহমান               «. (পাল্ণাছ মোস্তফা\n₹ ofa NR Tm ছে WR কার বলা? pe মা মাল Fn\nক. ord TEN ইসলাম         ব. নির্যালেন্দু গুণ                      রঙা\nগ পায়ু রাহয়ান             © তরি wie মাসুদ                pe 2\non বেলাটিং ও ধান ডানলে gE দেব Frege so গুপেতা (FI  &\nny                            &\nক. রোকনুজ্জামান ARC 5% শামসুর রাহমান                Jr\nগা. কাজী Tem ছসলাছ        ©. মুহম্দে জর ইকবাল       রত   ha\n&\n",
+  "engineConfidence": 48,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 595,
+      "confidence": 48
+    },
+    {
+      "rotation": 90,
+      "bnChars": 21,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 46,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:58:38.843Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 253,
+  "text": "hie.)\nwh me\nyew সমার্থক কোনটি! £2টু ৭\n5 wn               hd\npp                    ম. fase\n২ করনের অনা vr wi, অধ ব্য Td                  ৮২\n.    THT                 n\nN   a ee ee re ১০             CHL WR লোপ পেলে তকে Ty\n¥ চ্মীয়যল                    wt\no              মা. দ্বসেক্ষতি\n+ কোনটিই নয়                                               ৯\n্‌   ফোনটিতে ATT ঘটেছে? 5 কা চস যারে bt মালদা a\nক. 1]              প.য়শ্যর\nবা লুক                    ছ্‌, চন্দ্র                       TE]\n₹ পরের ই কার oF YR আগেই Th wom রীতিকে কি we i ঘন ora\nজান বদ তন Loot\nTw              + fag\n« af                    w, অভিশ্রুতি                          vn\n+ দুটি সমেয় wie পরিবার্তসকে ফলা হয়: AR ঢং:\nফ. অপ্গত             ক. পর়গত\n+. wha                      ঘ. অসমীভনল\n3. feelers                                                           [TY\nJ    Fahad পুনরাবৃত্তি না করে WA Tn 8, ডাকে Syn veo\nwl\n3, Tre            x ans        .\nদি   গ, ্মক্গতি                    ম. FRA                      ia\nTE TR EY ধ্বনির পরিবর্তন ঘটলে কাকে ফি বলে? Ae Gea AR\nFoun EL IW]\nTrae              vwe\nPAL!                       a                          tTny\nTS WY. এটি fy fo cop ve SE AT\nHi he                  Can                       কতক\nনি                                নত\ni      hl উদাহরন crv: চুমা dra RR বাদ এ\n|     * frp                 «- রিও\nনে            ¥                      mm ণ\n|       hitivo উদ্যচ্রণ কোনটি! RE RTS                                 R\ni     Lie os wg         u, পিশাচ — FF           wnwd\n+ 2      ew      &\n> বাসক mo বীতিকে বন্য হয- pA HR               &\n|     xie heyy             € 033.               SRE\nH       ERR]                    [IEEE                &\nগস\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 331,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 31,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 44,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:06:24.974Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 270,
+  "text": "২৭৬                                                                শাকর am       \\\n১৩. ব্যলা ব্যাঙ্গনবর্ণের প্রতিবর্ণের পঞ্চম বর্ণের ধ্বনিটিঢারি (ত 5s  ঢলে\nক, ঘোষ ধ্নি                «, অমোমদ ফানি                  4 ১২২৬\nof. মহাপ্রাণ ধ্বনি           |, নাসিকা দানি\n১৪.'মই' কথাটির ই-কে কী বলো! [জবি (ব ইউনিট) ১২-১৬/                  টিন                                                                                                    চু\nLoic                 of, WW                                                                                          2\no. fea          ঘ. ET            tn                                    £\n১৫. একটি ধ্বনিতে কয়টি 'প্রতীক' UTES হয়? [চাবি (0 ইউনিট) yy, ”ং                                                                       ©\nক. দুইটি           7, একটি                                                       £\nPR          ম. চারটি             ty                                    =\n১৬. ধ্বনির ঘোষড় অঘোধকৃ নির্ভর IE TR (ক ইউনিট) on yey                                   চু\nক, বাতাসের পরিমাণের উপর খ. EER কম্পনের উপর                                                                                                3\nগ. কষ্ঠানালীর গুঠানামার উপর ৭. জিতের উচ্চতার উপর       [.\nny\n১৭. ধানি ere নয়-/ছবি।খ ইউনিট) ০৫-০৬]\nEX          খ.ঠোট\nof, f=                   ঘ.কান                          LN\n১৮, WIGS শব্দ কোনটি? [চাবি (¥ ইউনিট) 00-08]\nক. ণর্ল                 x,\nগ.লিন্মা           wv. w=               টন:\nব্যাখ্যা: 'পরল' wo was ৷ অর্থ ছোট জলাশয় ৷ বাজনবর্ণে হয়টি ফলা রয়েছে: ga,\n2.37, ব-ফলা, TO, ল.ফলা, র-ফলা ৷ বাজনের নাযানুসারে ফলার TE ক্র ম.\nঢু                   শক্ত, নিন্দা মুক্ত বাঞঙন ৷\nচ                      ১১, '£' এক ঘকার- [ঢাবি (খ ইউনিট) ০২-০৩]\nঢু                   ক. fom ধ্বনি              খ. 'য়' শ্রেণির ধ্বনি\noC win ধ্বনি     মম. 'হ' এর ধ্বনি           উর:\nIra: “/ (বিসগ) FOU 'হ'-এর SER প্রাপ্ত ধানি। 2-07 উচ্চারণ ঘোষ কিন্ত '-এর SEI\nRY পারবডজন\nfifa or ত্িজেএস (সত্তার জজ) পপ্রিলিবিনারি\n১. নিচের কোনটি ধ্বনি পরিবর্তনের উদাহরণ নয়? [৩৫তম বিসিএস!\nক. প্রাতিপদিক        3, অপিনিহিতি             a\no. অক্ক্রিতি                 ঘ. ধ্বনি-বিপর্যয়                   wa:\nTG: eR নাম ww এাতিপদিক বলে: ardor ধ্বনি পরিবতর্নের STE\n",
+  "engineConfidence": 60,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 31,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 220,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 724,
+      "confidence": 60
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:01:35.279Z"
+}

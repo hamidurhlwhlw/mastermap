@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 95,
+  "text": "MEL মম,               22\n- চারে\nরিচেন কোশজন Fra fifa        HAT\nLJ    + gia Tre      Www.ies aLETT yy;\nwag বহমান               omar cme\n[Xm ও প্রকৃত নাম |\nCo                       প্রকৃত নাম |\nবড় চত্ীদাদ    .             a ৭৫\nহ্াুস্দিহ ITE              _ Tru াকৃৰ\nFm                           টা Ba\noye firs                         FE\n3                _          we\n-         বাদ wi\nree   নল       Rank word\nসুন্দর         . Ameen\nমাগবর / | fem mm\nPARA RSE | rin am\nmeh Fam mire                  fi wee r=\n Te ve\nIIR                     _ Imm am awd\nBET ₹পচা                            Fog সিংহ\nমাস                        fqn খোর\nপরশুরাম                              FETA বদ\nref দেবী                     Ifter কুয়া দেল\nRi]                               Sogo তপ্ত\nwars                 | yd afar\nজরাসন্দ'                          Ce লক . |\nদাদাড্ই        ্              AEE ।\ntw _           ih Te হল\nWTAE                      |      Cia] (tai)\n.     বিভিন্ন পুতিযোগিতামুলক ARR TERE , য্ছ ও\nBanaful is the assumed name of which weiter\nae,                           i rf\n.                                     x শবে\nবনফুল' কার চদ্বনামঃ [2 2০; for * লং.পাon AE দশ এ\n166m arm মি Taw sx sm PE  piv TLE\npad মান দান ১৫১৪ us দম RoE                         ।\nA                                                   ক এ\n.                             pond সিম ২\nক Shirshende Mukhopaddhay *- দম S9 <\n*. Tarashankar Randopuddhay  V-                &\nকী\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 217,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 10,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:30:49.178Z"
+}

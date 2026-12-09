@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 363,
+  "text": "| মম,             জেন. |        ঢা & SAE\nষ্ঠ তীর বালা প্রশ্নপাঠ\n1                                                                                ৩৬৯\nপক্ষ বা পুরুষ ও বাঘ? অনুভ্য\n|                                                                                                                                                                  I]\ni                                                                                                                                                                  2\nc\nত্রিসিএস Taz ত্তিজেএস CRN জজ) পল                                                                                      টু\n১. নিচের কোনটি যৌগিক কালের উদাহরণ নয়? loro দিসি           a                                                                                               E\nক. করেছি                    খ, করছি               এস]                                                                                             8\nগ. করব         W, করছিলাম                                                £\nরাখা:                                                             উত্তর: গ                                                                   2\nকনর    | তবিধাত ঝাল                                                                                                  ড\nTE | পুরাদটিত কমান ae 7 we                                                                              5\n= VT বামন 1 অতীতক Ty af                                                                                                                             &\n+             মঘটমান বর্তমান ৷ অতীত+ Th ef ———\n| ২. কোনটি অনুজ্ঞা? ২১৪ বিসিএস!\nক, ছুমি গিয়েছিলে                = ofa\no, তুনি যাচ্ছিলে                   মঘ. তুমি যাচ্ছ                           উত্তর: খ\n7 ST, অনুরোধ, অনুমতি, A, অনুনয় প্রভৃতি অর্থে বর্তমান    Hews\ni pd w= free যেরূপ হয় তাকে wr পদ বলে। oT এবং Sew কালে\n৩. কোন বাক্যটি দ্বারা অনুরোধ বোঝায়? [sven বিসিএস]\n|        ক. তুই বাড়ি যা                     খ. ক্ষমা করা ঘোর অপরাধ\n1      গ. কাল একবার এসো         ঘ. দূর হও                         উত্তর: গ\nTG: অনুবোধনূচক AH কাল একবার এসো, আদেশমৃচজ- দুই বাড়ি ঘা, উপদেশমূলক-\nক্যা করা ঘোর অপরাধ, নিরদের্শসূচক- দূর হও!\n। 8. কোন বাক্যে নামপুরুষ ব্যবহার করা হয়েছে? [ow বিসিএস]\nক, ভরা কি করে?                     খ. আপনি আসবেন\nগ. জামরা যাচ্ছি                   ছ. তোরা খাসসে                        উদর: ক\n৫, 'ধর্ম ও ন্যায়ের পথে চলো'- ফী অর্থে SET ব্যবহার হয়েছে? (১২তয বিজ্ঞেএস\nসেহতারী জজ)\nক. অনুরোধ                    খ. উপদেশ\nগ,আদেল          খ. বিধান             উভয়:\nপিএসসি'র নন-ক্যাডান্প ও ভ্রন্যান্য নিয়োগ পরীক্ষা\n১. আদেশ শর্তে অনুজ্ঞার উদাহরণ কোনটি? (১৫তম Fre (1) FE\nক. আমটা খাও                       থ. সবাই এখানে আসুন                   [rR\nগ. সুখী হও                     ww, নিজের দিকে খেয়াল রাখ\n২৪\nলোটাস |\n",
+  "engineConfidence": 62,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 20,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 230,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 787,
+      "confidence": 62
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:19:14.464Z"
+}

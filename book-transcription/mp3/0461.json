@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 461,
+  "text": "——— _— ভাভতজেন।\nচেয়ারের      যে\nwe _  | au            om   —\n= __    ঢ |   i     .    wm    | লে ছে\n[REI ক্রমে না\nকল cE,              Tn\nCOT ES BL\nঅক   ০   wa JE\nafeg® এনে Mews হাসল\nWEE fae          a Toad\nসে\n=     ওহ” _ দ্র মতন     =\nwom | লস lm Jem\nNES       = 1\nwy _    Ea]                    “we\naa      wm _ me\nwm Twa TT Mew eww\nwre CE Mew লে\n। অনুযোদিত | oe         চে রর\n3,        শাসি                Aas      REEL]\npity) ae!dl            Ee a Ea 2\nagen | ama      - I fer      —\nআক্রয়ণ | তুতিরক্ষা/ প্রতিত্বোধ  anne   Ed    _\nfom.   মা (i TEE,\nyam | পিছে    ৰ্   আমদানি [ers _\nF175    Po              xn        Fee\nma          ৭১:                     আলে            ডে       _\n]sa Wd end\n1আত্তবীছ _[oardte ~~    aw     Lira     =\nPr | সি      সা\nদের! লিঙ্ক | এ            amy hee Oe\nআদান _ | Wis       লে মার SEN\nCa  | Selig        awe ve ——\nজনকের PTT    pd Fo i     A\nআপন    La            mon lat     oF\nwily \"TN ee                       . 1      ১১০ তা    &\n&\n&\nকী\n",
+  "engineConfidence": 34,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 162,
+      "confidence": 34
+    },
+    {
+      "rotation": 90,
+      "bnChars": 10,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 5,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:43:04.524Z"
+}

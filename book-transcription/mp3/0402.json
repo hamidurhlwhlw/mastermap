@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 402,
+  "text": "6০৮\nরর\nEmm Em ww         :           TT\nof RS WA পর, . _             — mE\n| no জল                                   Cu)                তে\nBEE PERL Aka                সস | __   —\nSAC Te কর দায় যাহা                  অনায়াসলভ্য _ __. TT\nয়: লাঙ কা me                                          -            TT\nTRA পরী 2008 যা                             wea | _\nNee যাবে FAC কনা হ্যা                     ORT       TTT\nAMIE NE বিশ্বাস STE PR    BEC\nwma অস্তিত্বে বিশ্বাস দে যার                   wir        ২ |\nস্রাল্লাহ প্রচ দ্বীন mE SR TT এবং বান      én:                        -\nস্রলা fufa 7g vz জল                            |\nজা মধুকন ও TSE                      oo\nTY M4 IA J     _                        ETL\nমে TF এল সব ২০৩ খল গাব fo তলে wT | my\nজা NETSTIF ও অলন্দাতপাশ্রী 1m woman. ©\nএখল'ও শত্রু FR পাই যাবার     রম             FI               —_\nটা কা]       রাইট\n© pm পি বাচার কৰা We স।   _             ET)          Jp\nfafsg প্রতিযোগিতামূলক পরীক্ষার ser\n& IEDR ER) HUET aT IT কৃ TAY foe rw ৭%ঙ Fares 6 nae FRE\nEl\nউত্তরঃ ।\nক. AEN            <u, সরা\nশ গর্বধ্যাপক            সম. সর্বজনীন                 rma\nTon FT বিচর কৰা যায় না'-এক are কি হবেঃ (Gm eR ee পলাগা\n1681) fwd ২০১৩]\n¥. দামি\nop                            SPIN\nTe                          ER eu]                                         o&\n*     ping FT: Yee দিয়ে তৈরী' | Avs felon নি ৯৭              S&F\n:                          খ. caer                         ga ¥\nnT                     LR                        Ri\nIN\n&\nকী\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 303,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 34,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 19,
+      "confidence": 44
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:38:10.106Z"
+}

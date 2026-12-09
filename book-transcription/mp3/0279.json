@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 279,
+  "text": "30 পয\nWh               TTT uma\n. Beg afc  an 7 ris soe\n+  fer CTএকটি (দশা শব্দঃ ww ml\n3 আনারস               :\n\"7                    hal                      [TH\nword জাতির ব্যবহৃত শব্দকে কি শব্দ বলে? মদে en booed og এ             ie\n৭   2 দেশী                       খ. বিদেশী\n৬ম                       ঘ.বাংলা\nfy    pos শঙ্দগুচ্ছে TX THN ও দেপী শব্দ রয়েছেরক্ষাচ্ী জাল hal\nFAC 3A _@R_IASTT Cg EER, BA (ছচ3)\nPRL EITM ELH    T3180 (054, 387 Taf      [To\n$ ফেনটি ot or heel ion benaRwd imi\nক. হক, WE           ঝ. যোকা, চাপা\nfit, গতর                   LECCE .-       es 1]\n+ কোনটি দেশি শব্দ! A Rp ds 6  BG - axing\n7               oF\no. Gr                     nT                          চরম গ\n4 দেশী শদ্দ কোনটি? বলদ ঠিক & Wan ওক ico\nLA                4.614\nগল                    .       LR চশমা                               LT\nVow কোনটি? ind dv sal\nIw             . থ.চারি\n\"he                        °F                            ge\nVOT rT) Yer derived\n3. Gf               mE\n, স্বানারম                        সখ. উঠিল                              tw\n+ HE যোন শ্রেণীর Ke TE AR od\nF, wom             1.58\ny Lom                       স্ব বিদেশি                         hh\nমোদী পদ 5. fea of Ao\n2. fo                            «fl                               fe\ny LER                       u uff§\nদেদী শব্ধ নয়- Min WE db এ+)\n¥. fe                            x. tite                              wee\nPE fim                        p=\nবিদেদী we লয়- Rem nw sok A                                            «\nMail                        1af .                        ঢখতা\nTam                       vw                               Rl\n+ Tne একটি দেশী শ৭।                                          &\nI শনি এসেছে. [পঠ ছা যযায যন স্যর ফলদ দাগ i\nক. কুঁড়ে থেকে           ঝ plaid       &\n| কোরব' থেকে             no থেকে         &\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 308,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 41,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:10:52.955Z"
+}

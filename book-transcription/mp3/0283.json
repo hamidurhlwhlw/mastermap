@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 283,
+  "text": "-                 টি কোন শাদা থেকে বাংল; শব্দ Wey gy wo NE\nN    er শি                         শখ. তন্ধন\nFew\n? pes                 www. Bef. com                    om x\not আদালত SA ।        নন\nZirconium TA দুড়ি কোন BN থেকে এসেছে?\nক     Be mar                   9. ল্যাটিন                       জা\nর্‌ সরণি                                     hd                                          Youn\nwet fever olumrkia\n+    hha                         ঝ. সূপারিশ\n+. cr                         ছু fale                                LT]\nwf থেকে আগত re-read\n$ কযশ্রিরাজ         সখ. mew\nv. উনদেদার                        ম. বাগান                                দররাৰ\n+ rewars লন্দটি- AEE ০)\n3. আরবি               « 3%\noff                                ম, wm             ]                     You x\n4 Ye mE ব্দেন ভালা হতে ry ke er RS\nanf             থ. টানা\n« fi                             ঘ. স্বাপানি                                nv\ntT যোন am Te Reece\nফ. anf               «, তুক্কি\nn. fife                                      . fafa                                             wav\n॥ 'দালল' শছটি কোন কবো হতে বাংলা ভাষায় এসেছে sali\n3. hte            5\n4. fife                     u =wfa                        Yon v\nto wer শব্দ দুহটি বাংলা চাষা গ্রহণ করেছে. ASE\nক. ft  41 Tm                 « ঘয়াসি ভাষা ER\n\"3 a হতে         ছ্. পর্দ্যাজ্ঞ ডাহা: হতে\nনা 'িন্দি ডাঘ৷ যাতে                    রর                                LT\noy Bly কোন = থেকো sci fa\n« ফালি\nTRL                             WFD                                    ee ¥\nচ       bad “TY কোন Stat থেকে ae শব্দ AE we EA\nN     Fs               «Tr\ni  আরবি                                       পি                                     রগ\nrer                kl       .\n| wag TO TE ered\ni                     . হিন্দি                         .\nLa mea মুল তাহা MR         রগ\n| \"ক                                  «wa                                 পাঁচজন\n!    ' ve              তুর্কি              &\n5\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 334,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 16,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:11:35.825Z"
+}

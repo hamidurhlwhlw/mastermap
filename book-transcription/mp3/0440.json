@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 440,
+  "text": "Mes 0000000 ee\nye ET সা\nপার্শি শব্দের সমার্থক খদ্দ নয় FAD ১০৷ RA Sv\n=, fasw                       ধ. গরুড়         নি বাদ গস Ph ৬\nগ পপ              মম. ww\nক wt শখাটিব of কি? incor                    bey\nকক. ঘোড়া                  an                 দন f\nnw. WE                        & (FAME am\nক ত্য অরে কোনতি ওদ্ধ নত: ধাম aE eo eR al                hm\nক oe           1 me\n7. sted                tT. 3ys2                    Frey\n§ 'কোকিল' শ্দের সমার্থক vie ATT) fam ore sed Se Rowe be yg)\n=. wm                            x, Favre\nv, (eam                          © TTR                             Ben\n€+ 'অন্যপুষ্ট ATR পাখিকে বলা হয! Sener wero\nও. ধার                   =, কোকিল\nবৰ কবুতর            uf                LL 3]\n¢ TET এর সঠিক গুতিশব্দ কোনটিঃ lane of fv cde TEE oF $0 দক্ষ ne\nef fl db 3 01}\n=                খ পরক্ত\nv=             ১ অং                টকা\nক পরখ শব্দের তথ EES Ge TR eR শিকল রা গছ পপ\n= কাক                        ৯. কোকিল\nণ.ব্ক                  x. WF                     ha\nTY শান্দব অর্থ কী fen Gre sik\nক. Fr                Did\nom                ? Yom                 hl\n® we শব্দটির সঠিক অর্থ কোনটি RRR]\nTwa               খ TE\n= ref             w ~                   we\nগর ta, Te, এ                       we\nFore   OTe. WE as 37 ZO ITT Th          বস\nবলছ | ae            eT\nma [cond fors Tom www, পা\nEEE RE iT         TT\nতরল] শব os To. RR আনন\nসাপ        wh, আাপীবিছ . নাল, কী. ভন . পণ, gan, ভুলঙ্গম টব. A\"TE\nমুর | বলাঝ, কেকা, Frit rel, Freon বা       পালা\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 311,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 33,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 51,
+      "confidence": 42
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:41:32.099Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 406,
+  "text": "গড, ০০০০ পি কল\nরা         I\nA 8 ET AR চলে                                                    Tm\na RT গেছে                                  সবয্রা / SR)\ni                TTT\nRf সব w=                                          mE TT]\n| যে গুনে মনে aes পারে __                        wom _ _\nবে 4৭ হি Ws পরিপুন          .               a\nয়েরব 5ল এসেছে                                     J _\nofpcd ফুল 3] TE ঘা TR TR লিপিবদ্ধ কবতেন। tem —]\n¢ সমীগে                                     Te\nদ্বারে থাকে যে                                          TR, WER, ঘাররক্ষক, vr\nwT, দাবিক, PRI ma '\nDc SC,\nমর ———\nIIE wT সেয়ে ফান                                   TEA\n অতিথি\nযার ক্লোন FA লাই                                     নিক্ষপায়                               :\n'শোলা যা এছ্ষন                                           fsa                            il\nita                                                          =                                      H\nar ich tw                                             দেষদাপ্যমান                    1\nস্মাবিয় লাায়            ্                           |           +, WER         -\nবিভিনু ধ্রতিযোগিতায়লক পরীক্ষার =r\n৮২. যে বল RE WEDS MAT -এক কথা কি হলে? pos এনে: Ere সণ ৫ মাঃ AR\nআদ] joi\nTem ।\nক. স্যপদসংসকল          শ.চতুরঙ্গ\nA. প্রচ্্যুদূগমন                             ©. fr                                             ৮\n$ TAC কর্ন \"যে শুনেই মনে WAC পারে \"নাগাদ\" এ Bp ee জল\nET des\nক. মে                          3. Fea\nগ. শ্রুতিত্ব                           © জাতিঃত্বর                                       1\nক. কোনোটিই নয়                                                                   hl\n® যাকোদাও ma Synge bm hea oan al\n> Ta                              « বিজু                                      LE\nW. TPR                  ow\nযে রোগ নিয়ে ছাতড়ে মরে -এক বায় ক Ec) Pe alana      .\nক অনভিক্র                          ৭. স্রাহন্দয                                    তত\nA TY                     ©. ওয়ার                              &\n& EAT ven কি Sed        &\nক. এবুহুল                          সখ প্রতিকূল ড                         Parl\nv. স্কুল                   Cu Raw                        SH\nকী\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 418,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 22,
+      "confidence": 49
+    },
+    {
+      "rotation": 270,
+      "bnChars": 46,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:38:31.084Z"
+}

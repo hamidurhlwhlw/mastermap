@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 268,
+  "text": "ME any,\nঃ      5 Foe Em im 2)\n+ diab Eee ca\nnom + কার         N+ কার\nne এন re বিচ্ছেদ- ক কন RT a চর ea দাগ, &.. চন্দন\n3 Tee           TA,               জয়\nপগ ৩গপোঃ+নল              q. তপো+বন                    বি\nwebs’ শমের A বিচ্ছেদ T-Roweny a\na fe           শ. তত অধিক                -\no, Tm +E                    ম. ভতঃ+ শিক                              ঠ\n4 og শনির XN বিচ্ছেদ কোনটি? eR ৫9০কাবোননর লসয়ণ ক      টা!\nw wT           o Teds\nAn FTI      Tod WE+TE        3. WT              Tay\n? Tir পদ্দের সঠিক সন্ধি বিচ্ছেদ FR: পির চডতস্ oy)\nCRE]                lg em\nLR 5                     (FAME দয়                       চদয়।\n+ কোনটি সন্ধিঠিও নির্ভুল পথ? কর bers Rm dew | 0) a!\na. +» Mo = ns      13+ বীতি « wits\nগ. দূর + দীকি = দৃক      ₹.দুঃ+ নীতি + দূরীতি         ছুজা\nহ চতুয়র্গ এর সন্ধি frown ফুল: 0 fares ena\nক.চকু+জস                    1. FR +TF\n2 EF+NT                     TIRE                             ear\nHT প্র সন্ধি বিচ্ছেদ করুন: 1 OH [1 ফন eR: wT oe দিন বি দম a খ\nক ন্ঃি+র্স                ERE PC]\n“Rem                 «fat + wow                    ঢল\n$ প্যুলোক' শব্েৰ সন্ধি. FARR কোনটি চল নয় ব্য ধান রড a যন so কল চলা গাল\nfarsi; sie\nTOR + (Fle          *£. দিব £ লোক                \\\nগ.দুঃ + লোক               সু qm 4 লোক                   Lo]\nWIRY a সঠেক Ro cof ha oe ফালা WOR এর\nক ধনুষ + vm              ২. য+ট্ার                    লে\nগে. ধ্লুঃঢষ্চার         -   ©, শুনুট় + ছার                 HY\n® re সন্ধি নিজ্ছেদ বি? (pe aires Aime arya দা\nRE uw om মম দয\nক. JL যোগ               oR                    wl\nol. geal                     a FTCA                                |\nRR এন সড্ধি বিচেছদ - [বোল * ow sen)\nক. আনন + কট             ৭. মনো ৷ কাট                Ea\nARLE        ERECT কষ্ট\nক 'মবোযোগ' mw সঠিক সন্ধি বিজ্ঞেস কোনটি? (Ron                     ০\nক য়ন + যোগ           থ মন * উৎ + যোগ          Lat\nগ. মনঃ + amt            এ মনো+ যোগ                হা!\n&\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 487,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 66,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 42,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:09:02.957Z"
+}

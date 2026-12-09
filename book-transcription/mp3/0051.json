@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 51,
+  "text": "ee পপ ক\nMEL                               সস ry\n—_——_— ক সস —— — —\n৷          [ * কাব্য সক00/00.0271. * স্ব সদ্ধা\n| nef উপযাসহ     a এতিহাদিক | চারটির ঘটনা whey Po\n| “PTR একণত TI মধা + এজন চারটি একসাংদ Ae wbra\n. | wen শতবর্ষ am,\nচমন। rg -         .* বারো রকমের মানুষ ৭ রূপলগর swmen\nSe CE ChE TT\nET a] | packs]                + Gow রোগের সন\n= =           + খিখার রাজ            রো\nআপদ রা | ? সভাদতা_ _ __.\nপানাম RNY       «br -                       0\nমন TE     + Foam\n| 4 mer জমিন a am              )\nমা          + পৌ২+্পাঢ\nrr i  — 'বেনের মেয়ে\nET আপ TIA      ] * T= coma সাবা জীবন\nwn ফোম তিনটি Gees থাকতো ত্রয়ী উপনাাস' বলা হয?\nডন্যর $ SRIF বন্দো\"পাখ্যায়ের ত্রয়ী উপন্যাস : গণেএ৩। . ধাঠ্রীদেবতা ও mes\nব্ধিমচন্দর STN rT ত্রয়ী উপন্যাস - সীতা . দেবী চৌধুরাদী ও aed\n2 TAR TW ও TIA প্লস' গ্রন্ুুলোব TSU FAT\nBee CHAR Ate (Team) 3 শ্শক্মারী দেবী\nTHAR “ea (FED)       1 STE রু॥।\n8 অভিবার্তিক' dom fim avr\nSon  এড্রয়ানিক (কারা] ১ বেগম gow ভাল\nকদিয়াহিক (উপন্যাস) £ F      1 বচ্ছেো পাথ্যায় *\n- wr              (  pi  IER\nউল্নঃ     (Ee)     3 TET CATER\n.             7 (উপন্যাস)      1 শওকত PIER |                   রা\nYVR পুল Tom safer বে fr rae on ঘাম দিব বিল 4\nesti দর মণ afer he.    )\nরর শওকত ওসমান             ¥ কিয় =                  wet\n+ Em wom        n, রশীদ fal             pay\nhad A Sry afi coy [কক © OR wo          &\n* we kad fe ১৪৷                                                  Ki\nলে remy বসু                oF Lana               ws\n+ Hore, Fin                 w wie Ft               8\nও\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 445,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 12,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 11,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:21:43.666Z"
+}

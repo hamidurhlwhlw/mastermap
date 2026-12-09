@@ -1,0 +1,63 @@
+{
+  "status": "success",
+  "statusCode": 200,
+  "message": {
+    "en": "Government job fetch successful",
+    "bn": "সরকারি চাকরির তথ্য সফলভাবে আনা হয়েছে"
+  },
+  "details": {
+    "id": 15666,
+    "job_title": "Head Assistant",
+    "job_title_bn": "প্রধান সহকারী",
+    "job_id": "GJOB15666",
+    "job_type": 1,
+    "vacancy": "08",
+    "gender": 3,
+    "min_age": 18,
+    "max_age": 32,
+    "application_site": "https://tax8.teletalk.com.bd/",
+    "advertisement_file": "public/uploads/governments/jobs/advertisement-1796799823933.pdf",
+    "published_date": "2026-12-10T04:00:00.000Z",
+    "deadline_date": "2026-12-30T11:00:00.000Z",
+    "advertisement_no": "  08.01.2666.508.000.11.0001.26.932",
+    "advertisement_published_date": "2026-12-07",
+    "admit_card": false,
+    "is_result": false,
+    "is_notice": false,
+    "job_source": "https://tax8.teletalk.com.bd/",
+    "admit_card_upload": null,
+    "download_url": null,
+    "download_start_date": null,
+    "download_end_date": null,
+    "admit_card_text": null,
+    "result_upload": null,
+    "notice_upload": null,
+    "notice_download_url": null,
+    "notice_text": null,
+    "vacancy_not_specific": false,
+    "view_count": 821,
+    "status": 5,
+    "job_utilities_govtorganization": {
+      "id": 414,
+      "name": "Tax Zone-8 (TAX8)",
+      "name_bn": null,
+      "short_name": "TAX8",
+      "logo": "recruiter/organization/logo/DGFPMAG_TXs4dgi.png",
+      "website": "https://taxeszone8dhaka.gov.bd/",
+      "details": "The NBR was established in 1972 through the National Board of Revenue Order, 1972. Later, the structure of the NBR was amended through Act No 12 of 2009\r\nThe NBR has 1 Chairperson and 8 members - 4 for direct tax and 4 for indirect tax. The secretary of internal resources division acts as the ex-officio chairman of the Board. There are 45 departments/directorates under the NBR, of which 25 are related to direct tax and 20 related to indirect tax.The National Board of Revenue (NBR) (Bengali: জাতীয় রাজস্ব বোর্ড) is the central authority for tax administration in Bangladesh. It is under the Internal Resource Division of Ministry of Finance. NBR is the authority for tax policies and tax laws in Bangladesh.[1][2] NBR collects almost 97% of tax revenue and almost 85% of total revenue for the Government of Bangladesh.["
+    },
+    "package_wise_govt_jobs": [
+      {
+        "id": 15677,
+        "job_id": 15666,
+        "package_id": 2,
+        "start_date": "2026-12-10",
+        "end_date": "2026-12-30",
+        "govt_job_package": {
+          "name": "Hot Job",
+          "description": "Hot Job"
+        }
+      }
+    ]
+  }
+}

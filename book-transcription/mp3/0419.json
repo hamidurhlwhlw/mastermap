@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 419,
+  "text": "|\nI\n|                 ——w®yngeoym | wages\nচা                                                —\nপারা যারা  স্যার চিন wan | a নিনিস নয\nক্র                                   করা থাতে\nছিল _ (BET   heLe\nMTT | (TE (GE বন্য          Ti fm      fa বিপদ wm _\nawf               |      FOR গোপাল       Fees\n fore          THT সংকট            |\n bd FAT জলা               T-1.3F          ep\nk             | JF FE       |     [are পুদ্বে বসা       'জাশা ত্যাণ জা.\nrT             How                                               wig না ow কিংবা\nKT                   WF                                                      Ff am om\nTh SF লাভ               ছাটে হাড়ি Bal       গোপন কথ প্রকাশ\nচে]     SS হই লা                 হন\na        PE a                পাচ পা দেখা | ww ye |\nfn pn      Eat সংযায                                                        Lo\nwo         _            | চির স্যেনাক     0 cd “fori\nEvi     arg সিপদ            am করে\nom যুকি TE i    1]     |rE          | Fm, aE\nমাম োছেরেরের       af দিয়ে afe       DONTE Aver\nচদা        সম্পূর্ণ               | d=          | বলতে চোগানরা |\nme -              |    | হাতের RE পায়ে | RE ফেলায় RATA\nমজে |    |\nAw | mow ag              Fagin | SEE aw\n২  Es 1 ww              চ্যলে পানি পাওষা | সৃবিধাক্গা _]\nrm -      Tari              4          হাড় ছাডাতে            EE\nA NE ey                TS THAT          = পাওয়া\nAS   Iwai en]        WS বাড লাশা | i নাওয়া\n4 মা    “of Am 7        হাড়ে oF নভালে | Som\nm আবি তপোর am amg 7       Fou হাতে ভেলা] IEE চেন\nমেলে                            TE               TE Te\nEE                নেক\n১ আচে               -\nET i                                   |\n5 sr পা      TH আধ agm\nLem | sag an —\nOm বলে | দয় io a wy                                                                         B\nRak      |                 .                           oF\noT T= Few TT                                               &\nFRA ig ——                                             oF\nWT Tm dr, —                SS\ni ও                         &\nকী\n",
+  "engineConfidence": 44,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 318,
+      "confidence": 44
+    },
+    {
+      "rotation": 90,
+      "bnChars": 36,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 14,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:39:49.131Z"
+}

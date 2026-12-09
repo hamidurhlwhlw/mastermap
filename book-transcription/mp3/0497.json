@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 497,
+  "text": "wo——— 2 mam\n4 cmt শুদ্ধ বানান? ERR rr ২৮\nক. শশিভৃসন                             শখ. wg\nog                      ঘ, pact                           কুল ৰ\n§ OFT শুদ্ধ বানান? তলা মর রত Ry প                                       -\nক.নিশীথ               হব Bf\n» Fy                                     ©. নীশি                                              ডর ক\n1 কোন ARIES TE সক দা মর লং নান পন: AGE\nক. fim                         ২. যরিচীকা\no gfe '                            9. TRE                                           [\n॥ কোনটি ধুদ্ধ বামন? er ey যা পাত EO ok AK\nক. Arex                        Fr\nগ. জস্থেশন                                    ম_অহ্কেশল                                            PR\n| কেনটি oF TAs A PRR RRA\nhind               ¥. sid\nগদি                               © =                                      [\nকোনটি © বালান? SRT ETON\n₹.ত'প্র্থী                    অ. ভাগিরদী\no. Sif                      wv FER                            [TE]\nকোন TRA শুদ্ধ? চল ঘসা মান বাস দাদ Te নল\noma                           5 পদারিনি\n= ofA             ঘ. পঙ্যরীলী                 oF\nCOA ta বালান 7 ey a নিচ ny: SE\nল. ত্ানুষঙ্গিক                       «Ap\n*. SEE                         মু আনুসঙ্গিক                                 rr\nকেটি শুদ্ধ EATS sh i RR TAN Fu\nক মঙলীর্নসন্য                       x. hy pi\nশ. সংশীর্নয়না                0, REET                       wmv\nকোন যানানাট <r AAT od দেল কল এব দাদ বির oh ut\nক, ys (AGT\nPREC                     © CERT                             ক্বুম ৎ\nCrafts om TAAL HERR AAR RD Sve Tei wi\naH\nক hi                        M bani\nts A Ch af দলা বল দন নাগ a       tou.\nবু, কানভুলিত                    ¥. WET\nom tt ow 7 JP i     .               Aah]        os\nres                         « লারিরীক                   aver!                     &&\nLN                      Stile                                  me\nও\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 317,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 4,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 20,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:45:48.485Z"
+}

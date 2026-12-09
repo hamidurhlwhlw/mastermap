@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 390,
+  "text": "২এ়াই স্বভাব যাব  আছো]          nym __ __\nek.          Ee 1)\nhag        TE cee ছা om — 4 PW\nকনো AR TE না           জবিনশ্র |) fT cs claw YE a    es\nji a RT        0)          husk ws, SEC ক্লক\nবান একে উৎখাত হয়েছে [SM ঘরই TT Tees\nশট” নি feat                       আচে\n& 'লঃ্ট হওয়ার TER মার এক কথায় হবে? ROSE TE শিক নাল ৫ ar গা\nao TR Fw নিয়ে W200 86% FFF TTR ওর 19 at ev Sie ৮\nকক, নিদাঘ                       ATE\nগা. নষ্টয়ান           ম, fg               oy\n¢ = from নয় -- beta ৪ fe sea fo wel ২০:০/ move doe |\nWir aR রন Tee om টন FRE VR (Wa নিচ JL vim এ,\n«wd                       ou, EF\nof, ক্ষণস্থায়ী                     w. নব্দুর                                ETe]\n৯ wth ঠিকানা নেই যাৰ এক TR প্রকাশ FR শুল্ক? RRR ad\nক য্ষ্চিবাসী                                    1 ERE\nCN: TRV CE oc]           ঘুষ                   তর\n& UR ATER নেহ' বাকোর এক কথায় প্রকাশ কী? [Sewers\nক. অনিক্কেতল                               +, TEE\nof. ন্নুড                       ঘ. একাহারী                            kL\n€ যার cuts বেশিক্ষণ Wil চছনা , তাকে যলে-- [errr ceaad\nকব. wer জ্যোতি                   স্ব. Pm\nগঞ্ন্প্রত                      x 20                                 ড্র\n- 2m                                        :    =\n০শুসমান কৰার TE) SR          Ra টে | জিজ্ঞাসা .\nঅনুকরণ করার ইচছ_ | অনুচিকী             পান করাত apa PMR\nজপক্কার করার ইহা | অপচি্কীর্     সেবা করাব ইচ্ [অর্ধ _-\nপ্রতিকার করন ইচ্ছা | rend       দেস্ব্বার ইংছা I Ly -\n     দান ga dom LHI\n ee\nত্রাণ লাভ করার ইচ্ছা | fears [Ml rw Aen TE _          —-\nরয় করার ইচ্ছা          fart                বিজয় goa To | AIT\n Tari         ভোজন Fw Aw _|\nহনন করায় To        for কই প্রবেশ কবার স্বচ্ছ ”        চা\nনিন্দা করাব ইচ্ছা               স্বাস করাব দ্ধ pe\n032 থাকার ইচ্ছা          Sm 7        বন aes হা এ\nলাভ করার ইচ্ছা | be               বল ধা tn P-\nপাওয়ার হ্যা | Wey     “oe পেতে RE |\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 542,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 46,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 31,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:37:09.127Z"
+}

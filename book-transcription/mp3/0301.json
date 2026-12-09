@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 301,
+  "text": "RE\n, SO seve হলের এই TTR SFT SE অর্থে ras ছয়েছে।\nSRR)                                                                  (pd\nx নির্দেশ আশে                 +. স্বীকৃতি mem\nFrew গুতাশে                 সখ. TERE                  ছক\n- fiw, হইতে, থেকে. গুলিকে WT. a TE rn                            *\n  ক. EN              LE LELY\nPETAL              1 3750) ay                  ত্র\np— 2 যে পদ TT কোন কার্য সম্পাদন কল TAT, তাতে Fem ৰলে\nআল বই পড়ছে ছেলেটা কথা শোনে ।\nক্রি়্াণদের বৈশিষ্ট £\n% বাকা গঠনের জনা BER We ,\nA কখনো I বাক্যে উহ্য TTT থাকতে পাবে । একে TF ফ্রিয়াপদ pr\nIF ম্রামার (= সনি WWE বোন (হল) ।\nIW ধ্রচণ্ড শীত = WE প্রচণ্ড শীত (অনুভুত হয়)\nআল্লার mee £\nfor\njm ——\nwee fore                                                                                   afer fa\nfan\n[       -                                          -                        I\n\"             weds              frods           amen dE              fr\nTST দিক নিয়ে ফ্রিয়াপ্মদকে দুজাগে অগ ৩৫ যায়।\nক. wife) ক্রিয়া                4 জসমাগিহ ক্যা                   .\nWan fig £ থে fave or দ্বার বার্কোর woaae) fora fe ছয়, আকে।\nWIT Fam ঝলে। বাকা org করতে হলে সমাপিক' FE ARE শাক EL  «\nটন.            আছি =r fig\n.                                         a.\nDHHS [রয়] ¢ হে fig ছাবা বাকোয় গারিসমাত্তি STF না. FH কমা অসম্পূর্ণ খেকে\nকে Defer ক্রিয়া বলে * যেমন-                          :                                       &\nআমি ভাত GY meee\"                                            &\nTE 'খেয়ে' Fare স্বাতা কথা শেষ হয়নি; কথা A হতে WR RA EEE ও\nকাটি সম্পূর্ণ করলে দাড়ানে- আমি ভাত খেয়ে স্বলে খাব ।                          &\nখানে খেয়ে' অসমাপিকা ভরিয়া আৰ যাৰ eT FT '                        5\n-                                                                         oF\n",
+  "engineConfidence": 50,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 495,
+      "confidence": 50
+    },
+    {
+      "rotation": 90,
+      "bnChars": 29,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 29,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:15:13.312Z"
+}

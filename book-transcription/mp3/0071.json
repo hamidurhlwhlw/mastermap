@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 71,
+  "text": "ও\n93 ০--৭০ | meme বির্যাতে কারা  টু ্  ্\nচু  elo গণ __ |\noc       + forty                 vigmm তা\n=~ we w_ |» wed                    + শ্টতে oy\nবস TRACY | ¢ SHOT একা\non                     « HA আমার WH পাপ        PE\new av              + WIT ভাল আদ্দি ছু                         মনে বা\nচে-         + AF WT AAT IHR\nনাঘনাৎ হোসেন           * To                           + Yard\n+ Fant                          * পথ্ষের বাণী\n  © ITER                       + Dm,\n৬ পার্াততচ্ছ                  ৯ Crary\nme |\npe নদ\nTrae বায়             + স্বা্থগা\nEL EET od\nATA Try           + নিচ্ছিল একিলিপশি      ¢ মাটি ঘদদ + জ্যারতলদে নি\nক CATR বাসের WT * wet? ছড়া,\n|» mmo     + এতিম্যানি, সাম্প্রতিক্ট &\nLee RS SS\ney                 |  * TE হাছ              *\" TTF\nTE শুর                  « A Sm\n Ag                   + বঙ্গ\nশেষ ww গুরিম      + TH ডাক      * Ties\nসত্তা  না]              নদে\nমহ et\nয়া     কন]\nELT a rr, eS\nPOT ny wre         + বাংলা ঘাড়ে,          এ আমাদের RT দশ            77\nটাকামাল | * সপন Ae                                        5S\ni                  «ei গ্্রপে                                       5\n.                                                                          &°\nকী\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 246,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 6,
+      "confidence": 29
+    },
+    {
+      "rotation": 270,
+      "bnChars": 16,
+      "confidence": 42
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:25:11.668Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 175,
+  "text": "রা            পপ                 me যা\nরাস          -আজ noe  TTT\nrere           WWW. eo\nyond WIA চিত! ATI Spi বলেন ।               4     2\n+ ১৯৫০ M00 FIAT পরেন!\n| Heaps Smid খাত এভন a7,                         (238\ni ma       !  |  XY\nSTINE Sn কেশ “qno ওয় টু      রণ\nIEF» Isle             * rg            ০)\n| + জশনি সংকেত              + wigan          —_— |\npr WANE, IRA লীলিসা wan = WE AE Am Ane\nwT SR FEE ক্যরা?                                             wm\nউত্তর wate (BRE)          ঃ fem ব্ন্দাণাধায়\nFTE (SRE)         i THA বুদ্দোপাধ্যায়\nI গোধূলী (উপনাস) ? বন্দে আলী মিয়া\nFa) Slee (উপন্যাস। 3 eon TEA\nWI HUET (daw)  $ আবদুব FER\nAMG TE (প্রবদ্ধ। 3 আবদুর ATE\nIIR কার রচমা? পাঁচ IH ER A\n3 [ORT                     খ, মানিক IETAR\nBRIS ATH]      সম. বিজৃতিভুষণ রন্দ্যোলঘাযম WAY\n+ বিদুপ্তিুষণ বন্ষ্যোপাধ্যায়েৰ বচিত পথের পাচালি একটি | oko ঘাম দল i\nWR cs RE!\n= লাটক                              «TFA                           স্বত্ব\nbhi             u. BF    pT LL\n₹ পথের hel উপন্যাসের Foe. fi nt গু IF ঢা!\nPQS vj; =, TH মা rd HR 4\nক, প্যারীচাদ fre               FE    বন্দোপাধ্যায়          To:\nmn.                                  ;                    বিনে মন\nv সত্যজিৎ      = ffs ~ar RAH A\n“fon বন্দ্যোপাধ্যায় রচিত উপন্যাস AED\nবৰ. ইছামতি               PR                fia\nyim                     vw we as Ren 5\n“Rife orm লেখক কে? RE TP  EE\n₹. TR বন্দ্যোপাধ্যায়            AT ska        oS\nপ বিলতিভ্ঘণ বন্দ্যোপাধ্যায়      ©. 8d         &\npe\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 380,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 16,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 32,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:49:03.760Z"
+}

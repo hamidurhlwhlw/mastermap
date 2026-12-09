@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 40,
+  "text": "mm\nMpy _—Es\nwm +n mle) EW wr\nপাতাল মোড়া Tk page TT TTI লেখা কেচবিঘারে Ta একটি «\nপ্রকে av OT তাৎ HET শিদর্শস বলে ছনে 70S) |\na, ee দায়ক a ছার oH wh\n¢ wo 3m em                    JT শাশাশ  তাগাতাতত   রগ\nBF       -      -\n₹$ সবল দাফন I= লো আত আট   i\nw\nv. 021 A208            + anmy ae                          N\nক (যত পরবে              121                       In: 5      ‘\nক © ThE prom সুত্র বস্ব akingry MAH এরAFT (®VE\nor 2G wh Wl\na Tw Few          *. (ort #1 হিডেনচিয়োজিও\n« om Ain         © থেলট A TET            [Te\naunque Ties TS Hal জোম্পনর ty Asien CAR mmm 'শিক্ষামনেন ছ্ষনা\nরুলদিন cen নাসিক TILE ATL OAT ee\nLr aaor ওrE\na SEW শু“ FER ছয়; লা গদা                    i        নন\nক evn কোর নিয় কলেছেও wer +    Ry\nFema Src 28 বলেকে ১৮০১ HbR           2CEE 7a\nme TEM স্বোল। A A TOT SOR                 ’      Lg Sa dared\nSense be «ft এক VER Became             i  ret Pal\ngtd       BT বেরি । WTR অন্যানা REA\nTER [TT     pik             মা for af, Ta\nfax     Tr        TANT Som WR, bien TE, TET\n১৭৬৯     fe         -     a      pr\n[ yore firmer      pi sind] সে ht wa করেন সিলি fee\nRd pind—RE বচ্তে\n50033 ive So 1 vn কে হালে ১৮০৭ সালে AT\nকা\nরি\nও\nরণ\n&\nকী\n",
+  "engineConfidence": 34,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 251,
+      "confidence": 34
+    },
+    {
+      "rotation": 90,
+      "bnChars": 45,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:19:43.305Z"
+}

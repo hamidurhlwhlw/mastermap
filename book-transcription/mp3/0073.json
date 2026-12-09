@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 73,
+  "text": "০1]                    p\nMB TT Ona\nar পাপ” Mii hing            FR Tver\n.  usar oy eta CR TH Feo       ie ছা\nক fina হায়?          Linea\na বফিব               স্ব.প/ভদ The\nafr ডাল আছি ুমি'- কাবাটি কে রচনা কবেছেন? iran iva sm হম M\n+     ক, শামসুর রাহমান                    খ শহীদ কাদরী                                  “\nএ আল-মাধ্যুদ                  ঘ. TER হায়দার                     ব্্মে\n4 মমি fad TC এর রচয়িতা কে lam                     a\n» সিকান্দার: আবু কাফর          দন. আত্ম জাফর ওনাদ্বদুত্যাহ\nবা. ফরকখ আহমদ         ad                    Sor\nক চি HEAT ITV বচন্মতা কে? FT ৫ পরশ rayFedo\n+ Taya big?              A. {qari\nগ. (FTES AAT 4            ম. WIE BR দর                  ছুরবগ\n₹+ TERI চর' FRA TRA কে? রদ ers € রমেশ ফাক? are Na wy py\nরিয়া FTA FAIS: 08 মু TTT WER ITH 6 Folate Frm wn ae)\n& ATARI ANE        \"TIER করায়\nPRYTER LT         LE aR! fn            কর ৎখ\nক 'মদ্লামত্তীব চর' কোন ধরনের রচনা? দের 0 ঠচ নন্দ বাদক বা op TH চমক ৭!\nTAFE             Fu aifEE;\nRH              6 118067 -           IE\n& eT কবিতাটি কায় লেখা? jv offi. অই an oro)\nক. Wes হাবীল                  থ. শামসুর বহমান\n« অমিয় চক্রবর্তী                  ©, Frey থহমদ                       LR\n₹  স্বাবোন তাবোল ৰার লেবা? ২১৫: el\nক উপেন্দ্রকিশোক শুয় চৌধুরী ২. wees মিত্র wee\nTAR রায়                      CRO                           ঢররগ\n\\            ;\n|\nমহক/ৰ্য\nwT Tera                  সারির বা IFT FAA 1              টব\n*) ছাত rere. we কেন বিশেষ «বি রচন৷ নয়. ভে ব WOaby\nTE পরবর্তীকালে কেন একব্রিত করে অসও TL T গেল 1 যেমন TF FOL\n*) শ্াহিতিিক্ত বা অনুকৃত wares: পূরন হবিযাস কেকে A লাশা\nসন সৃষ্টির ম্বদ্য পায় ॥ যেমন মধুস্দনের দেঘনাদবধ ফাবা' এই ans\n&\n",
+  "engineConfidence": 44,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 526,
+      "confidence": 44
+    },
+    {
+      "rotation": 90,
+      "bnChars": 16,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 19,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:25:39.759Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 86,
+  "text": "লে সে তা\n০০০০০০০০০০৭\n\nশা 0.0] ছুটি (ছোট্ট)                  ~\nEe —                              (CFG) ~~\n.      ALN        শা পোস্ট মাস্টার (ছোটগল্)\nরত্ন                    TT [mie jreive; __\n     PRL. 1. Thi\n|                     ER... Xt TI\n\n3 hem              =                     TTB STR li গোটা”\n\nযে                ঞ    (ছোট)\nA                                     re\n=                                           ওঘৃত (TEU)\n\n'                         pr ee                বিসর্জন (সা6০)            রা\n-                              ——                                TIE (104)      _\n\nwi om Fm               সোনা | EYER |     _ _\n.                      wR লাবনা, শোকনলাল      CRT কিতা Seley\n\nq        wy FE | জাবের বালি (তপন\n\noT কদিন                   যোগাযোগ উপন্যাস)\n\n:                          fr, TT                   Ll TT I,\nFhe বৌগেল সাম হোসেল (ae)                          PEASE)\nCis wo ফা § 1 yi\nANT TARE ER বসন                       বেবি (39-7)          —\n\n_____ Smmh aFomaceam\nfw FCT   TA , অপিলা A ORR A (TTR\n\nTefopm amen | 39 oh                   পথের পাহালি (STR) __\nআন ইসহাক      Find, ছাসু, THER     Te বড়ি (3m\n\nরর FEA               জানেস্যারা                           আ্বানোস্বাতা (পল) | ___.\n\nLi ছক            রে                               EER Em\n\nme             =                        | TER ২? খবে (BET)\n\n“yr wom           we, Ag                  সাযেং ফট। উপন্যাস)\n\nAG, Org Tw            - সংশগ্তক 3m)\nCATT XR               ER. লাশেম                   LRA (ওপল্যাদ) __._ ০\nসৈয়দ                      mw wom , জামেন্য      _ | meme [₹পল্যাদ)   তা লা\nFT ay              জোহরা Tiwy    | ATS erm | নাটক)\n.     বিভিন্ন প্রতিযোগিতামূলক পরীক্ষার প্রশ্রত্তর\nশরগ্ুল্লের ছোট 7 AR যেন 1 মল গু Berm win 50;                            N\nbe hi                            1.75 পদ                                          রব\n,               Zw                চর\n৬ VET কে রচনা করেছেন! \"LER নদ: জন ৩0                        &\nতত.= FR                   1. মনগুর fs                     &\no. দীবডউন্লাহ                        © ST ছাদ সো                  & TT\n&\n",
+  "engineConfidence": 37,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 385,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 8,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 11,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:28:40.409Z"
+}

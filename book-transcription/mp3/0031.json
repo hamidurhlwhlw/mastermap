@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 31,
+  "text": "MPL ————                   — wv\nনিের৷ পাল্ণানগুলোর TO কোনটি Yop Jue\n¢      3. (aT wha             wwii iui3 bid (TTT tra)\no. vw                      owl                          -\nprea মলিনা' কোন TATE Ey ধৃত fn                                      =\nMd    = wees গীতিকবিতা           ৭, hn মী   XT ॥ 5) জনন আক ০৭\n«7m গীতিকা       ডট        8. মচমনমিংহ শী্তিকা                  -\n‘  bi Hw কতটি ভাষায়bhNoe wh ৬ লন গং op |\n\", 20                        © ae\n+     ছাযামনি কি? সকেলক কে? dpm ed hx             .               [. 1]\nক. পুথি, was            =, প্রাচীর পোক্ত,\nwre সত, SW আঘাত আর্ট খ. a সাহিত্য. বিSangha\n[rer সাহিত্য]     =\nF ryy RE জেবা       Ee —\n| ——                            A             =\nরাম!\nAT রচিত TE        রঙের         po       .   রাজ\nবাকি রচিত রানা Rv PR\npuns কাব) , ।সংস্কূহ জন্মায় | ae\nডা         FETTER) | EEE: ww ier apm (কিনি\nTET রুল TE কষ RR TRE\n|) Ff Ter we যেনা OTE\n-                                      হাটি FROWN oe দস্যু comm\nB                                    পালা' )\n|                        লাল্দাবকীর় পিন্ধ fn Rion FOR\n'বে্বাদ রড সাভার ভাত            wre ob কবি।\nTem | XTeaT | Pd Ord (avd TOE]\n| dem নী,\n!                                         apy দা» (6 জন্যাদক। fafa sq\nচর                                    শেষ কারে (WT পারেননি\nfy Clk]      শাহ gaan Fie Wake Fe Rl\nRT Tran 38% যা বা Tae\nwa        wo «\nনন                 আব্দুল             নেক\n-                                  ju                         ite ETL oe\n&°\npe\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 305,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 17,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 30,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:18:23.064Z"
+}

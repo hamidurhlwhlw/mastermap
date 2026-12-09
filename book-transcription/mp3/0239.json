@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 239,
+  "text": "= রীতিতে পদের স্ূপডেদঃ\nসত sz রীতিতে পদে    ভে            রা\nরা TE Ee   LTT\nTom tee     wT        THE gm am ই\niow সরে        wen Tim |e\nww witb      ঘুচে বয়েছে     চু]       এ্টা__|\nhare MW\noils মা মারা   a a Ea\nTer | ভতিচ TELE | AY ঘেতে    TE | তাহাকে/ | To jaw\nলাগল           লাগল                            Tors\nঝর _| সাইয়াগিলেন ad     বিশেষ _ লক ©    Tn\nTm | “fan Sh    Rete,| 7a      Ta\nTn | vw sw  osm রা 1. কক]      ow\nTm [=r     । এসে         বিশেষ    a\n   পণ সাধৃতি Ed\nছুয়ে) হইলেন    দঃ     Sam      =\nSod গে lem Ewer সা\nfu Tran _ Ted TT MTR fe      বুনো\nCE     EX]       fren | APR     TI\nরা _              Eo                J  _ [__ - |\nEI ললল _ কল        am |ফইতে     যে _\nচে Tom ম্যান সা\nA | Fy    TT]    )              :\nসাধু চলিত     সাধ দিত\nকারবার কববার/ক্রার দেখিয়া গেখে\n25m     করে      'অঘের ভর\n\\          কারলেন . করলেন    আসিয়া এয\nWILE Aes প্রয়োগ\net PEER gm oem ঘরে 50 TE\n\"৩: Em gra পুলে মায় প্রবেশ =\nies                                       :         + এন আরবী সাধত FR\nSng, | IT মগ-দম়রেও কেশ ব্ষিতে দার OO সাধ YE\n\"Eb একদিন মরণ gma খেলা ভূমিতে দাড়িয়ে কোন AT\nNia ee                      দা\nTM + তিনি $1 ds ভাবিতেছিলেন, SET 7                    Cy\nBre ING বাঁহিয়া fara যাথেষ্ট নডে  fd. AT জে Faye TE\niio খাটতে স্থাচতে ভারছিলেন: 55                  ও\nবৃত্তে আনতে হে? |                                      SH\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 391,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 19,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 47,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:03:14.289Z"
+}

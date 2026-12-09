@@ -1,0 +1,468 @@
+Using params model of the primary language
+Using params model of the primary language
+OCR completed 10 of 963 latest shekor 10 confidence 66
+OCR completed 20 of 963 latest shekor 19 confidence 51
+OCR completed 30 of 963 latest shekor 29 confidence 56
+OCR completed 40 of 963 latest shekor 39 confidence 69
+OCR completed 50 of 963 latest shekor 50 confidence 68
+OCR completed 60 of 963 latest shekor 59 confidence 53
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+OCR completed 70 of 963 latest shekor 70 confidence 63
+OCR completed 80 of 963 latest shekor 80 confidence 62
+OCR completed 90 of 963 latest shekor 90 confidence 64
+OCR completed 100 of 963 latest shekor 100 confidence 48
+OCR completed 110 of 963 latest shekor 110 confidence 37
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+OCR completed 120 of 963 latest shekor 119 confidence 34
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+OCR completed 130 of 963 latest shekor 129 confidence 31
+OCR completed 140 of 963 latest shekor 139 confidence 34
+OCR completed 150 of 963 latest shekor 150 confidence 37
+OCR completed 160 of 963 latest shekor 160 confidence 37
+OCR completed 170 of 963 latest shekor 170 confidence 36
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+OCR completed 180 of 963 latest shekor 179 confidence 37
+OCR completed 190 of 963 latest shekor 190 confidence 34
+OCR completed 200 of 963 latest shekor 199 confidence 32
+OCR completed 210 of 963 latest shekor 209 confidence 42
+OCR completed 220 of 963 latest shekor 220 confidence 35
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+OCR completed 230 of 963 latest shekor 230 confidence 33
+OCR completed 240 of 963 latest shekor 240 confidence 29
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+OCR completed 250 of 963 latest shekor 251 confidence 33
+OCR completed 260 of 963 latest shekor 261 confidence 39
+OCR completed 270 of 963 latest shekor 270 confidence 35
+OCR completed 280 of 963 latest shekor 280 confidence 39
+OCR completed 290 of 963 latest shekor 290 confidence 41
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+OCR completed 300 of 963 latest shekor 300 confidence 60
+OCR completed 310 of 963 latest shekor 310 confidence 54
+OCR completed 320 of 963 latest shekor 320 confidence 38
+OCR completed 330 of 963 latest shekor 331 confidence 36
+OCR completed 340 of 963 latest shekor 340 confidence 35
+OCR completed 350 of 963 latest shekor 349 confidence 40
+OCR completed 360 of 963 latest shekor 360 confidence 30
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Using params model of the primary language
+Using params model of the primary language
+OCR completed 10 of 843 latest shekor 112 confidence 49 rotated true
+OCR completed 20 of 843 latest shekor 121 confidence 44 rotated true
+Using params model of the primary language
+Using params model of the primary language
+page shekor 10 done 10 of 963 conf 66 rotation 0 bnChars 1593
+page shekor 19 done 20 of 963 conf 51 rotation 0 bnChars 1557
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+page shekor 30 done 30 of 963 conf 72 rotation 0 bnChars 1602
+page shekor 39 done 40 of 963 conf 69 rotation 0 bnChars 1305
+Using params model of the primary language
+Using params model of the primary language
+Image too small to scale!! (2x36 vs min width of 3)
+page shekor 10 done 10 of 963 conf 65 rotation 0 bnChars 1535
+Line cannot be recognized!!
+page shekor 19 done 20 of 963 conf 49 rotation 0 bnChars 1572
+FAILED shekor 24 Error: spawnSync python3 ETIMEDOUT
+FAILED shekor 25 Error: spawnSync python3 ETIMEDOUT
+FAILED shekor 26 Error: spawnSync python3 ETIMEDOUT
+FAILED shekor 33 Error: spawnSync python3 ETIMEDOUT
+page shekor 34 done 30 of 963 conf 74 rotation 0 bnChars 1485
+FAILED shekor 36 Error: spawnSync python3 ETIMEDOUT
+FAILED shekor 37 Error: spawnSync python3 ETIMEDOUT
+FAILED shekor 38 Error: spawnSync python3 ETIMEDOUT
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Using params model of the primary language
+Using params model of the primary language
+libpng error: Read Error
+node:internal/event_target:1105
+  process.nextTick(() => { throw err; });
+                           ^
+
+Error: Error: Error attempting to read image.
+    at Worker.<anonymous> (/home/user/research/ocr/node_modules/tesseract.js/src/createWorker.js:217:15)
+    at Worker.emit (node:events:524:28)
+    at MessagePort.<anonymous> (node:internal/worker:268:53)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:831:20)
+    at MessagePort.<anonymous> (node:internal/per_context/messageport:23:28)
+
+Node.js v20.20.2
+Using params model of the primary language
+Using params model of the primary language
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 48 done 40 of 963 conf 70 rotation 0 bnChars 1476
+Image too small to scale!! (2x36 vs min width of 3)
+libpng error: bad adaptive filter value
+Error in pixReadStreamPng: internal png error
+Error in pixReadStream: png: no pix returned
+Error in pixRead: pix not read
+Image file /input cannot be read!
+node:internal/event_target:1105
+  process.nextTick(() => { throw err; });
+                           ^
+
+Error: Error: Error attempting to read image.
+    at Worker.<anonymous> (/home/user/research/ocr/node_modules/tesseract.js/src/createWorker.js:217:15)
+    at Worker.emit (node:events:524:28)
+    at MessagePort.<anonymous> (node:internal/worker:268:53)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:831:20)
+    at MessagePort.<anonymous> (node:internal/per_context/messageport:23:28)
+
+Node.js v20.20.2
+libpng error: bad adaptive filter value
+UNCAUGHT Error: Error: Error attempting to read image.
+Error in pixReadStreamPng: internal png error
+Error in pixReadStream: png: no pix returned
+Error in pixRead: pix not read
+Image file /input cannot be read!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 36 done 10 of 924 conf 58 rotation 0 bnChars 1241
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 49 done 20 of 924 conf 56 rotation 0 bnChars 1432
+Using params model of the primary language
+Using params model of the primary language
+page mp3 17 done 10 of 900 conf 47 rotation 0 bnChars 575
+page mp3 22 done 20 of 900 conf 36 rotation 0 bnChars 296
+page mp3 27 done 30 of 900 conf 43 rotation 0 bnChars 455
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 72 done 40 of 900 conf 56 rotation 0 bnChars 1028
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page mp3 37 done 50 of 900 conf 46 rotation 0 bnChars 704
+page shekor 82 done 60 of 900 conf 50 rotation 0 bnChars 987
+page mp3 47 done 70 of 900 conf 38 rotation 0 bnChars 286
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 92 done 80 of 900 conf 65 rotation 0 bnChars 1144
+page mp3 57 done 90 of 900 conf 40 rotation 0 bnChars 184
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 102 done 100 of 900 conf 57 rotation 0 bnChars 902
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page mp3 67 done 110 of 900 conf 42 rotation 0 bnChars 628
+page mp3 72 done 120 of 900 conf 41 rotation 0 bnChars 553
+Image too small to scale!! (1x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page mp3 77 done 130 of 900 conf 38 rotation 0 bnChars 410
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 121 done 140 of 900 conf 45 rotation 270 bnChars 996
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+page mp3 87 done 150 of 900 conf 43 rotation 0 bnChars 611
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 131 done 160 of 900 conf 47 rotation 270 bnChars 1037
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 136 done 170 of 900 conf 54 rotation 270 bnChars 1123
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 141 done 180 of 900 conf 61 rotation 270 bnChars 911
+page mp3 107 done 190 of 900 conf 42 rotation 0 bnChars 398
+page shekor 151 done 200 of 900 conf 63 rotation 270 bnChars 1319
+page mp3 117 done 210 of 900 conf 42 rotation 0 bnChars 474
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 161 done 220 of 900 conf 47 rotation 270 bnChars 931
+page mp3 127 done 230 of 900 conf 48 rotation 0 bnChars 669
+page shekor 171 done 240 of 900 conf 49 rotation 270 bnChars 1110
+page shekor 176 done 250 of 900 conf 68 rotation 270 bnChars 1044
+page shekor 181 done 260 of 900 conf 49 rotation 270 bnChars 1349
+page shekor 186 done 270 of 900 conf 69 rotation 270 bnChars 1343
+page shekor 191 done 280 of 900 conf 48 rotation 270 bnChars 1075
+page shekor 196 done 290 of 900 conf 64 rotation 270 bnChars 1432
+page shekor 202 done 300 of 900 conf 65 rotation 270 bnChars 1373
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page mp3 167 done 310 of 900 conf 38 rotation 0 bnChars 502
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 211 done 320 of 900 conf 43 rotation 270 bnChars 1045
+page mp3 177 done 330 of 900 conf 45 rotation 0 bnChars 567
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 221 done 340 of 900 conf 70 rotation 270 bnChars 1332
+page shekor 226 done 350 of 900 conf 43 rotation 270 bnChars 919
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 231 done 360 of 900 conf 49 rotation 270 bnChars 1220
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 236 done 370 of 900 conf 42 rotation 270 bnChars 934
+page shekor 241 done 380 of 900 conf 45 rotation 270 bnChars 790
+page shekor 246 done 390 of 900 conf 44 rotation 270 bnChars 837
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page mp3 212 done 400 of 900 conf 42 rotation 0 bnChars 287
+page shekor 256 done 410 of 900 conf 44 rotation 270 bnChars 552
+page shekor 261 done 420 of 900 conf 47 rotation 270 bnChars 709
+page shekor 266 done 430 of 900 conf 60 rotation 270 bnChars 916
+Image too small to scale!! (2x36 vs min width of 3)
+page shekor 271 done 440 of 900 conf 44 rotation 270 bnChars 893
+Line cannot be recognized!!
+page shekor 276 done 450 of 900 conf 46 rotation 270 bnChars 872
+page shekor 281 done 460 of 900 conf 41 rotation 270 bnChars 529
+page mp3 247 done 470 of 900 conf 45 rotation 0 bnChars 474
+page shekor 291 done 480 of 900 conf 47 rotation 270 bnChars 827
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 296 done 490 of 900 conf 44 rotation 270 bnChars 799
+page shekor 302 done 500 of 900 conf 57 rotation 0 bnChars 734
+page mp3 267 done 510 of 900 conf 43 rotation 0 bnChars 296
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+page mp3 272 done 520 of 900 conf 49 rotation 0 bnChars 780
+Line cannot be recognized!!
+page shekor 316 done 530 of 900 conf 44 rotation 270 bnChars 629
+page shekor 321 done 540 of 900 conf 52 rotation 270 bnChars 937
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 326 done 550 of 900 conf 43 rotation 270 bnChars 801
+Image too small to scale!! (2x36 vs min width of 3)
+page mp3 292 done 560 of 900 conf 45 rotation 0 bnChars 410
+Line cannot be recognized!!
+page shekor 336 done 570 of 900 conf 44 rotation 270 bnChars 549
+page shekor 341 done 580 of 900 conf 63 rotation 270 bnChars 822
+page shekor 346 done 590 of 900 conf 54 rotation 270 bnChars 887
+page shekor 351 done 600 of 900 conf 64 rotation 270 bnChars 913
+page mp3 317 done 610 of 900 conf 40 rotation 0 bnChars 426
+page mp3 322 done 620 of 900 conf 46 rotation 0 bnChars 408
+page shekor 366 done 630 of 900 conf 45 rotation 270 bnChars 730
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 371 done 640 of 900 conf 54 rotation 270 bnChars 900
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 376 done 650 of 900 conf 53 rotation 270 bnChars 948
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Line cannot be recognized!!
+page mp3 342 done 660 of 900 conf 48 rotation 0 bnChars 524
+page shekor 386 done 670 of 900 conf 56 rotation 270 bnChars 939
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page shekor 391 done 680 of 900 conf 59 rotation 270 bnChars 902
+page mp3 357 done 690 of 900 conf 54 rotation 0 bnChars 578
+page shekor 401 done 700 of 900 conf 44 rotation 270 bnChars 873
+page mp3 367 done 710 of 900 conf 55 rotation 0 bnChars 691
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+page mp3 372 done 720 of 900 conf 44 rotation 0 bnChars 497
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x48 vs min width of 3)
+Line cannot be recognized!!
+page shekor 416 done 730 of 900 conf 57 rotation 0 bnChars 1004
+page mp3 384 done 740 of 900 conf 58 rotation 0 bnChars 828
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page mp3 393 done 750 of 900 conf 41 rotation 0 bnChars 456
+page mp3 403 done 760 of 900 conf 42 rotation 0 bnChars 445
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page mp3 413 done 770 of 900 conf 40 rotation 0 bnChars 379
+page mp3 423 done 780 of 900 conf 42 rotation 0 bnChars 501
+page mp3 433 done 790 of 900 conf 44 rotation 0 bnChars 424
+page mp3 443 done 800 of 900 conf 38 rotation 0 bnChars 273
+page mp3 454 done 810 of 900 conf 43 rotation 0 bnChars 321
+page mp3 463 done 820 of 900 conf 40 rotation 0 bnChars 373
+page mp3 473 done 830 of 900 conf 38 rotation 0 bnChars 281
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+page mp3 483 done 840 of 900 conf 34 rotation 0 bnChars 180
+page mp3 493 done 850 of 900 conf 41 rotation 0 bnChars 405
+page mp3 503 done 860 of 900 conf 46 rotation 0 bnChars 526
+page mp3 512 done 870 of 900 conf 51 rotation 0 bnChars 543
+page mp3 523 done 880 of 900 conf 50 rotation 0 bnChars 393
+page mp3 534 done 890 of 900 conf 50 rotation 0 bnChars 761
+page mp3 543 done 900 of 900 conf 47 rotation 0 bnChars 525
+DONE {
+  "totalPages": 963,
+  "queuedThisRun": 900,
+  "completedThisRun": 900,
+  "failedThisRun": 0,
+  "remainingThisRun": 0,
+  "reprocessedOrientationPages": 317,
+  "pagesWithOcr": 963,
+  "pagesWithOcrByBook": {
+    "shekor": 420,
+    "mp3": 543
+  },
+  "running": false,
+  "verification": "OCR FIRST PASS ONLY — NOT HUMAN VERIFIED",
+  "updatedAt": "2026-12-09T13:49:17.388Z"
+}

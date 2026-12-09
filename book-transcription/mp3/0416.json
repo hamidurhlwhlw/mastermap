@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 416,
+  "text": "MP}                                                           ৪২৯\nEek]         RT yw bol iO pA SET Tm\nTF সন         TATE                   Err ral FEE\nস্ব                              1 hatiনে\n[edo 2\nA ATA MEM        WE হওয়া         | Ta ল EeTRE gr |\nথভমত aw      কিংকর্তবাবিযুয় som |     উঠোন Bie       ih শী!\nখানা ofr oa    Her —                 Amram\nপপ ACU\n(To চরক- তেল | আম mg তত\nপা | (অন | [দেয়               ANA\nTq সাম        দুল্দনক্ে দু রকম ga '                        wom ছি!\nTo (দর\nবলে wa সৃষ্টিকারী         সত তাত Pr\n.                            Ege পুতুল          vfaga     =\n—                  ১ ৫) CTY         Ea\njill যাবা. ..._.  nT |    [নাম সুবানো       oa Fda দে\nvase | সুসম্য়েরবদ্ধু          Frame দক্ষ | semana\nদুধে ভাতে থাকা      ভোগে বা yf              =      আপস |\nwT                     দের চাদ        । সুপর Xe\nLai]           mews |                          অপদার্থ\nHEM 30    TL\nদুধ FH দিয়ে সাপ | শতকে Sarg     |    I পাকে vig 48 FT ne ®\nপোঘা                   ATE কল       :                    0 _\nদহরম মহরম নাজবস     esp TREAT\ni        svi পরে চুক lie\nCRE [Fo mee\nধান ভলতে Pe | অপাসাঙ্গিক ফথার    |      Te jose\nFrm                 hs J |       পেটের nF        | চু\nwiz        সত্য                    ; |                       le _\nকা]             CREE AS |        hs A fe Ey\nxh Cis)       —+ WET খিক          '        soy mg amo oS WE\nAce        [চ্ুকারতা_         t= তোলা      AMT\nধর্মের ঢাক আ্বাপনি_ | পাপ Sr চাপা           রাখবে নাচ | aT\n[হে        emma                                  সুরে সরা\nখরাকে TN BA     TTT gre SF         নান ফেকে চুন মনা চা 0H\nwn                    |        Eo Te Es TI kp rr\n po]  শা ET ₹।গোস্ধাব  ]       নাসের মল ___£ এ যসপাকে শাষত রণ\nআনি             .                         আয়না সর        দেখ _\n=              I he\npd dea   জজ     [ লববেব ঘনে cof মান্য টুল\nনার্কে জেন দিয়ে | সত খল             [সরে | wa এ দি\n[জল —      lon \"777 fan ete\nকী\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 423,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 43,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 41,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:39:26.920Z"
+}

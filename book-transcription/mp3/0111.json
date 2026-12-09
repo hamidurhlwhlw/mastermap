@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 111,
+  "text": "১১৭\nMEL তা           —  —————WI%iy\nfifen সোনায়\na শাঁচার  বনের পামি ছিল    TRB niyo. com\nএকদা Rafa মিলন তল দৌছে,\nA ছিল FOBT মলে। meena ofa po.\n| \"যে মোন চিত, পথ্য ভয্ে\nএই FTE RYT\nEL eT\n৪ ZR NA পদ্ প্রভোকের করে  -\n=n STATE লিজে ACSIA পরে\nদিয়েছে শাসনতাব FRIGATE ----------... AYR, TEEN ঠাক\na  স্্দিল উতলা প্রাণে SR মণন পানে . কৰি এক am.\n¥% wT my PR তুলিতে চায় Bee SA. Ze ঠাকুন রদ্বিও\n\"১৬০০ MW SHE FH WT wwe\nআছ সেদার $d orm কুয়ি ame                '\nFR EA ECR যদ\nপশ্চাতে ফেলিমম৷ বায় FESR তোয়ায় ব্যবংযার\n'চ্ছ তন পড়ে ত্ছ্ছে তুমি হেথা নাই। ------ ১০ প্পপাস্তযহান, বকীপরগাম ঠাকুর\nআছ বিপদে মোরে দক্ষ] কষ\nএ নদে (AT প্রার্থনা\nবিপদে আম্মি 5 যেন করি তড়। ese FTA, SET উরুর\nছ স্ংগাভেতে মটিলে ক্ষতি\nfn শুধু 2mm\nনিজ্জের মনে না যেন যানি WT | ... -----.. --:-:---- ATA, FON IE\n.    bad nn দিতে পারি. Fol তাই স্রিয়ন্ভনে\nলে\nopen ই Ted Wl FRET সকল\nআছ ওরে নষ্বীন' ওয়ে wm am,\n\"পরে লব্ধ, ওরে অবুখ,\nATL ঘা যেয়ে তুই বাচা ।----০------------ সবুজের ভিন, firma XE\nআ কদর ma শুনি কা বাণী                                             পট\nড় সাই ara ৬য় নাই,                              &\nসিশেছে ane য়ে করিহে মান                                AEE\nক্ষয় বাই ডাব ক্ষয় নাষছ। momen TT         &\nরর\n&\n",
+  "engineConfidence": 50,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 501,
+      "confidence": 50
+    },
+    {
+      "rotation": 90,
+      "bnChars": 38,
+      "confidence": 46
+    },
+    {
+      "rotation": 270,
+      "bnChars": 32,
+      "confidence": 43
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:34:33.077Z"
+}

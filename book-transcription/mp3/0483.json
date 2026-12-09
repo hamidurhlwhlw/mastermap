@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 483,
+  "text": "‘ awale\niSt gos      -\noe Tk        =\nEI EPR | se SE\nes et Ste JA _ তা\nদে মন —চার\na ad+s      চে\n| [ও পি { SSE RT |\nআচ te   (লো সা\n| [mE Ler   mn (ewe\nAE A  iT Eu\n| [বদ ডা |  Ec | ছলেমে\n| [ফা সাল Tew\nEN  hi SE)\n| == HE |  hh J   য়াশালক\n= i | তেগক্বনর       Tegal   *\n! fem ites TT   i ES\n| EE va     | ec Tc\n| CE [পকষ্ে |  Rig | fray\n৷ C= গে যব পদে [পরল্দি\nদস ৯৮ Eee\nI লক্ষন   —B নান [শিপন\nদার\"  1 সচম্্ােজেজেজেজেছে\nলক Em           EL JE, CI\na Tard _ we ইমা |\nwer [বাল   স্ব [চা\nরর      LG rm\n,                :\nTIES অধ\np=            ESE Eee\nফলস  Tome [lowe STE\nmT  daw __| দা\npea  উৎকর্ষ _  রনী _ রা\nতা    ion wR  er\nrE পেত       [oid    Th রর\nTE        দেন পপ [ae\nনি 3   Ere _ dere __ ET\nঢু             নিস্দক              ffs ___ Te—\nপবিতাজ্যা  রা —— সে\ney   sre   i Bo   ©\n=     |   of\n\"বি  স্পা       ডী\n—  -        &°\n5°\nSd\n&\n",
+  "engineConfidence": 34,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 180,
+      "confidence": 34
+    },
+    {
+      "rotation": 90,
+      "bnChars": 41,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 12,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:44:46.227Z"
+}

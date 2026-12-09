@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 527,
+  "text": "কিউ লগ ০৮ বিসিএল ome are\nyo. বাংলা সাহিতো প্রথভ সা দ্যা 7H com\n§ Fug           w.\nA, ed একাদশী             9, নীলদপণ                             faa\nA FRAN Tee সাহিত্যের প্রথম সার্থক Reams ব৷ Jest নাটক ;/ মাহকেল\nee দত এটি সন করেন ।                                               ’\n১৪. fn TAY কার রচিত এছ?\nক quay চার নেন              যি. se fan\na gu দৌধুরী               স্ব গলদা ug                           টজঙ,গ\nTH\nCL emow\nq+      + হারবাল Serf Tee wT চলিত রীতিতে লেখা প্রথম gy, সনুরুপত'\nao Ete হয়।               ’\n* To লে লাকী                 + রায়তেন কথা\nWEE + লা? ধান কলা          রা                    TT\nসা. oT ঠাকুরের পৃবত্রুদ্বের আদি     a faa»\nক স্বালার দক্ষিণ ডি         এ. ঘোর (ema\n© obo wef        খ. গুষ্টিয়ার ree                   RT\nIAG a . ২৫ TAT, ১২৬৮ TY (৭, rele) সালে TEED ছোচাসীঞোার\nউমর ঝডিচত | Fn: 2 (REEL STR. মাত”: SR দেকী। meme ঠাকুর\nwry আসল পদবী ছি lr পারিবারিজলনে হাব wen ছিলেন ।\n১৬ WAT Fey বিদযাসাপবেন Srp 7\n©. স্মৃতি কথামালা             সখ. Sule\n«৭ আত্মা            শ আমার কষা                  La\nA: BE বিদযাসম্পরের SIR ছলো fanart of ।\n১৭. TIED Bede’ পথিক? সম্পাদক ছিলেন-\n=, গুল ZT মার্লমযান           +, wé Erm হানি\nর. 3H কমি            x চোর হেয়ার                       hid\num                        চা                                    .\nবেদ TG       Vo | দোষ ETOERR\nRc A NE hy St\nTR Re            war SEE rd Th.\n৬. মঙ্গলগাবোন কমি এন কে?      _\nক কানাঙ্ার দন্ত           hg i                   [ x\n5.                        1    rr es\na১৭১০০ গলাঘুনে নিশেষ এক তো CATR ভাল I wr eT\nচা         or __—              5\nচেIE স্ঠীযলা[মস সে    তা\nEz দ্ধ এ শা কল তত শ\nভক্ত ————                                         &\nলট\n&\nকী\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 516,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 41,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 39,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:48:03.233Z"
+}

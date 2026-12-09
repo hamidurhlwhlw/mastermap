@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 20,
+  "text": "রেল গামা,\nan SE\nws\nro mem\n+ বংলা pi Jao BEE €.১২০১ws ৭৯৮১৭               TE\nby ১৬৯১ খেকে ১৮০০ TOM ৭.১৮০০ তু A- gi ₹ Ff om, DE mt\n+ we জীবনী ঢাকের চ৮০১৯১০-০৬ পি\nসপ podem আযান   om                 om ক\n3 fun Haw            কা কশপুর EE                ।\n2. ক্ষণ সেল            ৮৭      Doce এরা Sam « ধলাdo\nJ wren emer সে                ron\n3              .                         ku\nফারসি\nwa                           ০০ ka 33% Form\nogy বয়ল RTE পৃষ্ঠপোয়কতায় rh ভূমিকা w=\nferal\nfe vr              M jot পাতাল                     উত্তর: প\nব we an       ©              হি রাবি 1”6|\nwr FATS পান! (eT রুকন      hkl\nএ মুসলামনী              «EA ETE  নি hi ®\n-                                           Sim.\nwom gw বামন Ew দ্র CT\n3, 36m 35a       « Fea awa | SY  ho\nশ প্রলভমিন ed rm সমীর med MEE\n+ om won om RSE কাব্য oe WAR ঝি Fo মহা Re\nfy             «ma\nরব০০৬০৭pl        PES Tee             Basa\n\\ #30 হাফিজকে বাংলাদেশে war SIRE কে yor am et ব্য es\n© wR < (gh Men, FEASTS TIE শাহ্‌\nJ        A SEE TR        fram টুদ্দিন aw 'াছ              Te\n₹$ ব্রাশ ফা হালিক্েন দাতে “RITA SYR TTR YR সুলতাসের।\nক fires, 341s wm শা    ২. অলাচদীন FIRM (RE :$ 3 বিসিগ\nপ. peri মোবারক শয়     uF পা                  ৮১৯৮১\nক এআসিফয RE “হে রমিত RON ধখালে লন রন TT vs OR এ\nআনমনা,\nএ ৭৮৮০ে। শু written by - NPM Perk বকে ছক Fyne oo!\nক Firdawsi         + Ghalib\n.   4 Abul এ         ® None uf the ৪৮০১৩          Tp গ\nTR পাসের fun TE CH ভয়ে BEN TRAIN FN 5 CORT SA\n+R STR AR ৯৬                  EE\n3. hdl a       A, আক্সদীবনামা                      &\nn a= Lae            °F Sanam                      লে   তে\nTREO কোন রাজদতার করি চলে! ডক) SC Tn নম dr৯০       =  লী\nক. MW শোমেদ্ব ETE        NAMA Yor                       ও\n\"KIC TEA owes    সস. সরান —\"              pros, a\nww        BE:\n&\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 403,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 45,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 69,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:16:45.130Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 250,
+  "text": "pl MAb iii ie\nদুটি বা ধ্যান করেphi. oa TF fre we,     Tray\nT=F 4 TOFS AF                      .\n5 ক+ষফ।য়েমন: বক্ষ, TW Fron (T=374+ 3)\nক ১৬+ ত। শেন, অন্ধ, FEA_AM    .\nW=a + (we, মঙ্গণ, RAE\n£ি ২ গু + ৩৪ ' মেয়ন: সন,বিজ্ঞান, wen,\nস্ব এ+ স্।য্মেন TE, AT, Nga               .\nSE যেমন; YW, TA\n= dpe চ। যেঘল: Re, 3% ।\nB=\" + ট। aw wien, চট্টগ্রাম. oder)\nA=F +2 (WA: FI += qT,\nA=a 4 8) (0: উ৷্থান, Fhe\nফলদ+ধ। ECE LE\nLEER ICE CE CE\nFS T+ oR: my                     -\nF=T +3. OO TY, yam                   .\nইল হ - উ। যেমন: ভ্কুম, তশিয়াৎ ।                        .\nAREES NT FN\nস্তন +5. 0m =,                .\n=F) Rom,         .                   .\nTar চ। যেমন, v0,\nLEEET BY. “Re\n“= TIA কণা, ভাঙার\nLIER RE IY:                      .\nলিক্ষ্ীয়: ET — বর্ণের পাবে ভাসে\nLEE RE Feo Nhe খাগে কাসে|\nবিভিন্ন অরতিযোগিতামবলক পরীক্ষার প্রস্তর          ;\n¢    Th Raa] T= Tp ২ণা হয়? গনণ/লেদEE re দয লা\nra            XT\n+ 17:            না                  ZT\n*     ML LRT EET বদ মাএ মল গডয ন/ মান মক জার লগত\nJERE          soe          -\n\nVay        LT                  .\nbie . oddfigs TT NE              রর\n\"Twn             wt+G=F           oF\n২৯০         টো ৷          wr |\n\n&\n2১\nSl\n&\n",
+  "engineConfidence": 34,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 255,
+      "confidence": 34
+    },
+    {
+      "rotation": 90,
+      "bnChars": 27,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 31,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:05:38.161Z"
+}

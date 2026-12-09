@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 230,
+  "text": "৩৩৬\nmer ry\nPI              —      —  Trem,\nAপাই TTY   ACY 3 পে? __  তা পাশাশশ০০,\nva am oi তা\n-e                ৬ বি FIR (১৯৯১)                             TT\nfig পতিযোগ্িতম্লক পরীক্ষার gree\n* বিশ vera (md STALE TOR (6) FET Sev sft 159 Mar ine\nx, প্রজা শব্দ oa!                                             ha\na ও. Five 39D         AQ বেকেহ len ত (rR\no, স্েশিলা AV               0, TEE বেগম                      [1 ॥\nডা. যে” ACTS হোসেন (ফেধাতালিকয় স্থান)\nরচিত এবং সম্পাদিত -\nবহুল জালোচিত এবং Was TE\nre            —\nee বত পাত্তা মেস সস ৷\n& Job Solution\n= Ministry solution\n= Teachers’ solution\n— BCS Soluticn\n[4 BCS Preliminary Digest\n© Computer\n3 Short technique\nসো গাপিস্তিক যুক্তি ও মানসিক দক্ষতা pcs ween\n(7) বিজ্ঞান ও প্রযুক্তি :৪০১০৬+/\nBBCS Medical written\n= Anatomy (805 ৮167)\n—+ Physialagy (BCS wren)\n— Pathology BCS wortan)\n» Microhivagy {B25 patton.\n> Medicine {BCS werten:                               :\n14 BCS Viva puide BCS va\n| -          — যর আমে  মে\nলো English ডে তাত          [লা বাংলা ৪০5 পাদ |\nপি ব্যাংক কর্মকর্ত নিয়োগ পইড 1 Bank 4784\n[সা] Bank Internationals      [7 Bank Foglish     &\n[লা Bank Math                                    &\n5°\n&\n",
+  "engineConfidence": 50,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 254,
+      "confidence": 50
+    },
+    {
+      "rotation": 90,
+      "bnChars": 60,
+      "confidence": 31
+    },
+    {
+      "rotation": 270,
+      "bnChars": 38,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:01:25.500Z"
+}

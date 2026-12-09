@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 414,
+  "text": "MVS ৮০০0০৭০০০৮০ 4\noly wo দেয়া | ফাকি or                   4 FI পর             :\n“ete SA.          দ্ষেল মানা                         La                  a\noT Taw            AT FN                   ঘেতঘেন   সাধক\n     আন্ত FT                    মেড লন ঘাস | ম্ণতক\n মে\n[ones vgn [gow গড | | fon ডি\n|                 TRA গণেশ          [| |গোভারঘাসকন্টা [ims\nগরু THA জুতা FIR | বড় ক্ষতি RA                5                   Toa\n:                                          FE) পর                      wT wT              টে\n Faw val                 To\nnll TRIG Tn THY            rave STAT       Er\nথাকা          Jom           ধরা শা\n.  সৌহাদা- a ভাব              TT সে ফুল          রদ\n  abn                        দেখে                   wan\n[ পোল্লায় বায়া [Sevenon | eee tre\nগোড়া কেঢে WM | WTAE ক্ষতি করে া       জলা যান van |\n- ঢাল্য           পে MWR |     ক্লে        EF\n=  .             LL.        গেয়ে em           কাপর\nTET গল্মদ           ove জুল                     ছোটো]            Er\nH           ors বালি            Hwa Sr               pra:\n| tim পোবিন্দ | Td অথচ wad       TST বালি        FT\n:             mx                 A নেই                     স্বাঢা\n,            পায়ে A দেয়া | ভয়ে 10 ওঠা              ঢের         বরন\n।                 পায়ে ছু দিয়ে             কোনো দায়িবু গ্রহণ               ডোর       Fo]\nবেড়ানো              hd                        SE          malt\nAT ITS CIPI         Tm করা                                                          নাকে?\nযে পদ          Feat চদা            চিনিৰ | me\nপায়ে Wize না         স্ব্যংসিদ্ধ AE                        Er         7%\n                :     CE  _ | ম্লুশা,\nx                চোরা ন ভুলে ATE | Ame\nnm             [ovmen | [aft                fore >\n© [Fawn            আকিকষ্ | [mm   ETH\n.              Fram                 amd, are                   EE Sed\n:           নদ্ধ ভাঙানো          সংগা Fr কর            চাল না ঢলে ঢেঁকি | নিত\nসরে আগুল পেযা | লসোরে বিবাদ                না go            1\nরন                     wom                      . rai Fo\nme        গস লা\naw অলস                                «©          aad\n&                    ’\n— পপ\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 409,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 41,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 15,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:39:11.660Z"
+}

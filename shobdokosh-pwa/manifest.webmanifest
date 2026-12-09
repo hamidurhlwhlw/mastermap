@@ -1,0 +1,73 @@
+{
+  "name": "শব্দকোষ — বাংলা শব্দ ও পরীক্ষা তথ্যকোষ",
+  "short_name": "শব্দকোষ",
+  "description": "এককথায় প্রকাশ, সমার্থক, বিপরীত, পারিভাষিক শব্দ ও সংক্ষিপ্ত রূপ — ২৬৬৭টি বাস্তব বিসিএস প্রশ্নের পরীক্ষা-তথ্যসহ (২০১৩–২০২৬)। সম্পূর্ণ অফলাইনে কাজ করে।",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "lang": "bn-BD",
+  "dir": "ltr",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#f6f4f0",
+  "theme_color": "#7a2e0e",
+  "categories": ["education", "books", "productivity", "reference"],
+  "prefer_related_applications": false,
+  "launch_handler": { "client_mode": ["navigate-existing", "auto"] },
+  "handle_links": "preferred",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/mono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "monochrome" },
+    { "src": "icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "icons/favicon-96.png", "sizes": "96x96", "type": "image/png", "purpose": "any" }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/home-narrow.png",
+      "sizes": "840x1800",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "এককথায় প্রকাশ — শব্দ ও পরীক্ষায় আসার তথ্য"
+    },
+    {
+      "src": "screenshots/list-wide.png",
+      "sizes": "2560x1600",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "বাস্তব বিসিএস প্রশ্ন ও সংক্ষিপ্ত রূপ"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "এককথায় প্রকাশ",
+      "short_name": "এককথায়",
+      "description": "৬৭টি এককথায় প্রকাশ পরীক্ষা-তথ্যসহ",
+      "url": "./index.html#ekkotha",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "সংক্ষিপ্ত রূপ",
+      "short_name": "সংক্ষিপ্ত",
+      "description": "WHO, UN, GDP — পূর্ণরূপ এক জায়গায়",
+      "url": "./index.html#shongkhipto",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "বাস্তব বিসিএস প্রশ্ন",
+      "short_name": "প্রশ্ন",
+      "description": "৩৪তম–৫০তম বিসিএসের বাংলা প্রশ্ন",
+      "url": "./index.html#prashno",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "মডেল কুইজ",
+      "short_name": "কুইজ",
+      "description": "এলোমেলো প্রশ্নে নিজেকে যাচাই করুন",
+      "url": "./index.html#quiz",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

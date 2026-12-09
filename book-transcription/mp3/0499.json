@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 499,
+  "text": " পা               ৫০৫                                   বাংলো re\n| বেদ যানানটি গুড়? চাল লিমা স চা যয: as RS জেলা of fn হয়| দা «\nমাল v8 Hoan 7 ART 1!\nER Ll                      o TIE\n+.স্বায়তৃলাসন                মঘ. স্বায়প্বসাশন                   [\n॥ FRET WA 5 Yin ede oy INT বেটা 2 গম cor wy ঞ\nER 1               «, WE\noH                            খ. সায়ব                                  উত্তরা\n| ফোনটি শুদ্ধ? ok (SE হল \"ডাক rR তাল? on\nFE                           শাশ্বত\nণ.স্বাশত                           wv                                  Sox v\nWT বানানটি © oH FAR AT ॥ন৫:%\nLEE I               রব 1:11\n*শংসপ্তক                         ছু \"raw                              LLL]\nকোনটি শুদ্ধ বানান? (Ei. 0 Fem RE TPR!\n* rr                      খ. মন্যাসী\nগ. সুনামি                         PR                     er +\nAWA কোন বানানটি শুদ্ধ? (WN 3 FF কেদশদং ।\npy                            x ki                                 enw\nগ.                         wou                   prs      TY\nকোষ বাযনানন্ট ওষধ? os os se fn জট শক সপনলি\nx)\n=. বুদ্ধিঞ্জার                    শ. Fed                         Po\n+. বৃস্ধিপ্রিবি                      ম. qf                   ;        creme\nফের বানানটি শুদ্ধ? বিষল দিকে মল দক্ন তর গস ৫৭” wR TT LE\nTau\n= নিবি                          « fide\noe      ৭. হন        toe»\nWIR Frode wt, EEL Cer\nক, প্রমুগখনিশিষ্প বাচ্চি              ও age ET                    Som প\n1. প্রযুখবিশিষ ব্যক্তিগণ   অনা নখটি চিহ্নিত করন? (লারা শিস অনা দির GTR 00)\nনিলো Lois hind        .\nAla                  YT             নি             ton vw\nYRa                  WA) পিচ আধিস্জর়ের চক EY edu ৬৩)\nকোন Art woahah ama                   °°\nনু. মাদাম                      দু AR                              LE\nগ. মালরাসা           ue red WE ল।                                               ©\ngp WEE কা ro    v= ar                                               oF\nকু. সর ET                  XA NEE                                         Sl\nNORGE করুন rege cw                            we    &\nলাঠিক পদ-            w সকলে                                   জী\nheJoes p=           সম. চন্যাকালন সমু                   ny\n&\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 442,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 21,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 42,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:45:58.272Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 215,
+  "text": "॥-:        ,\ndad                         «Fam Airs\nPECL                                              শ.খেল্সব্নামা\no ITF BIA        www. bE                       poy\nSTART\nউনের ২৪ S(T BT জন্মগ্রহণ TER                N\n‘ jan FTE alas মদ তেষ্ঠ '\n' EE লি Tes wha OTR TT ir লিখতেন, | «      J)\n. ২০০৬ FIR ১৭ TITS re FEA           MED\nw       woes বাংলা সাহিত্যে অবদান ৬\nবাই Te ct একদা হত (আসি বাবাহহু ) ১৯৬০ মালে Q€TTE হয\nEY oR                     + নিরালোৰো fir\n| + প্রতিদিন gia ছরে                * Toner নীলিমা\n+ em গাল পি ঠায় gra আগে        * বন্দী শিব্বির থেকে (ধরকাশিত-১৯৭২)\n* TITTY TAT                     + উত্বট উটের পিঠে চলা্ছে পুদেশ\nsqm Reg\n+ Tvs তুমি                              + T° আসবে বলে হে স্বাধীনতা\njem                         * তোমাকে পাওয়ার জন্য A\nনামা | Sm        _\nবাত + forma                                 4 কালের ধুলোয় লেখা               _\nwell                Te ry ——— A\nTf * এলাটিং বেলাটিং                        + ধান ডানলে কুড়ো পিবো\nই: বিষ্ধ নীলসগা' ও \"অরণ্যে নীলিমা' মহ্থগুলোব বচয়িন্চা কারা?\nwon fu নীলিমা (TREE) 3 শাম়সূর রাহযান।\n}       TA লীলমা (উপপ্যা) ? আসান TE                    বি\niy নি বিভিন্ন প্রতিযোগিতামূলক পরীক্ষার ACI\nhd শিবির থেকে'-এর Taio! বে! 45 রণ মোক ফেব সঙ ০ম অথবা,\nSYR থেকে'-এর বন্দী কে? ছে eee aS TA ২০৫\n₹ সৈয়দ শায়সুল ছক          XE আজাদ                কক ণ\n\"os রাহমান                    ছ. মধুসূদন দত্ত                       ROAR\na TT য়াহমান কোন জেলায় Sr A বন গত SF             &\npy Te) een               wT কেল্লার                   a)\nfog   ও Ton   2\nfrp TI THR রচনা? কন                        58\n FE ঘন্টাধ্বাম              v দির্্থন বক্ষ            ne\nNTH, Firarcarne          o Efe              &\n",
+  "engineConfidence": 47,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 531,
+      "confidence": 47
+    },
+    {
+      "rotation": 90,
+      "bnChars": 14,
+      "confidence": 31
+    },
+    {
+      "rotation": 270,
+      "bnChars": 49,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:58:22.141Z"
+}

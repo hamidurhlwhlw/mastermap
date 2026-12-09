@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 2,
+  "text": "ef) প্রাথমিক EERE aff\nas তর্তি\nলা\nMP3 বাহ\nরা              বিসিসপ্রিদমিনারি TT  :-\n[ বিষয়ের ন্মম'      শ্.\n| বাংলা ভাষা ও ATE | ৩৫ _\n5\ni maw                   wiR\n(মুড ry |e TCT OE gare\n“২১০৭০                      bor\nদল    Tr                Authol       .\n= San | Dr. Mohammad Shakhewat Hossain\nave ae            858, 0G Awarded\nAAT লোছে।\n-                          Dr. Md. Shahadat Hossain\nজি          MP3 PUBLICATION\nWAR  র্যা\nতোমার প্রেরণা তুমি নিজেই  &\n",
+  "engineConfidence": 52,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 102,
+      "confidence": 52
+    },
+    {
+      "rotation": 90,
+      "bnChars": 0,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 20,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:11:08.450Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 348,
+  "text": "রব থালা পাpl               |                                           ato\nqt পশের মূল ধাতু কোনটি? PATE অফিসার-১০|\n[as . of                          of IF\nনে      uw        উত্তর: ঘ\n২৭ প্রকৃতি ও 5% নির্ণয় কোনটি ঠিক! [ধম ও ACY UE পরব SEA]\nক FHF         খ. Ifo                                                         g\ngE                    খ. উত+তিদি                            উত্তর: ক                                                                                              নু\n২৮ থে ধাহ বিশ্লেষণ করা যায় না, তাকে বল্য হয়- [rrr অধিদ্তরের                                                                                                চু\nard তথ্য ভমিসার-০৫]                                                                                                                                                                                         8\ni       ক. সাধিত ধাত               «, মৌলিক ধাতৃ়                                                                                                              =\n[jaf E                ঘ. সংযোগযুলক ধাতু                 উত্তর: খ                                                                                      E\n°\n২৯. oTwre মূল শ্বরের কি হয়? far aifশিক্ষা অফিসার-০৫!                                       [1\nক. বৃদ্ধি             খ. গুণ                                                                      3\nof, আগম                      oR                                TF                                                                                      a\n৩০. কোনটি বিদেশি প্রত্যযযুক্ত শব্দ নয়? (তথা THR অধীনে তথ্য অফিসার-০৫!\nক, SIEM                   «aff\n«, WR                  ঘ. গিরীপনা                       উত্তর :খ\nob, ধাতু বা OA শেষে প্রত্যয় যুক্ত করার উদ্দেশ্য কী? (থানা পিক্ষা অফিসার-০৪!\nক. পাক অলংকার              খু. শদের মিলন\nগ. ভাষা সংশোধন              ঘ. নতুন শব্দ গঠন                       উত্তর:দ\n৬২. WER শেষে 'অস্ত' প্রত্যয় যোগ ক্লে কোন পদ গঠিত হয়? [দুর্নীতি দমন\nমারের সহকারী পারিদশক-০৪|\nক. বিশেষ্য                   +f, অবায়\n«, বিশেষণ         ঘ.ল্রিয়া              উত্তর: গ্‌\nos, পদ্দ গঠনের উদ্দেশ্যে শব্দ বা নাম প্রকৃতির এবং ক্রিয়া প্রকৃতির পরে যে শব্দাশে\nযুক্ত হয়, তাকে কী বলা হয়? [ST শিক্ষা অফিসার-০৪/\nক, বিভক্তি          খ. উপসর্গ\nগ.প্রতায়                    ছ. অনুসর্                         উত্তর: গ\nob, কোন প্রত্যয় Evra অর্থে ব্যবহৃত হয়েছো! (FE fee লংকারী শিক্ষক-০২!\nক.ণোঁয়ো          খ. মেছো\nগ.ট্কো          ঘ. গেছো              উত্তর: খ\nঅ. ধার পরে কৃ প্রত্যয় যোগ হয়ে যে শব্দ গঠিত হয় তাকেবলা হয়- [আবহাওয়া\nডি    ka)\nদত্তরের সহকারী আবহাওয়াবিদ-৩০]\nক. fom শব্দ              «EH\nগ. CORY শব্দ       ঘ. সমাসবস্ধ শব্দ         উত্তর: খ\nসত\n",
+  "engineConfidence": 62,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 51,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 231,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 822,
+      "confidence": 62
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:16:36.244Z"
+}

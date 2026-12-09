@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 487,
+  "text": "লা বা\nদি                       পপ Siw\n[] § IEE শর -      www.bdniyog.com\nag, কড়াই , EBA (পাঠ), TS. বড, কৃড়া ।\n§ FYE TOF শব্দ :\nSan, Sup. Te, TX, TY, To. অন্কলিত, RVR. apg, fom Soe\nwo TTS. স্‌ EL TR, TA WS. ক, Tell XD কয ফর যতন\nwa, Wi সার্থক, স্বাক্ষর THE, স্কুকার, WE              ত্র\nবিবিধ ofl -\nEG ছে Ai\naa     KEE CE     =\namet         sised            EEL |\nডে জে\n| আলিম           আদ     | Tm\nSagd iVegi কী _ wm |\ndeg Theme” Miwd     4\nEi (|\n=     HEA 4 JU § oS ——\noe _ যাEZ (fo Bs hy\nEgan    13m __   ক __  কে\nfot ft —\nwoa=       আর e—\nicon oem MA TY\nলস লা MT    মার\nরর Tf Wa Je\ntem Tone   জল\nচে re. চলবে সস\nসে     | ট্রাম জজ\nশা.  _পক্জেরা __   2] _    1 - _\nশষ (CE\nডাসা __    চ           mh _\nFT SE   i আর      ]\nরী Tew       '\nপিক না তেজ এজ     ;\nBl                                           .\nসাতার নাও         aed\n| any আনি TN         Tale - werer rece eg\nপাক - water জন whe\nসর্বক্ষণ | megan জা NWI                                   J 5\nMN                               Ty\n&\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 180,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 36,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 38,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:45:06.030Z"
+}

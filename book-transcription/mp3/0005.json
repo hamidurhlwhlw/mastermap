@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 5,
+  "text": "ও মুগ মম\nযন ছা সে\nমাপভ                                               ১৪৭\nচে ল।          হা\nলেস _—                                LR\nRiadree               হাক  -\nজা\nFoR              fre\nচুদ ইসা ছোসেন দন ্\nবোন (CE FV CTE স্থোসেন\nDE ih                                          1১৭৫\nলে 5                                      Ra\nTeor RAT                           }                    —\nTT AMT                                                           ro\nPT AW                                          gr\nFEL আহমদ                                                 2\n=                                                     wr\nmE TT ———\nsii সপ ঢা মা\nআল লা 2\nসব                         ু এ            পা  ্         +         3০৮\nTER XTRA                 =             -                   a\n= fe\nLT]                                              a\nচেক ক দে কে           তে\nCa    —                       oh\npas I                                             or\nBegg পা                  =\n[ve                   =\nRE —                     রাজ E\nরে আআ          we\na RL\nFer — in\neS er me ————— i\nMme= —— es       3\nSa                                    wm 1০\nSam — Jae a\n=    Tu\nSwe\na                                                            — — 3\n",
+  "engineConfidence": 30,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 104,
+      "confidence": 30
+    },
+    {
+      "rotation": 90,
+      "bnChars": 7,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 11,
+      "confidence": 50
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:13:21.528Z"
+}

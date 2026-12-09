@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 447,
+  "text": "অত পীর কালা ব্য\n4     wz, Aan, Tre, জল্ঢ . ঘল, নারদ, Ags, Fe\nfame TT TTT TT —\n| pg [oes bom, দৌদামিলী Foe eR wm\n|]       টিকা, প্রতক্ষন . ঝতস্লাবাত , বাতা\nরা                নিভ্যি[ পরতিযোগিত্যসুলক পরীক্ষায় প্রশ্নোত্তর\n| * fel শব্দের অর্থ কি? নি FR লি ও রা 0 জপ]\n্       7.72                        থ. fed\nx. বিদ্যুৎ                                    শব. aif                                            LT\n৷ + ক্ষ্দশ্রকা'এর fey বি? BARRERA\n॥     F. Tac              1 AGT\n'       গ fet                    wr. wp         .               Bem ot\n|         HE Te, ox Fem শঙ্গ ক্ষণপ্রভা. TA\nbY শদ্দের wd Fp ered\n= ait                   স্ব zr\nN [qr                 §_ zim                        Tom\nPre ee od - চখদালিদে জা বদ\nT. PT                    a Hh\nnl. Dv                       ২. STEP                         ann\n₹ কোনটি নেম wr প্রতিণ* সর! Jie on নিন বাবটিিঞে\n* me                 শখ. বাবধিদ\n” ফীযূড                             Rid                                  Emo\n* কোনটি ay gw সমার্থক sto aes দান nik ST গজ: মে\nক. fam                     «. সু\noI, অনিল                     uw 39                           Tam\ntT vw অর Foy ow mR ET 0!\nFw                   a. 7m বিশেষ                      —\nuh বুষ্টিণ ত              © AE)\n=     ৬৭, Tale ees, প্যলারার . Affe, THE. er, সিদ্ধ, Elf; , শরণ    !\nze | TS, Gee   fo, সাখান      ল্ণীকচ_   ডলে —\nfn pig COP a TES\ni — | ঈলী, শৈথাশিলী. fhe fof Ro,কলা\nকর -- | তর, তত লস্ট A A\nআর __ | বুল তট, wa, Tear, জবছি_ যার, পুলিন আশ, পাক,\nচে তত স্-\nপক] ভেলায় নদ          রাজারা\nfetes AeA SR         &\n* wre uct OR reer os কচ ee 4 এক ot wel GS\nx,                          ঢা                                   oF\n.     n. রং,                   পে ko                        hid \"\nকী\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 376,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 16,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 33,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:42:01.228Z"
+}

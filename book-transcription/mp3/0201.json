@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 201,
+  "text": "চলা\nচপ রা  www.bdniyog.com          =\nPIR দি ডে 3৬২৮ বেন\nLot * “3 নে PORE                              নন\ni gaa ow সাহিত্যিত ।                                f°.\n’ han TE amd 4\nবাংলা AN; ATR\n২ WN Lae Seine মই।\nক REA ut: Fe ail TE STADE লো অদ্য়কি afar\nTE ANS TEA\nha  | + বলি WAT              + TW উপাবযান\n| + GREE                তা                                i\n* জাহানাম হতে বিদয্ম                 + দুই সৈনির\n_ *লকড়ে অনা |        ৩০০ |\nল্য *সংস্কতিষদ়্াইউ্যাই\nছক         + আমলার মান্না                       + IAT\n+ TNT ও Te\n-           * SETA                           * To ভব বঙ্গে (FHF 243}\nem AER Tea ল্য ফিলিপস EE ae ফরেন\nTEM * এটেন Rice বাংলো\nNY যত Fis Soon লেখক কে? নল 5 AR মন TH এনা সত TN\ngi TREC: Trt নে নি WR AR\nXA বুশ                   wu শওকত I=\n4 TOE tn           «wp TE        ঢা:\nভ পয যামলা নাট Ferre - peinপচ\n=                x     =\n+   Lack                x pot Tw দিন          ah\nদত HRT বচনা কোনটি? jae re জয়ে Sof Fra\nTon EY             Te                   mo\n+   “thon ৮৩৬০৮             . are              aid\na ৮৬৬UY শওক'ও ওসমান বাড়িত একটি- dr hE দা মগ\n\"oy                       সব. BT                        [TIEN\nace                oF\nBR\n&°\nরণ\n&\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 255,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 23,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 24,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:55:17.488Z"
+}

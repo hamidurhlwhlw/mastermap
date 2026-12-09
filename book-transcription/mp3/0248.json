@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 248,
+  "text": "MP3              —l0         Tey\nay,\n* পৰাশ্ররী ধ্ষানি:( £ 4         FT 58 বর্ণ ছিসেবে ভাষা ধার,\n\"সাই এ বণগুলোকে ফলা ব্রিটেনট্্য                Ts,\n* Fema ফানি : 7                                রি\nও AE এমি তল\n* তাড়নজাত WEF.\nবিভিন্ন প্রতিযোগিতামূলক পরীক্ষার same              re\n$m DIT AUER সংখা কাত? LO GE SRR\n*       LT)                       TUR\n%. 38               ue                    [.,\nও Wn বাজ্ননর্ণ বাগে Mm ফণা হয়েছে? RTH 1% op\n= f=               12\nণ.পাচ             AY                  উরর*\nক ? TET থেকে উচ্চারিত রবি. Sa? বদন: ধমক Fawn em iw\nক্ত               গত\nগছ                   5                        on 1\nTIBET A re vier tees SER ২০১৮\n=, ভালু খেলে                    + থেকে\nLE ct                  ঘ. ওষ্ঠ্য থেকে                         9\nOT না wh ay mk ive Soon sbi\n<n                         ER\nBs                         5                                উহা”\n* বাংলা TH ওষ্ট্যবদ্ধন সানির সং্যা FS (on aT আনন WO ২০৪\n2. aft               = qft\nগদি                          Ne                                  Lo\n$ নিচের কোনটি ma ধ্বনি? wn cn a\nক্ঘ                ak\nan              EX’                  oe\n++ মহাহাদ creer কোনটি? বন oa (রমন লব a ed A ২২১৫\nক্র                xb                     Pa\n\"nw                     LE]\nক নিচের কোন AR ঘোষ। চলর ere res dm ipa BOR VRE\nকচ                য়                        ‘\na.                ww                 .    ha\n¢ Emer.Oe রি বছর 12 1\n1               ER)                    et\nne               ঘ্শ\nLRT 2 অনি? a as; ফ চু dia,                         &\nTE                          fig                                   me?\nLET                      Rx                          হা\nরর\nকী\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 322,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 36,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 57,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:05:10.538Z"
+}

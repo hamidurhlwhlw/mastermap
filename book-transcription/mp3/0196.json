@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 196,
+  "text": "|\n1\n03                                   an,\nMPI wasbdtyogrom—————— 3 TT\nET ———— TTT] Ar RATA ৬৯০০১\n[Sa                    TT =e\n+ ১৯০৮ ছাদের ৩০ AEE FIG GFR তমা Gin                       ৰা\n+ TEIN পর বৃদ্ধদের TED TAFE RT বণা হয়,                      রঃ\n* ফি OTA মু TREAT একজন ।                             ্\n+ ১৯৭৪ IT ১৮ WE JET AZ |                  .              .      1\n» trie বিশুবিদ্যালাহের WET হলে থাকাব্থায় TOO বসু ৭৭             ঢু        !\nদে\nপত্রিকা সম্পাদনা করতেন।                                                1\n|\nকারাতে          + CF TE ১৯০০।                   DERE 1১১৫৩)       লব\nক দ্যা ues                 oT        নন\nol      + Th ও তবস্নী               Fel ৭ Tn wen | -\nLa         + Sm oe                          TST                 7.\nBO কিদিজোর ০ ১       |\nEL            + হঠাৎ আলোর WR                                                 ’  |\nপ্রশ্ন: TE TERY, THR বাশি এবং TR) শিবির থেকে' eget TT Ie\nBam এখীর ave ।কলাএছ)। $ এস OEE AYR\nFR থেকে TE] $ TR রাহযাল\nacta                $ owe TE\nজ০৪৪০০০০০১৩০০৩৩০০০ ০৬৩৩৩          JPR |\n'বিভিনন প্রতিযোগিতামূলক A RA LC\n+ ্যাব্স Free we হলে <r wom বস্‌ যে fa ee we\nI TI দিছে Wok ঘর] ave we 4:)৬;\nক. এবধৃত                   1, Fe                              .\nad                          x, EE                                  ki\nINR I কোন দশকের কৰি হিসেবে খাতা ues se wre করেত!\n৩. দাশ দশকের                   *. Sir SET                         J\n© চাট নগ্লের               মম. ow দশকের                    ৬\n¢ Tf aver রচিত, ঢা লা, নুন গে বন সত 6 ৭%৭\nক বত্বলিদ sd         = Fy                         ot\n*. বি তিক বন্দোপাধায়     Ep ep,                              &\n&\nAmie                      Ry\nবাংল সহ PE PCC —— eens 2\nRAEI TEE, Frm tron, Prem বসুemo BE 1\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 376,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 14,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 22,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:54:05.900Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 265,
+  "text": "সে ৷ ॥\nwm\nবাা- এষ fi বিচ্ছেদ Fie, EES ag                   =\n1 বালা          wma\nopt লি             0 an +লা\n৭, for পথের A বিচ্ছেদ হল্যে- 1 STR সাদ: যে জষ          ৮৮\n0;  7% « TW                 TEA. AE\n4% + -               সম. স্মলস্‌ + না\n$ asta    rw দিল বৰ দন Ben দাস i rd                ঢা\n3.2408                           খ.জা+্চর্য\nগ. জবি+চার্য            RPE\n(Note: ~ ইং Taw 1)                                        ad\n| গদি পদটি কোন কোন জহার শব্দ মিশে                       .                        ~\n\"৮৮             দে chaiBRE a) se\nৰ   a Tone           ঘ সয়-সালেসংসার                 উত্তরণ\nধর [eT কোন; কোন বর্ণের               5                        ’\n6. F410                          LAYoe rsa er mb ওফ ৩৫২২\nLR              % xa\nTR cor enh                 oe\natmo            Ny =NC\n+       i           নম      এ    + 3                 টব্স্যপ\n১ সঠিক, প্রকৃতি tore cdf বির বল RRA i\nৰ                              AE\" 47\nof দোল +আন্য                   ( জল\n+           1                               ঘ, দোলনা+জ                             ছ্তর:ক\nTan 'বিচেছদ কি ছবে? WR ak খে om মং FR us 0\nboon +f                  . x : 3                      tw\nqe                               «\nOAT শের সন্ধি বিচ্ছেদ co i: tre লনPa\nM So!                x. Bey\n[Jes   +                  ছ্ব. উত+যোগ                      em\nHy   শঙ্ধেৰ সন্ধি- বিচ্ছেদ কোনরিঃ Yaeveiie vn SEERATRF\nxপা ৷ ep 4 et\n, পচ o               wwf\nRET     oy oiea  ;       =\nEb  চুদ কোনটি? fr তে গস দ্য* গা দন\n\"yr    =               owe - আর্ত\nYo                মস্কুখার+ত                   hod\nNake, ap ——————e LLL Dhwon\nLRT. এ চু Yer নন Fo 01                                  N\nTRY         ১১১১                oF\n1২,                      x                               Teme ৩\nBaroy             ১       ,             &\nEy  ফিযেছদ কি cay [rv vim মন দান গলদ ক F<            &\nMN                  4 pif                pa\n146                     u Efe                     &\nগস\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 340,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 55,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 55,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:08:34.756Z"
+}

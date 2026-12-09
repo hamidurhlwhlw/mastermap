@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 469,
+  "text": "লা                                           লা\n\"    ০০ ও    সু ০১০০০ ৩০ শ\nwww barn   | any\noc!--: .. : fd   EET\nনছ __ 15৩৮ _ EC   জাপা — —\nণ্‌না            এত                       (Sed         Tif        ——\n1 সেঃ       রো              সদয়     SRT\nfom em 5]      ECA\nসব _ _ | দুর.   সম্পদ    পদ স্বাদ 7\nসরুল      | নর Eo     চে রর\nসম্বল  _ লেস       raft    kad\nTaliid   23d                    ed\nসরক্রী     হকসলকটী                   তত       T\nof \"Jer   Ed       [A\n[সাধ          [তা চোর           ma               Swit; og\nmR wm         }               mies              ze\nEid      Ed             fs 103       wre\nEyTm mw     HET\nsam        Tor           fa        তাত\nhha      © gma             হল       Clas       _\nTE i £m গত\nEr _] ore          rsEE মা    —\nহাসি     বান,        সা দি  -\nwv      | i     —\nfi     ve.     -     -      --\nan      _          [ESR\nফু [অন্তরা |\nচু    তারাম!    তি বরে —\nস্বনামী    বলে ._.._   a\now EE -যন\nCr [বম EYRE\n(CHIE EAC\nfT PET rer aera\nলা ef vm im ve et WEN\nfbr এম           এ গন LS                                        oF\new ও wtf     « fm                          &\nA) শর            votes              La BE\nKd\n&\nকী\n",
+  "engineConfidence": 35,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 164,
+      "confidence": 35
+    },
+    {
+      "rotation": 90,
+      "bnChars": 34,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 14,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:43:44.960Z"
+}

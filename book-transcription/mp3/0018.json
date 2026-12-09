@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 18,
+  "text": "wf\ny                                                               Rs\nসয় পাসফদের পৃষ্ঠাপোষডাষ এবটি তর\nকরে , এষ ww TER ঘুগও ফাTy        Ri\nলে\nVas Tn      মা\nms |= gro যর\nনট লো\nrw ma | DEL\nচপ আটা]        Syme\nef ইউসুর্ক ক্ষ যে —— fen       —\nদে er সন|\n| a pms\n=                id      mem —\nem        ক্ষন map| TASS 5            I\nawn offs\nLonge Mw SE ARE সমৃদ্ধ FRE THER RAT           i\norg YEA wm তাষে। অনুবাদ afer ক্ষ werden wo শা\nrors faze th\nSom, brew fe মাম Mee       Pali      দম ছা\nrare বিখ্যাত #3 TET পৰাল              ৬)         KK EE\nwe | FS eT             Pall plait ডে\nআমরণ FEE            =            By    X        *\nLE                 rv BY W¢\nBY             i\nN                                                                                               SATE FR fer\nTT, মোদল YT ; of 4a TFET reerTEA TM ATVATQ বচনা HTT\nFT STE) TE বান শুবর্তন IW লদস্যমযিক fifa areesm কাবদের ae\n-              —                                                  3\nWE WITHA বাজনৰা | OTF, TAT ¢ সরা RES এ uy (তান\nএ             <5 Fern 2 ২২সিক গ্রই 'আইএ২--আববাধ\nICRA pr        fi on,er , কোরেশী -.Era\n-    FTE আবদুল FW rae, CA আলী\nSw           ITH MTR\n&\nBR\n&°\nরণ\n&\nকী\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 203,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 14,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 24,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:16:25.926Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 466,
+  "text": "wey ww ae,\nTe\n₹ 'এহিক' শের বিশ্রীত Rl ca\nক. wok                A\nhd              SA HE T——————\n| wm       oR _             কেলে্সরি      Tm          }\n| evra        TT             R=              me — =\nwm            ; চা          চেল\n[কৃত       uf [HG ak     আকড়ে কয  _-7\n(কৃত্রিম | ff              - Ei              খেলা]\nকল সেঃ Mle [ew --\nFES | Ser          p=           মে\n¥ Oram        কী  পে রামের\nTA       end          id tw /        “or\n[af (soe কহ বল           wer\n[FE            =        rr\na Er | br\nগান                 LC\nitn      Tz                     ern\nws               Er]          asi\nEES    —     বালম্বহ      নর ame1\nশৌরব           =           —         os                 Pr\nসাত     | were          ঘর __ _ এ+ .._\nCE |        মাটতি          14s\nচালু           pv                  TEC .           a. d\nEwes              চঞ্চল      আর নিন\nLA        ETA § চারত্তবান        SE _--।\nচন্য __ ০০০ ৫ HM Rewms ww\nawry            me                        —       ET RE\nভন | তা          wm o_o\nLi]        bid                    Twat           তল __ শী\nw_ Ws Ew এ\nwT        ফলবি              স্বাদ __ CT\nwry mew wm TS\nwe | Tr               wage\n",
+  "engineConfidence": 35,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 145,
+      "confidence": 35
+    },
+    {
+      "rotation": 90,
+      "bnChars": 22,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 13,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:43:26.212Z"
+}

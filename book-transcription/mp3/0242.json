@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 242,
+  "text": "বারও\n\nক বালে এব মাধ চে rrsbeiy   ren\nক wien                fm     -\nald ANS\n২০০০০০২১০১১ ০১                     nd\n\n9 | TA arm ee যুদবিষর Faas len কোমণ জব ও\nwy, uw own, OC Nod UTR SEHR Nonecs wh কল ধয়, gn\nAOR জার Jr Be dR ee py 21 AFR TR wa,\nwrt আমায় জৌলক কন্কেন্দেছেকে শদ্বাএ€ REN WY করা ড়:\n\n3 wats            ২ owns\n\nও Wl ৷ থে নকল দর্ণন SEER WTR wl don cof যেতে ave\nty (EC WA প্রয় না ATS WE স্দেছন vowel sound)\n\nom ww UE Barf,\n\n* wwe ৷ মে দক WE BRIT ATR PTR 30 Se TRY (RE Tefen\nCre A (EY (WEA 4 AN TR Fea wie পালে, SRE বল্য হয় THR\n(Consonant sound) দেহ. #3 &_w «Earth\n\nরা HM জানি Brow hate ¥ হয of (leaer)\n© went 1 Sef vr od ive সাংক্েভিক Race en জয় we             .\n+ Surv! | করুণক্া« (ww evs arate Fe কলা ₹র awa |\n\n.                জেনে ww wm\n\nfT ডে wha Bas yu বিষ \"কেনে caf     a সো re তাকে eps wa «\n\n/ en wes এ জাতী কন মায় rer\n\nমা  লক] eee nn piri\n\nFifey প্রতিযোগিণ রুক্ষ পরীক্ষার err          ।॥\n$ Sr rr হযে (ere So 5 ov বট ও দাও পাশ\ntn কার জা fon                     .\nমী                 lg\nদার পৃতৃত্বমে একক কে Te nd\nLE]\nত্র             ad                 ডা\nমদ কক                     N\nক   না ER Dre বানি ক ধানিসেধকে বশে- wm 04 কর্তা an WA       oF\n~              wt                    Pa\na on             . pu\nSo\nওলী\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 295,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 21,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 28,
+      "confidence": 46
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:03:54.202Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 221,
+  "text": "৭\nLCi দফা সাহা\nএ পট                         i    3\n৮   র্‌     y    ১২৭ LE                     তা\nhs সাশে 6930 hh  J erga                             ;\nLey MOR ATHAT Pp এ                    (এ|\n+ ২০\nBR\nron aren মংলা সাহিত্যে অবদান                         ৬\non কার               - _  _. +গানিৃত্\nesতত gi অ মার NR                                 _——\n-      বিভিন্ন প্রতিথোগিতাসূলক “Rw gemma\n4 আহমদ En কোন ary FRET? TT IE ED ব9 off\nক Maw ও একটি “রবী wu দক্ষিণগ্যানের দিন\n৭ I আমার গুরু                ম. রেখাচিত্র                               Pe\n4 'পাপি আমার ER পা FRR ITA 0 গলে) ৯১\n3 FU আহমদ               o আলাউদ্দীন হার ew\nq আব্দুশ শ'কুব                NAT TT                   [1\n+ Fre কোনটি সঠিক তা চিহ্নিত করুন। সা OR eo Te ey\nক্ক,ন্ল্দত লরকে -মুহ্‌দ্মদ জাঘ্ষর ইকবাল      ব₹. আরেক ডাত্মুন-সেলিন দোলেন\nগ. TT FZ তশুবু- অইয়দ ছফা ঘ. কৰি- মানিক বন্দোপাধ্যায় SH\n₹ নিচের afd সঠিক; তা fof করুল « [opm TH লাকি oho)\nক. fers নরাকে- মুহম্মদ Sd IAM     ¥ WTF WEA - GE হোসেন\nTl জায়ায় a. ভাহসদ ছকফাছঘ. কাষি- মানিক বান্দ্যাপাধায় be\n+ পচে at সঠিকঃ fo So বিচে pe oc\n₹.সংশগ্তক- জহির aren        খ. সত্যের WE বদমাস- সেলিনা (OTR\nশ. পল বৃততান্ক- আহমদ ছফা      ©. a5 নদী or. fen wor bY\nh —  এচ ০০ STH সরল —         Fs 3 J | [LL -\nRin   Sle] WTR (TA        নেক TE\nNOR | pleat cop   সংলগতক_ - হতে\nকা\nBR\n&°\n5°\n&\nকী\n",
+  "engineConfidence": 44,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 453,
+      "confidence": 44
+    },
+    {
+      "rotation": 90,
+      "bnChars": 8,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 24,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:59:39.232Z"
+}

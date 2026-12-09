@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 58,
+  "text": "w Aes\nরে লাম\nMr         ee ——                                                                      —\na                                       ——\nim Rs gn অকারনে বড ATE: ¢ Arg |\nEa Bl Ess                  « ATED\n» ART                             * TETTEE (£0)\n+Rক্ষ তেমন ফল (প্রাসন) হত এ       RE\nLR md               ক ধরনের ।\nyy বর্ম বক FE A     .\nfers নো            * কনা                              রা Fre  দৌলা _\n_ ০ জান চিক লা । সমৃদ্ধ সাঙাহ পেন dad দিয়ে __\nToca রায়    [head\n(fe on, Mm)     |  so =a লটিক।\n)             ॥ Feng, 'টিহাদিক ACY ।\nক CATEfer নাজ ৷\n| + Pe? TO | TOR) Are নাটক\nগান A Fea me গড ও নে\"\nET ই  + লেমেসিস 1১৯৪৯ )ঃ ial     A সুযোগ গড\" ই এ\nhh১৯০৯        zi লোতের WER ছিখা-সংশয-পপেৰ চিত্র gah\nsre Sf | tei TR) খ FEET হাহাকারের\nনাযনটও ৷\nTTR 1১৯৪৭) * সম বালান     ₹ TIE (১৯৬২:\n+ বাদি ed চক                                    _\nied      oonwnaad eer\nছে মম (wer __ _       —\nfm &                AUT “TN\nTI om           confer        - —\nEL RE      CT\nEe যোসেন         mar CT |\nTERE | home amet\nLEASE BL SER\nTom  $I বৃদ্ধ এখনও Amro safoac ।\na তেন |\n[he              + কিঙিত wer ( £1\n$ moe: HS AE ' মুল Aon রচায়তা অলক ।__.\nFrame আনু যাক Ts fei —— — সেতার\nSone fy —— ৩০২ —— এত তা\nwr swig —— ——    a\nfm TT বলবেন —— — — —             a\n(৮৮৮৭      + TO. Tor Fraime oe ——     তা পো ৩\n-                    StF es সংক্ট wim RTE Lo\n&\n&\n&\n&\n&\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 276,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 31,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 16,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:22:43.139Z"
+}

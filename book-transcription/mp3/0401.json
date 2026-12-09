@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 401,
+  "text": "দাLE — TL TT\nচেhe ARTE AAA   রা! TH\nFe sla BEE OY                                mlem  _  _] _\nআনতে TELAle                      | Im\nrT প্রধান                           id                  ঁ\nদো        IE ____ __\nBr RE          (একা\n-        পেজ রে\n\nanid ফল vie    _ | —    Rha]\noffi TF Acs Ma          ~     _ [wm\nঘন চন্য EE ৩৮      ১ | —\nmT iv 4                    form\nTET                  Cai     _       _.\nFr sn ১      “Tq, ST\nসক বাড ee Te ai       ভযামকা | এত এ\nরত Laue     7 ৩2 _ CT)\na anim        রা _[ছষগহ রেল\n\nia.                               | সাব               -    -\nVT wl,                  বল গগ., ০০০০\nRe   ER [হত\nআট বিশেষ খানি সং          ঘা পা শা ঁ\nসা, দের       ত্য     aff\nTgATR —\nরবের              ছে EE\nলেক!               \" (৭ঠার      গল্প\n\nযা      ae\nলো লাকা]         A ভা,    i.\nবল-   ময়রি মামা\nলোকে]              এ. |চা শে TTT মা\nWi dam বয় বড ল     ডা / 5\no&\n৫৪\n",
+  "engineConfidence": 32,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 165,
+      "confidence": 32
+    },
+    {
+      "rotation": 90,
+      "bnChars": 44,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 7,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:38:03.123Z"
+}

@@ -1,0 +1,16 @@
+{
+  "totalPages": 963,
+  "queuedThisRun": 900,
+  "completedThisRun": 900,
+  "failedThisRun": 0,
+  "remainingThisRun": 0,
+  "reprocessedOrientationPages": 317,
+  "pagesWithOcr": 963,
+  "pagesWithOcrByBook": {
+    "shekor": 420,
+    "mp3": 543
+  },
+  "running": false,
+  "verification": "OCR FIRST PASS ONLY — NOT HUMAN VERIFIED",
+  "updatedAt": "2026-12-09T13:49:17.388Z"
+}

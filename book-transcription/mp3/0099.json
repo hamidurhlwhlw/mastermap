@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 99,
+  "text": "ba\nMet     মাজারের wrw\na (EAT) ১৩১০         J Ali ——\n= A | ১২৩            Ee ———\nFE _         ও৯২৬ [Game ০০০\n” চে             _              ১৯২৭                   TOA নস আভল —\nপ্রতি                      —           pk PET\nদশ PT                    Wo ———\nEh         বণ পহর ললচতব —\nও |       So আম\nকর         শাক TT  aeons\nwim            ১৯৮২      ' আজান\nmE    ১৯৪২         মে          —\nসাপ্তাহিক বেগ            She _          RTE em\nTrem ১৮ __ | pn se\niid I bial\nwre)\nEe\n     :               .                 Se রহম\nTe FS সামাদ ও Powe TT বক\nET                               ছু\nফমিক্যেখথী ১০                              :\nক্ষ মোছাছণী . | ১৯১২         RTS Wr সা\n_মসিক cael _               ১৯২৭\nখুমক্ষেতু                  ১৯২২\nচপ                     ১৯২৫             ” Th Tw ইসলাম\n=           ১৪১ ]\nTS                              J\nFr                                        FT hil eT TE      .\nEgor]                                     or\n—— —                              7        AL\nEES js Ti TA\nকলম         ১৯২০৮           'ক্ষ্ীখর বত, পৈলজ্যাল gem\n৭ sage সিং rode pee\nran দীর্ঘদিন সম্পাদন কেন\nrae wm ww দি\nI                                             সার্টের TR em বে\nPE   -             EL ——\nST (uf\nRp i a  cma\nবালা একা ই বিজ্ছাস «far (স্বাপ্থাসিক)\n&\nRS\noS\n&\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 245,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 12,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 17,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:31:45.675Z"
+}

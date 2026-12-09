@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 246,
+  "text": "মো আল              বাংলা\nga me Ss 0 BE TER রা rt\nmet                      J          TT, Yo য়ন\n+ oa uf          at inhi)  !     Hy\nগু afaefy              tama\n) পাশাপাশি দুটি স্বরানি একার হিসেবে ষ্চ্চায়িত হলে, তাকে কি বসে? py  Bony\nLL                                 had\n3 (che ral              ২ যোনির TE]\nraft                        © FIR\n& কেনে fo বরের fe ETE HR মৃষটি হয়? Er de Soe\nERTL ES                       LET\nPETS IN          uw 3ank                Pe.\n& কেন দুটি pee নয়া EETRELA                                 চা\nকর্ম                       ¥ 3, উট\n“32                খণ্ড,                      বি\n+ বাংলা Rts কাটি NR গাছে? RE ey              M\nweft                EA\n1a%                       AR                              tae\nক বাংলা Tee মোট fl দীর্ঘঘর আছে? (AE ER গর,\nvf                4 ৯টি\nপ.৬টি                        ঘ্‌ওটি                              1\n#                [SET\n1     yy শব্দটির ফিশ BETIR-Y 7 208 OTHER SES TI Gok\n৯. offzeq                   1, yfern\nগ. গ্রোতিলমা                  © প্রোবিখখা                          CLA]\n¢ rT ww প্রশিত ডচ্চারণ- ::0: যয সর te এ.\n3 WIT                 oA, OBA\n«, TETAS                    ছু. জ্বাজ্যবনায়োল                         hich\n১০ ১১০১১১১১৬৬৬৬১৬৬১৬৩ ১৬৩ ২৩৩৬৩০৬০০৩১৩০০১১১১৬জজশত তত এজ তশংজততশারতপাতাত পা al\n» wes:\n* নিয়ে SET দ্যুন SOR Tam aE বিহাগ oR CT\n:\n৷   | ফ্টয বা Tan বণ     'ল্ ১ _.- |\nসের vues aint]\nEE EE CTL By\nচা              পম                  15২ §\n০            । ওঠা যত             TTanaws    ১\n* Tere fm -                                         S$\nN    -     -                                 এ     দি      ১\n* স্পর্শ নি ১ মে ব্যঙ্জনের ডাবল ঘসং৮তাডিও রাতাস মবব্িরিরে কোথাও না ar ১\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 392,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 53,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 43,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:04:49.528Z"
+}

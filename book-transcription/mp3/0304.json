@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 304,
+  "text": "৩১০\nই\ny ক্রিয়াপদ-- ania                 .\n% ARTE ACH TIT\n«+, FAC কখনো ACH 3 থাকাতে পারে\nof, জাসলে বিশেষণ (থেকে অভিন্ন\nসখ. oy অতীতকাল সোঝাতে TL বাবস্ৃত হয়                       omy\nল.কে কি বলে? ঢা নত oie mwa          a\n¢ ত্রিন্যাপদেন দৃল আআ       bi had     TONE Avs vgay\nfa যুল Bom কি? (te cw whe eaves mara as wrk jo\n.                   EL\nকিরিয়ার মূলকে বলে. সিান্গসেরা 'আধিদপ্তরের এবেশন আফসার -২০১৩]\nam                                 Tf\nগ্‌খাতৃ                                © TE                                          [r.\n₹ মংলা ব্যাকরণের নিয়মানুসারে কোন পদ ছাড়া বকা গঠন বরা AT না? (ream A hp\now of 350 বাকের ৭০১২                                                            ¥v\nক. বিশেঘ পদ                        সব. ক্রিয়া পদ\n+, frees পদ                    ঘ. সর্বনাম পদ                            উন\n₹$ কোন TOI মূলত এক! Fer 3 Zee বার্ন STE I 0 ২০১৪\nক সমধা' ও প্রযোজক KTP                         :\nখ.প্রযোজ্জঞ ধাতু ও THER LT              লা\nof, কর্যবাচোর খাত়ু ও সপৃদ্ধোগমূলক ঘাড়          লা                                   |\nঘ. মংযেগসূলক ধাতু ও সাথিত vg                                    amy\n¢ TW টনের অপরিছার্য Sor CTD 2 Aw AR Hes নানে গানে A a\nকক. Romy              সব. সর্বনাম\nfm             ©. অব্য                 Le\nIA AR থ বাক্যে 'নেই' কোন পদ দয় A,\nক fro                            ২. বিশেষণ                                     J—\nগা. 7%                          © Fm\n€₹ কোন Tw যে ত্রিয়াপদ we থাকে, তাকে কি ধরূনেৰ ক্রিয়াপদ বলে? RES\nwey\nbe di al              «, অর্€-সমাপিল ক্রিয়-                pe\nSwen ক্রয়            ছ. জর্ধ.অস্মালিকা ক্রিয়া      por\n.     fe ক্রিয়৷ দ্বারা oir বাক্যে কয় প্রকার কর্তা দেখা ঘায়? [মলia\nTl\nক. এক প্রকার                                                                                   ©\n.      hig iN                        3 phi                                oie}\n.     ত্যপিজ  TAG কোথায় বসে? যা wm ve wes FF SS\nEE সেনের ০ দা\n$ ক্লেনকষ্দে আদয়াপিকর দা ১ বাত ER দর\n",
+  "engineConfidence": 53,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 603,
+      "confidence": 53
+    },
+    {
+      "rotation": 90,
+      "bnChars": 49,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 24,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:15:46.905Z"
+}

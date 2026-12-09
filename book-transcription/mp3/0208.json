@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 208,
+  "text": "3                      8\nTg\n$+ মুনীর চৌধুবী ঢাকা afm ATR Fos sof Fran\npoe HTT it TE FT SE TR মন সর Km pg যদ\nF Te Tm                 EAL]                                    LI\nv. TEETER SAE          wi, (FAITE\n$ fee cow নার্টকটি মঞ্চায়ন FT ছ্য একটি FIM Rr ina ip 5h.\nকক. কারাগার                  4. কৰর                          sag\nগ. নীল্দপদ                         ঘ সিরালউদ্দৌলা                               :\nও wn নাটকটি wn SEG 2 UE LEWD 128, ৬৫    Ry\nক. Ae টনিনিশনে             TS শহীয় Rare\n7, ঢাকা HT ক।বগারে       ২. বমন্য বটয়ূলে\n$& মুনীর গৌধুরীর wT AE কেনটি-- FA দশ ও re বিচার ay      চা\nFR              চি\nগ. TTF পানর              TT রমণী che              বি\n+* ১৯২৬ সালে TTT THE TE বলেন                                all\n«yom FIGHTS কিশোর কমি' কলা wT                                               :\n+ ১৯৪৭ লালে AW ২০ বব ৯ TH ATH AWT অকাল TZ) হয ।                       i\nA ——— বাংলা সাহিত্যে অবদান __\n* ছাড়পত্র : SFY ও বৈষম্যের প্রতিগ্দ তর lac Ow বন্ধু ।     :\n* ঘুম নেই                                * én\nও ররভাল                                                a\na            + ঘাড়পর (ve)\n!                 ৭ WHT বছর বলে [ছাপ] - মাএবৃত্ত ছন্দে রচিত\n৭ বালার                                     ক তায\nরে        + ইদ্যোগ                                + এক যে ছিল _ __-__--\nসফেলন         ewe                  !\nবিভিন্ন প্রতিযোগিত্যমূল্ক oraz read\n® BT Corn সালে gy করেন! বন্দ ৫ wee সাল TP\nLITE                        saad                                   .\nগ ১২৪৭                 % 32e8                    et\n®VE IR ফার লেখা? on ie er Sim ERReh            .\nTR A ened: Bom Sd fn ov ফন Ft NT ও                               Kd\n> fad hid)                 * FETT VE                       wt\nuid             © TFG ঠা                B\nd     Tw TON feats নিয়ের কোম ছন্দে রচিত? im rN ঢা\niy                                ¥ ভক্ষব্য                           &\nগ. fey gg,                          id                টা\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 417,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 32
+    },
+    {
+      "rotation": 270,
+      "bnChars": 19,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:57:01.850Z"
+}

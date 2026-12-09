@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 24,
+  "text": "mn সাহিত্য\nনারে রা না\nNRA চাড় 1১৯\nদা\nক ovina dE ST habbo\nক. চর্চপদ                            সম met                                  আলাটা\nEl hii    বদন; লালচেod পালন গলা PEawe    ক\nSma (Awm\nSug               ow a                      উত্তর: ঘ\no, Fo               নীল!     a লাক ল্য TTL QC TAT wz CWS}\nwin XS ৩৪CURE      ¢          |\n[J খতন জান দল জেল BITE cht\nht    hes     —\nএ fre gem           -                     ;\npr— আকিদয       wy de বাদ ঘি Soa TER\n+ ChE a    *       =r    pb J FRONTAL\nJ a Eo TU lh    A\nআট এ NER PP দন বিনা 5\nক্ষ wats শাক              hehiajtd৮৭                      ভগ\nধাম wily            ও. TSI WI                        :\n.    ৯০১ ATE শু {PT ও পাসপোর্ট Wma Fer পরিচালক:\nwok                     ee\nকবজ 7             ন্‌\nhy —                    —              Lo\nA তা   x 3p                        Ried\nক   fewer pe    w গসখথালে কাস Wf 12 0LJ\n»arched GRR.     ~~ T                  .\nপে বা ৷        ৭,\n  / «mm                ফচ wln                     mA\n& TORT বগম কৰি মের, ঠা রকমে OR a        রা\nক ws          দ্ব বিনযাপতি..--                    1\name ১                     [x\n$m পদাবলী Pr Fuerst HA TR 298 5 Ry 57.\nF ATR wR Bove Them wT রচিত দেবু দল TE\nপ. win 2 wll fy\n9. AI ৰ Prd খের ০? Sor fom সৃষ্টি                         TY\n+     ree প্রথম অথ কে? Tt TA, Tew ret fe 5 কে? Ae\nক Shon            a Temes\nগ. ডা            uw                    3\nক বোন SET Eee © fl                              Fw\nক, (03 পালকলী MTree ঝংলার ওক sens fed.\nক. তৈক্চত ma) Pre TE (Fox খাম”       pA\n৭ বচ্চন ART পাপে রচিত IT ev Bd Fw\nছ জল vert যব SYS {hep fin nv aco ma: x\n&\nNH\nRK\n&\nIS\n২০.\n&\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 285,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 27,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 18,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:17:22.527Z"
+}

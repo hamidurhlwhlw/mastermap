@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 227,
+  "text": "হক ২২ ১ ১৯০১০ ২ কতা সেখ               —_——\n‘ pglt ১৮ ২১৯৬৯ | STAT, Te            —— =\n৷             |\n<P Fre                :         Ad\nবিলি ABT. দশন ও TEES BIA ক্ষেনে মুক্তবৃদ্ধি        1৯.\nআমিও £aa Fi’ Tg (TOG WHE             A     -\nwan                   * EATER ॥ Sener\nও নত যার্ককদ।     কথা\nলারা: TR\neo ০, পনর\nme ——r—\nBT        7 ia\nid  Fi oe | ৫৭ মহ বয়সী )                    লে\nEa                             =\n; on fat Aa fem  ভাছাযিদ , সয়ালোচও FN     kK   17\n১০ পিএইচডি | mm )                    .\n: ৯৯৯ কাজু: সন বেন নাদের SVR যাবে,\nCE of চিত ain একাডেরী পুরচ্াব (১৯৮৯) . একুশে পদর (২০১২)\nEm ca                                      :                 iy\n* Waa:     3        .\n'মোলি Fern | স্মৃতি আন্লাদ | অনন্যা আজাদ\n_—— rrr\nFiction)          » win EZ ANE andl\n» পার সাব Glee সাদ বাদ (২০০৪)\n» wats লেঙ্গে পড়ে ১১২১৫:\n+ Top চিস্বে ভার opr ১২৯০)\n| * FE Zam)\n.                          + wage, ক্র সম্পর্কিত FE (১৯৮৭|\n, o FEAR ১৯১৮১\n|» ofa eT ASS wus\nবম                            | * নিজের সাঙ্গ “ree Loh২০০০৫\nরা               + mh ফাসি করে ফট Ee       R\n&\nSS\n&°\n5°\n&\n&\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 284,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 36,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:00:50.265Z"
+}

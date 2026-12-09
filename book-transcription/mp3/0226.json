@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 226,
+  "text": "ররর জালা না\n[০                 লা       বা\nচারে লা মম ও\nন্ল   ঢেলে কা anne ae\nCoxe Tas. edb lak বছর দিত উপজেলা ates,\n+ সমাঘ, Rep, we vlog                      Rp;\n১ পেশা whez পরিসালত &\n+ FIRE. SWAG 3300\n«mum TWA AE                   Lo           A\nfh হয়ল' কাল Belli উৎসবে TER তাও হয TTA res সব.\nTOF; fom          _ _._ ৮0061610101”\npio                      CT WET (200d), FEAR dag _ _”|\nRSE]                          x TTS TF IEEE deed), AER\ni                   নর              কথা, ৯৯), ইল SEU TE SUR [১৯৯৮৪।\n. স্ব্বীনত্ মুদ্ধে Awe ari        সুতির কথ.                 77\n' আ্ম্গণের অডিতা\n বাংলগেশের wl নিদের         Tos আদ উন ১৯৯৭\nSafi         —\ni I Ege ইত২ (১৯৯১)              7\n7. মা       তার!\n'তথ্চিছি              আদম RE (ava __\nTr প্র এক সিলেটি পরিবাবের meh         রা\n| গড়ের মাধ্যমে APY প্রতি\n. ভাযলাব্যলার Afar\nবিস্রিন্ন aformftronrs পরীক্ষার sree\nক মাটির qv চলচ্চিত্রের নির্মাত্তা বে + joven বিসিএস\n₹. apna বির           ₹. হুময়ন সাহেদ\nof, তারেক যাহ্দ                ©. শেক rT =                        Lo\n&\n&\nলট\n&\nকী\n",
+  "engineConfidence": 37,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 305,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 18,
+      "confidence": 48
+    },
+    {
+      "rotation": 270,
+      "bnChars": 2,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:00:36.556Z"
+}

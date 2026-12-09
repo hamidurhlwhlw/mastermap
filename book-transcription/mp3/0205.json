@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 205,
+  "text": "|\nEt —            সাহিত্য\n=        30 Afi\nwww. bdniyox\nKagsom,\nore BEY হলো- টে    হবে den\n|  f   vet ez করুণ চিত        1, নারীর বন্দীদশার a চিত্র\n“a ods? নিখুত চিত        ম. ধর্মীয় FE Fs চিত্র           0\n|        পর চাল্যাসের উপক্ঠব্য Forres] নি মাগার মনা An v= দলা মগ\n৷                           Ff. fern                                              fad\nIY mE সমাকের             খ চাষী জীবনের বরুণ চিত্র\n:      « 5 ST মানুষের দুঃখের জীবন        ঘ TES HATED Nem Fw\n| আযান For নিমের CYT 6 গল ar sed Kv খাস WF TREur\nFLT rN\n7. 3%                          *. ary\nLE)                                                                                                                    mF\n.          _                    3s\n[1   টস ₹পন্যামটির TET. 7 Trees, Tet, জামা সস py নিন লা RAR ফল\n০৮০৭০      , plওয়ালীউল্াহ\n!                 ।                x. ffs কুষণ ae nem                 fr\n+    Re as don জোগাতে S55 STE বয়ন হক 210% হয মম ছপলে\nরর       i     9%\nLAT eg                          চর\nই\n)             1770 53-17511                               21\nN or oo ক্রেন। (রতন বিদুবিদার ৩৫ WEE গাযন্যাপে ৫ AEE of ০১\nnow                    দল. সৈয়দ arte\nLIE py =      Stor wr   » WEAR                              LA\nwl— a           'বস্যা” কোন শেণীর উপনাসঃ es ০৫ বহন fee\n* সামাজিক       এ!\nn                          বব. ensure\nME\nসেন্ট ঠকা)য়তঃ fey     টা                wr\nTUT (নাটক )                    -\nA] Jr             Fe নদী HIE A)\nhe)Os স্ব                ©. Ta afima ঘট (উপন্যাস)        hah\nক চাদের               TERS এর রত এ নয়! I IO SFI OR\n+   Fad                           স্ব. তাদো নদী ক।দো                      pa\ni WT PAR রচিত স্পন্যাস কোনটি Ni te; om মনা। Ls\nVi rm\nLey\n২ “irom   'য়ালীডল্লাহুর বচন৷ নন লও ( ঘরা্ণ কাথলে গন বদন!                      &\nলে নর pu              «wr দূর্যেব A                wort       ও\nw, টদের wat                      &\npe\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 429,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 32,
+      "confidence": 45
+    },
+    {
+      "rotation": 270,
+      "bnChars": 42,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:56:19.260Z"
+}

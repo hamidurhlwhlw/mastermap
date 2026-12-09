@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 143,
+  "text": "লা                                                                      —_—\nকোন নাটকের রচয়িতা দীন্যদ্ধু মিরর? ei me wi                 .\n¢ ae                   Car \"দ্য গন বাদ;\nকয়ে গালা বুড়ো      www. ছা সত 077\nগানটি দীনবন্ধু মিত্রের রচনা? ২১5 দি                                   সনম\n₹$ ক. কর্মলে কামিনী            «ET\nfor Faw                   LCE\npad মিত্রের প্রহসন (STE? (২৮৩৪ বিদিএম|                                   টক\n++ ym শালিকেন গাড়ে রে খ. নিয়ে পাগলা ye\nন্‌ (fad se             FY wR                   =\nfre নাটক ফোনটি ? TTP BAAN জন নমচটেৰ ঝুম wer gem ফল রব\n+     kl fier Finaces ওদীনে 36% হালা at; ৫!\n% TAR                                    ২. NEAR একাদশী\nগ. নুরজাহান                     ছঘ. TAT                         fre\nTn ct y—— পিপ্রিপচন্দ্র সেন (=)                ——\nwal Wn +E 5 a eRe aren              —\n॥ সন TTA Ge ime Aad ed\n+ ১৯১০ IIT Ara গেমে                               bh 4\nবাংলা সামিতো Fmd                   নু\nTRA, | Fim TT AY বঙ্গানুবাদ করেন৷ [১৮৮১-১৮৮৬ $3)\n'              * TUMTFE] £ TRF SET NTH ফরিদুদ্দিন SHAT SHRP\nTf ছনলছলে রচিত ' ৯৬ জল ওলী IER HR IEA এতে\n॥                  TES এ ২০৮০৪ + বাংলা FRYE সূক্ষী-দরাযশদের WE কানন সংকার ভ্রম\nলে          ht}                                                      —\nWher | «wmv                                                J\n$Y পৰি কোরজআনেব প্রথম বাংলা A FAR i GF\nক. গোলাম ফেনা              দ\" FEY IE                 —_\nA. ডাই পিরীশচন্দ্র সেন             ঘ.দূলীকিত্যার স্টাণাখ্যায                pi\n* Crp ক্ষোরান শরীফ-এর অনুবাদক ifs oF জোন ধর্ম দর jo\nFTA কমিশন afer eine ade 6 বারি ত SHEE oi OH ATH\nক. Tepe                       FRE              Tan        কর\n1. 3m বর্ম                      waned               TA ABE\n$ তান্দকেরাতুল আওলিয়া অবলঘনে pr কে রো কেশ ১১         কী\nFEA mre ভাসেন    চা\nক, যুসী আব্দুল লতিফ           স্ব. কাজী RAS         [\nগ. Biff মেন               খ. শেখ ম্াদুল iu    &\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 533,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 33,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 39,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:41:58.606Z"
+}

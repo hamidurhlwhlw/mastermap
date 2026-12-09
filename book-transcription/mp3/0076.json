@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 76,
+  "text": "MP3                                                  vy                          fy\n:  কায়ঝোবাদের 'মথযপ্পান এট নল ধের লা রি* হেডজন 1০৭)\n+. tT            « #f=ma\nana                         আখ উপন্যাস                                  SAR]\n4 স্যকাব্য কোনটি? a or wep Be FES TEABH otf অক ও py,\nTHERE (arn\nERLE            [Aan সিদু\nA, মনন AN            খ fed ase             |  bmw\n৬ TETRA জবি ak Jaren বলছে RRR SFR\nক TEAM                     a -                                   .\nn, MUP TPH                আস. কৰি অশিদাল                               LER\noe afi fA বিশেষ উল্লেখযোগা- জিব সংগম bow অচিন oe\nক. (nel বক                  + হামিদ আলী\nগ. কায়কোবাদ                +m ones বসু                           San. n\nক Toros, ORR, এই ATE ঝরি TASGT Th TI গ!\nক, (Quy XW           A এবীন্চস্দ্র লেন\n৭. মধুনৃদন দর                   CTE TRAN আগ কোরেশী              IR\n\\    TT IE গন? /বন/ eR Fa\nক. C55 ব্যন্গাপাযায়           RATER FTE\n/         o Ta সন             ছু WEA                      wo: x\nTaine aA         '                              EY ডর -“  চল\na]               + pei ঝুলি                  * IE\n« dE কুলি             ক দাদামহ।ত এত তলে\nএ সবল গাঙে এপ কথা ATE Hie পেতে\n+ TP ককের উপকথা\n(a |e freee                 * একই ATA\n[রাকলেযর নব Jew |\nসুনোদেন | সিন\n সা\n৬ জন                             o wi\n| সরদার ow 8]\n raf লিপ\nARP শাস্তের মুসলেহউদ্দিন | * শিলিদ্ধশহর                       oe            =\n+ নারিব্দালেল                 + ai     S$\nছাম্মন WR বক            + GH ও একটি করবী TE ২ শকুন       <\neA চন্দ                                                                              &\nSl            FA.\nকী\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 356,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 41,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 12,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:26:16.633Z"
+}

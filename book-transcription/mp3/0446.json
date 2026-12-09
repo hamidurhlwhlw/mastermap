@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 446,
+  "text": "Py sea\nTm,\n       - পন্দের সমার্থক শব্দ CTA GE ved dh pe wi Mg\n*, fy              vy\nগ. ববি\ndB শব্দের অর্থ কি? nT aI Rl                          ৮৮\nফু সমুদ্র               x. Fw\nপ. উত্তরীয়             TE\n$ অনিল শখের অর্থ কি? pe te শিপ.            ws\nক. বাতাস                               A.W নীল লয়\na2. কোকিল       .       খ. FT নাম                 মে\n$ “মরু শব্দের সমাথক শব্দ- RAPEyas                            '\nক. পরনে                         স্ব. TTA\nগণ, মাটি                             ©, মক্সদ্যান                               1\nক রুত শাদেয অর্থ ফী? Pree 9 ek frei the |\nক.বায়ু                              খ. TF স্থান\nwn. WA -                'ঘ. TFN                      223\n| 4    afer শব্দের অর্থ. Fire Recd\nক. পালি                        far\na বায়ু                           Cowes                                         LL 3\n§ EE ww সমার্থক শৃ্দ- OFA WE wend\nকু. AE,               ৭. সম্নীৰণ\nপ্লান                            nas                                  a\n৬ er পিচের ce eR প্রতিশব্দ? [অর পন্লতলজ যে\nক. কিরণ               শখ. দিবস\n« =f                                 9 wR .                                  bo\n++ বীডিয়োগ এর সমাথক vv বেটি? pir পীর\nx. aH                        We\nof, লালমা              NTH                  w=\n৬ কোনটি সমর্থেফ শব্দ নয? Rees Sete\nDied                               4, \"=\nby «fF                খ. অনল                   =\nrea” লাচ্ছের অর্থ aif                                      নি\n৬ অধর অর্থ ফি PETITE LL Ls\nনা                              ৰস নদী                                        Fon\n«                                        ANd\nক   বস pte শব্দ নির্ণয় | 0 SER Rea           BR\nকু wows                  A. fen                        spe\nস ae                    9. কোনোটি নয়              &\n&\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 350,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 43,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 48,
+      "confidence": 42
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:41:56.840Z"
+}

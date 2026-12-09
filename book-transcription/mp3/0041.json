@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 41,
+  "text": "wep\" memy\n[পা BETH রো তর Tai          -\ni ছে সম\nটে]    পে\n|                          Ding            4 fermen (১৮৩৮)\n?                         © TANGER (sve) * po) (১৬১৭)\n|                             * TATA (১৮০৮)\n| ae OTT ৫ TERE JRF রাজো sem               —\nEE id          তোল TE        —— —\nCl ——\nমার ৮\nJ গালা লা                + fom\n§ ছি ffm Es Srey বাংল। Gann লিয়ে প্রবর্তক কচ (০০১৮৮  *\nrere srr গা]\nor woh রচিত ww fre এই ow !    No     Fa\nBam মেদ iui AT FELLA SR হোস Aw oh A\nPT Lh be TR —       -        {\nCF 20 নচিত Sem AAT |        —_    ant   {\nar owl রচিত বঙ্গাস্থারে fy ae মৌলিক ERE. এ. %\n$I Tm বহু রচিত 'রাজা defn vr ।                    টা\ntbe 102121 seman sememeemmee ere semen mb er\naf                                PN                   —\nET fase কোগ = oars বিপদ Swe রয়েছে? 0 0 op:\naes ae            Toni TERT 20\nপল diaz fren        xyes হতেই           FL\nক কোর্ট OS কলেজে সাথে fe কোন WHO দায় জড়িত! er oe wr\nTFA Th ae\n» TR পাঠ:              « gray am\n.     T. TE fees            wad                      Ew প\nERE CHG AM কলের ofA হচ 77 Form NE wl Fs SAF জজ\nHI Ag, ch কলমে 56 3 বকা ' on MARR (Ske\nছল,\nPt টথলিয়াম কলেজ কোন সালে SUH Ee পল নক গা 40 ew পক up\n594 Barer om সন বদির yt; মদ ae o নল কনা Bg দরদী ৭০৬\n₹.১৮১৮ সাত            স্‌ ১৯২৬ TE               ডগ\"\nগা. ১৮০০ দলে                  u yrs সী                          ci\nOM নানি rar Serpe বচনা acer iT a লি va ল\nnL er <q i aT SLT তাল ৭০”\nক₹ বালে চিংয়ালয               omy তানি! FAL                 fre\nTE ven                  a mis Pans গানে RR                      S\n$s\n&°\no&\n&\n&\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 299,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 13,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 24,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:19:54.769Z"
+}

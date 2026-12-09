@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 44,
+  "text": "শা fiver\nMBS lg\nWT | Fal THE ও BA       -\nজা ক্ষত                         | +সাহিজ wR\natid  _ _ ._ __\nRD পা\nTn | ¢ RA পথে: OR          * a fw\n| + চৌচির                    + এদীশ ও পতস্গ\nTR সংস্কৃতির aw, সাহিত্য সি রীনন' “সাহিতা ও সঙ্কেত mer, mam py\niy nse ভাঙা সেতু , Tew hod fr per সংকট\" . 'সাংক্কৃতিক\nTro | যাবা সংস্কৃতি Squier        Fn\nTec MER REE SR © ww ty\nrN uve R& 7 WP Im\nদাহিজ্ম ও সংস্কৃতি লখল। : আবুল ঢৃক্জল\nmE matin: eR gue                  :\nrE Yar          TNE ox\nmE wn                  1 MATH যোশেন Sl\nRFT ঠাই BAT: শওকত gym\nসংস্কৃতির Bin hg      4 AEF TUR হলিয়েস\nTT Wn         Wg সান্ার\n-              pn  তত তেল ০১১০১০১০০০০\nTP সামি সমাজ ost কোন Brey [res\nক. ১৯৬৬                      ১৯১১\n৭. ১১৬৪                       Ty                                        §\n++ LE সমঙ্গ' থর দুখপত ছিল hoc ent do,  .            Sov. ®\nual                        As]\nনি      গা. ল্দশন                     v                                         কত্তর:ৰ\nভান ove Frere,                       ea                                            র:\nTw fmm re ৩PE এই গাড়িটি কোন\n> সংস্থার                         Te         OR FoR ক্র\nগ. সমতাল                       - cere\nGL co PL                                   pa\nFF wi ge bali Jee   NETH, আলম নল ng prey\n+ (ITY ব৫কও Bo.3 ry wf\nCe arm বাTU ip        held\n॥     ©. কাজী Tarren হক, যোযাক্দ yan Ry\nTH লেক্ষকক বিসানে বিশেষ LTtage                                 উল, ক              PS\nক. Spry BH dey                 RLTS        ,                         oF\nT      andl           Te           ibid TY                         &\n৭ কার্ট an gg            or Tn shir                               IN\n. কায়কেনাদ                       RK\nই্তর! পূ\nর্যা\n&\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 341,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 18,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:20:18.240Z"
+}

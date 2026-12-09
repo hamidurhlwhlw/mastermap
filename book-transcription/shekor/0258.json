@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 258,
+  "text": "WE তাই বে দা\n=n IDPS, “rg bs |\n-  ‘»       : ৬                 রড,\nLr}     ‘      _ OO\nv                হা                দিম.\nPte ®                       -* ৮\n»      নি                yt        xo) be    ৬\n[সা]\n£\nHTT বাংলা                                                                                    5]\not         a ea Sot Fl হে ity wo                                                                                 2\nক sr FE oe. 4 (হি ইুইন্ট) ১৭০১৮)\nR cB   < of ভাছার লিপির                                                          চু\nRe Ra e     \"te ra লিপির                                                                                =\nit                    Say                                                                2\noq RET তমপা কোনটি? (দিবিঘা ইউনিট) ১+১৮]                                                                             চু\no wRfoal     ow                                                                     I<\nবশ           «om                a,                                                         গা\netn ee TE wh পিপি Feet WR Tem oy,\n৪              ডি ইউনিট) ১৭:১৮!\nak   এওটি\n: hed               sf                     LH\nচেল IBE)ses\n¢ -         «of\npp               «. off?          |         wy\nw= of FT TOR a টপাসকমেধ একটি ধর্মঘত্ব হলো 'আবেবা হয\nPid\n৬ ঘালোদেশ সরকার TEE প্রান আইন' পাপ FAST (CTE) ১৫০,\nক RTH         «© ১৯৭৫ সালে\n«wd =          add সালে                 [1 #4\nI       re corer HERE ORwR বিষানকে acy জাকেরকরায় Sera\nev Ew ma STL ১১৮৭ । 40 ১৯৮৭ FOE 3 WAT\noO EVR অন্তনিহিতে শৃঙ্খলা হলো. [ভি ক ইউনিট) 38-32!\nক. চলিত ভাষা!      « ধ্যনি, পণ, যাকা, অর্থ, বাজনা\n*. AT         x, প্রমিত উচ্চারণ                উজ:\n৮. weet দেকে A একটি ভাষা AT, TH ভাষা কোনটা! fT\n135) ১২৩৬\nক. দমিয়ে\nPu          .ইনিয়া\n. we      © ze          —\n৷ XY 9 ¥                                      py\nসত ve রপের মা re গবেষণা করেন কো OF চল\nক. ইইল্য়াম কেরি\n«TW TH\no Ses                তামযোহন রাঘ\n০০০০০০০২১১০            ঢল\n৯১টি              রা বিবি (₹ ইউনিট) ১১-১২/\n0%           ad\nw sf               ঢল\n",
+  "engineConfidence": 44,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 45,
+      "confidence": 35
+    },
+    {
+      "rotation": 90,
+      "bnChars": 201,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 397,
+      "confidence": 44
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:59:16.874Z"
+}

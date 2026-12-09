@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 112,
+  "text": "বাংলা\nবারা. ——— Ty\nors ei আমি সুন্দর তুলে bdniyog.com                            |\nজজ             আসে আমি যচিবারে চাই 1------- তাতxfs ও কোমল, রবীন্দ্রনাথ [পে\nআবে আরবে ofA শায় অসীম EA uw fey ASA,\nera fare Sift aver দিতে চাই ৷       FAG dng\nআ খরমীর কোন এষ দীনতম rE ঘপি মনে গ্রয়সী আমায়,\nমে বালির বক্ষে কব TH Aww করি সুখাৰ ডাগর জারি লাগিয়া ।\nJ JL: =] TGR\nআ fary Fon মহল Af / চি কল্নাণকর /\namg তার ফরিয়াছে বাই TE আব লর।----*০--*”-_--- TT SHG ইলম\na মাঠে ef gr তর\nTg? মহানিশা #5 50%\nন্ধিশেছে লিশাচর খাসে মহাবিশ্বে,\nভাসে পাপে জলীর পাপী যত FT 1 coon তলা তত তত SIE TU ইস\nআছ তবুও মে না যৌবন বেগ, RA উল্লাসে rs ennaanone কল নকুল en\nwwf ome, আমি চেঙ্গিস\nজাম আপনে হৃদি তরি না কছোরে কুিশ । ----------------। TE bs]\na হে দাবিপর, তুমি ঘেরে wes মহান ।\nসি মোরে ছালিয়াছ St সম্মান\nকষ্ট মুকুট গোড়া। ----.-..-.-..---.------_-__দারিদ্রা, কান্টী নম্র ইসলঃ\na পাটি সাম্যের গাল\nমনের চেয়ে বড় 'হিডু নাই,                                                    .      :\nমে কিছু TIE -. ............ -... _..._ কালী wa PPO\nun গাছি ভাহদেব শাল\nবিশ্বের সাথে কীবগের পাখে TR TE HGR | .............. কাল্লী TEER POE\nw FOr ক্স তুই Aw মালিকা\nদিয়া ণেবু ভালে তোর ধেদনার দীকা। ......................... কাকী নজরুল ইলা\nআঁ থাকল শাক বৃদ্ধ ঘরে                                                              নং\nDA এরর ওগৎটাকে                                                  Rl\nকেমন DR খুবছে 'মানুষ                                                     লী\nPET ঘূর্ণিণাকে ৷ -. .....                         &\nPoe.          ডো ১৯১১৬ rf\n&\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 595,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 27
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:34:53.223Z"
+}

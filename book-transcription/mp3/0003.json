@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 3,
+  "text": "www.bearl |\nটা নী\nঢেকে                রা\nবলনা,   ০    _\ngil                                      ne\nav\nচা ১ও০- |\nAWE JY ১২০০ ১৫৫০ TK)          রানা\nTae Ir veal wil (১৫১- দিদি dy\nrw সহ                                           রা\nচে                                     -\nTT\nERT, os SY Sam\n=\nTH ALE); তে তক Senay,          —\nEG Saye Xo\nTAR Gaels\nNE BATS কলের          pa\nহি বলেও ও ইচংবেপ    মেরা\nTL (hrs গে কব মা\nঢাক টিম চেন সস                                  ১\nTEE a XT                     — ০০০৩\nraat TT        CT         -\nFaso TC\nBEE ELA ass ইঁ\nAR\noa\nতোমার প্রেরণা তুমি নিজেই\n&\nকী\n",
+  "engineConfidence": 33,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 117,
+      "confidence": 33
+    },
+    {
+      "rotation": 90,
+      "bnChars": 16,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 10,
+      "confidence": 45
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:12:49.898Z"
+}

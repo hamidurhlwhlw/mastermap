@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 192,
+  "text": "ay\nLR EL\n®     কোনটি জমীমচনযীনের কাবা ATT AA কাকের FRITS)\nক rer wo                [FR TER ঘাট\nশ TE der য়াঠ         ০ ধানক্ষেত                    চক\now ইদ্দীনের প্রথম প্রকাশিত FE নাম কি ? যায ফল ave iy ২ *\nEN ea                  1 সোজ্ঞন RR ঘাট                ha\nশপ TTR ELT WY           <.                          a\nক নিচের neh কৰি ATER রচলা TU I ek gy\nক খালক্ষেত            যয সুষমা\nETS                   * এব মুঠো\n3 (FREE                                             Pr\n*+ ভরি ক্ষগিচ্টইদ্দিলেক্ষ ETE Ge 5 fee শঙ Fre ১8!\n৩. ১৯০৩-১৯৭৬ B           র rire deta Bt\nগা )ত৯৯-১৯৭৯ ইং           ছ mde Sere ইং                 EY\n& oT atoll Ee করেন NT ৫ THREE GOT Dea ofa mga\nERC a                  ২. FE\nTTT                  +. sm mre                   wr\n¢ wir Sle aw প্রকাশিত কালাম কোনটি? 1২82 HR) এনা atm ¢ es\nTEV ety TA ! ANAT লে TT EE 2 a! RT wT TR ie)\n©. To                   ২. সোক্তল TTR পাট\n[8a ব্য মঠ          ANT                     Ea\nক ft জসিমতউদ্িন fie কাবা কোনটি? সত্যে oem SEE apr on SEEN\n2h EARL            ২ দায়ে ৫\nLEE              © arma                   wo\nCT কবিতার লেখফ কে? তেলে টা ঢায জা oy মির, চুল SA Tm\nTERT দর Ry\nELE\nEB কবিতার LTT ———— চাদ ছিলি TL\nET TR a9)\noT চৌধুরী                  v ig জেন                             .\nগ. পল RS            ছফা শু্মন                    we\n$ OR TRIER Swe de মদ € হক. di Str, ব্য. সণ\nTF rt erie atts ক mere MR STE APY ৭৭\n=  ~ TAR NE           2 য়ে দেশে WE এড                ot\n7৬৬৬                  এ. ঠাকুর বাতির WATT                »\nক জ্গীয্ষড়ক্ষীনের 'কয্র' afer কোন ory sa sing হয়? ef EHas\nEGY hy ra Baise dion FT\nhg TAN পত্রিকা          © gare.                         ws\n+   we              © কালি ০ ony            Pr\n- ০১৮৭৭ whee freray হলো- !5২ aes ashi   &\nor      APY « fees হাযানোর wae 3=\nধবল oT amy     মা. বু বিদ্ছদেহ oF SE boy\n২০7\npe\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 419,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 28,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 47,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:53:06.765Z"
+}

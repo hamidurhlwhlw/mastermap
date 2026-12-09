@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 284,
+  "text": "ছল পপ                        চেয়ে লী\nক নিমের cy জনন সদ যা চা fom\n3. যাল্যাহ\nগা. came               vom\nও. কোনটিই AY\nTar ow কেন আনার শন গাব bk     ha\n=, wld             « ফারসি\nn 5              q Fr                 Yee\nI পদ্দটি (Te STW গেকে TTY এসেছে? [#7 ও ved Foun mdoy\nign Eda\nনু. আরবি                   সখ. চারি\nগ wa             u_ fifa\na3                                    LY\n¢ 'তারিস্ব af RA ST CNT এসেছে” দল হণ ঘন দন eo\n+, RR             w wah\nv afk              ও শুদ্দবাটি                  ry\n® eT দ্বন্দ বি hem i\n৬ af             ¥, BY             .\n.   গ. তারুশি             ©. hota                eI\nক or rd কারণি! লা ই wd wR SR A\n+. স্বুসাফির            ৭ afar\no IAM              ঘা. vw                    FWY\nক জিদাবাদ' কোন emia avr Pred SRETTTIEA এ\n৬. কাররনি                   «5\nগ. সংড্কৃত              u. fefs                   চক্র\n$ Fw st ভাগদর্দদল রদ ea\n৯ আরবি             আখ. ফারসি\nq উদু                    <a                       La\n$ না তাহা বাবদ TRY শমঘটি কোন antl হত়ে Er Ww PR\nক.দ্গাশি             শখর.ভ্রার্তর                   .\n¥ wen               খুকি                     we\n$l wT ym re Rom eR ৬\nads    I         Aang                   ডাঃ\namin              ras\nক কালি শব্দ কোশটি! Hr Wo ঢৌতধ লা\n* 5a                        «, ITAA                   জা\n\"20             সখ (he                   ক\nক WE শব্দটি কোন EO থেষে men তাক এসেছে? ad A FR Aগা\nfro; sod\nক. বন্ড arvdn rdw       way                         po\nনি      চা   wh                 w wim                                           «©\nকোন      VAM BT ce Tem FRY 4 AOE!                  &\nক.সাথ                     পাইবে      pu\n\". cm               x, fom                    &\nরর\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 332,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 24,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:11:48.197Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 495,
+  "text": "৫০১\npraT        heli)\nt    wns                     o\n ES         «FRITS           yor\nNo: area SESH বাবছরেক বাংলা অভিধানে এর, cam শব্দ নেই !]\n)  rsTd em ed\n‘                            ৷\nnT               যু গৃহিণী                  (a\n+  লোবানান fsaprerto Ae\n» ®                             দ্ধ.\n, offs                     o =f                         wy\n৭ কোন বাছ্ানটি শুদ্ধ ?\nhad                   «, Tame                        fp\n+. দয়ক্তিব্যাহারে                           fred\n-Ga L  a w\nক. wri                   সখ, smeeh                      wt\n>                        খ. সমোহারি                    চলল হয শিক\nbot or ieee om eft ian 605 me শা\nমানবীর) সের,\nতে            «un              করব\n(RT               NEE         pre   AY\n*  TH wy wrডিa\nক Fafa wl           PE id                 ভক্ষণ\nVIER পাপে\nশুদ্ধ বালান\nToT     -—\nwpm                   a.\nক Se -r or)or\n} WER              « আর্জপি                    a\nA, wren                -\n.             wort\nLad                           .\nhy pad Pd           : om =                         দক়ল গ\nzh\nLe কানন ae le -                         —\nb amr              PRT ন€                  wn\n» fa            fe\n৬   পরব পানি        «rune\n- pe            « কেদ্মগাটিষ নয়                fr      PS\npt                                   rs\nকী\n",
+  "engineConfidence": 37,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 179,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 25,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 3,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:45:40.088Z"
+}

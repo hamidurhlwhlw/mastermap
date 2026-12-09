@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 450,
+  "text": "দায়ে মে\n$ পরত এর সমার্দক পথম RR) 1 রে রদ ০৭ ng\nক. পছোড়ে                      খ. গিরি\nগ. শিলা             AN]\nক বুক্ষ লদ্দটির প্রতিশব্দ কোনটি? bed re em om 150) iy                  ’\n= Fo              Tay\n. §%               Lc]                 »\n$ বৃক্ষ এর সমার্থক শব্দ নিয় কব৷। [ফগলে Sam go ers gorst we\ner i ইরান A সাকা গ্ঠু উন 8 200 WE WA bory\nIO                           দুল\n*, =F                         শখ. ক্েনোটিই নয়                     %\nক কোনটি বিটগী' শব্দের সমার্থক নয়? wy রল/(রদে মনো ek ay\nক. পাদ             «5m              .\nগ.ডুণ                 nH                    টব\n¢ কোন শব্দটি TF Te প্রতিশব্দ নয়: [স্বাদ তাস্যরেন 4\n=, অবধি              « কূপাপী\nmR               wv fea                  L\nক Ro ধতিশন্দ কোনটি? Ream\nক.স্ছ্র               Aq\na. 9                uv বল                    ¥\nসন কোন শব্ঘুসল সমর্থক নয়? 1১০২ (PRR এতাষক [TSE ও প্রতায়ন HR\nক. আবি . fed          usu, 7\n+ oH wd           খ. সব, মেদিনী             t=\nমুলপন্দ *-             SE 7) GAREY WEN\nসাদা. |শুরু, শুভ, off, শ্বেত , দিত, বিশদ, গৌৰ ধবল       রাজন\ni I EE শাম শামল তাত\nলাল    ভঙ্গ, পোসিত্র , কুণ. শোণ                 ০ এ পাপা\nvo                                    -\nবিভিন্ন প্রতিযোগিতামূলক পরীক্ষার seve\n¢ সম্দর্ঘক শব্দস্জোড় rE কর। Repirwiea)\nকু সলিল-সমীদ           ব. শর. পুলা               রর\nগ. Forfar, ffs          ম. শ্রেত,সিভ\n¢ 'রাতুল' ws অর্থ . persed\n=, momen                     TN                              K:\na, লাল শালুক                    o wm                              Ke\nক <fETIV- RE aaa                              &\nক. পাকি সো                ERE]               &     L\"\nশপ. লাশ -পোহেত                LR              &\nrE\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 482,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 29,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 31,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:42:14.548Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 183,
+  "text": "নে=\nfe\nyn , পদ্বপোষরা', ”        |\nনস       Ho TRIN, 'পঙ্গ ব্য যু arom\nFd             ডপন্যাদ)\nEy    হ ed rn নাগ\nrd (নাটক)                 : WH ম\n«ETA । কাব্য]         3 SRT টা!\nal pi juli sh' : gh 7\nie AM (্পস্যাস) pW hg\ngg 'রাজবশীরে AT এ 'রাজবন্দীর রোজ্বনামচা' TROTR ey\nw=     re LIFE (ITE): কালী en one\nরা TET commer গছ) iw\nL213     EAR [নাটক )             £ বালী =m ইসলাম\nYU | FET                $ py\n=  oid      এবং FR PT errr যাঘিতা dma\nAt      Guay ( iid )            £ কালী ER eT\nvf. J উপল্যাস)            £ Sn WEY SEs\n”  has এবং ERT গ্রনগুলোর রচাষিতা ame\n1       WTS । কাব্যগ্রদ)                          en ইসগাম\nard  কাব্াপ্র)           :  -\nকেপ বপ্যাণাধ্যর\nবিজিত প্রতিযোগিতামূলক পরীক্ষার প্রশ্নোত্তর\nbw\nক  বি Dut TG সালে একুশে পদক পান? সদ রগ বার দে CO Jae)\nযাস                    A ১৯৭৪ সালে\nT+,                   ঘ ১৯৬২ সালে                কদর ক\nক Nip ha প্রথম কবে ঢাকায় আসেন? 53 wer wed ow do fw ৮৭৭\n, Lim                4. ১৯৭৪ সালে\nম. ১৯৩২ সলে                   em গ\nTh 1 ic dn cof cn os a A গল\nby a ঘারে xe i SRT Be,\n॥ \"১১ re পণ্য          খ. ১৮৫৬ - ১৯৩৭ ব্তঃ\nhn  > Bs       ঘ ১৮৯৯ aie খর          oe\nNRL ইসলামের শন ifr কোনটি oe দ্দম কপ ৭৭\n+ Tn                        খ ২৭ প্রা২৭\nwir ly               q ২৫ Lav                সন\n[Ph as Sa TS Rak Lak    N\n১৯৭১   ok!                                     s\nVeg                         PRN                            _—\n6, ১৯৮০                                     &\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 380,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 18,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 73,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:50:42.824Z"
+}

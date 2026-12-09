@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 4,
+  "text": "ange বশী XZ <b ois লাল বন PRs SUSIE, gna     :\nam are Ferme, gt md, ref TEaT ঠাক্র,\n___সিকানদায় আবু aw. SI, PRET ———f\n_বাংলা TE        Sa\narener How বিষয়ক 45                                        Tey\nEid)                        -           _             Ten\nভ্রমন                        রো\nTw আবদুল হস ENE এনামুল হল; SF SEE ৭৪\nবিশারদ , ড্র, Spe আল যৃত্ী WERE TER হাফিজুর TNE,    !\nTE য়, WAR FAY চেহাদল TES . মোকাছের\n_ EON, wmamee\nThm FARE                     —                        —_——        —\n\nTR AIAN, AT SE                         a8\nan SRE                                               Ca\n\nTG (F, TERA দন্ত, পেয়েছ BL ANE গন            Ww\n\nET লাল TERT, FRI wg, শোনে RE বন্য জে. ৭৭\n\nTET GRY, THIET TT, ThE ২০ 675 are af         .\n\nTC TR FR ওব চুদ তব. EFF হাফিযুর TEES\n\nOSE ARIK, 35 TOR, জনম. TE TA, মোহামদ aa\n\nWUE SATE ATES TTR EF হাদান TER TITRE          .\n\nদেষেদ্রলথ জেদ, Spm গণ. কমন ঘুহত্দ প্বীদুতে TEE :\n\nঠালুৎ , ener Tx, Eee weer Wr og, vw awd |\nTare কাবতা               _                                      Te\nhii: A                   -                                    a\nRis পচ বাক্ষেটয় ©                 }—ia\n\nHrs, সিত্র, Te TOTTI, TERT Te, শাছেদ ৮২.\n\nআলী রাঙ্শেখর TE, wT, THK TT geen           |\n\nTONG, FIRE FN উদ্দিন, DAES TCT, TIF       !\n\nKOVR মুমলেহৃইন্দিন . হাস? অল হত                               .\ni]                                                                                       The\nJ Tea                         SUN\nমুক্তিযুদ্ধ, flea রচনা                                   তন                     ive\nবিখ্যাত 553 ও তার AN                                TT Tw\n[i]                                        মম,              nl    -—\nছত্বনায় ও গ্রস্ত না __ _           _                                - [১০১\nবাংলা সংবাদপত্র          রা       ্             রাতে\nপঙ়তি ও বক্তা                                                                            + ১১৩৬\n'লনের লেখক. fl লীতিকাব gms  _  রা12  ©\nTR বাংলা সারিতিকে ও তীদের ACER ane                     রে\nTT SE CX\n\nmm er\nTorn a                                                                       we\nOT TT                                         JRE)\n\n২০7\npe\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 382,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 9,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 5,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:13:08.829Z"
+}

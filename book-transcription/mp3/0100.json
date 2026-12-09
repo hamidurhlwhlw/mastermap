@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 100,
+  "text": "সা,  . we a লাত্রাহিত।\nছল আরো সস ৷\np                                qe CATE তত me\nবাংলাদেশ তথয 514 SH প্রৰয TET RTT  RE      ZL           “ry\nmeme যদমলমহিকান        —— রন\nমংলা ত্যবানব ETE ATE      সা ও    —_\nToff পরিচালিত প্রথ্ সাবার | a CTE       -_\nসম্পাদিত পথম সং্দপরর                              FATE সাTea - ___\nml WTA রম (ATR SAT                     Tm aE            __\nFg নান      Joi পিল\nবাংলাদেশ লুখা দেকে Tete qm [Tada 7\nTTW cw STS প্রথম ATE                      wer\nEk dei Ro ly SI ci       —\nচাকার ffs লেখক শিল্প সংঘ এব ew               EL]\non rE ww রীতির ok erg Ew | we ©\nary নে       Fat Sift কার মাথাম               hal aC]\nAMORA         প্রকাশ eT সাংষহিক HRA      a\nTT] (NTF SRE বাংলা দাহিত Tew               শি, MS. একি, enim\nকলকাতা খেকে প্রকাশিত We) FEST পঠচ্ককা               | SER\nনাংলা অস্ববাধী Teen MACY প্রদ্ধাপিত de | cred (nam পেষে: eRe)\nলংবাদন্ত্র\nনাল্যদেশের FRET পুরান ই রেজি পিক                 8৬০314:6১7 Chserser\nWY we TER     তত             EL রে চনে আয়, 3\n*      paid Airs সম্পাদিত aor নাম কি? lye oe লিক fae <x ian\nra!\nক mm                       Teh\nগা. ওযা                     মম wg                                   LA\n$M wei প্রকার সম্পাদক fa ager AM\nFEuIEWHEL xm gee Ra\n৭». $m fa        সব Zea zum                     po\n* কালি তু কলম না? ed fein swonl\n2 Fram                       4. wey\nগ. lon                         pig                                    কুল গ\n$ বালো তামার প্র MAA নাম কি? es         লা\n                                 লিলির          /                    5\nPP 260 Ton cs ০৬৮ Heid 6 ভন বায এ\n3 sam                        ৭. বঙ্গদর্শন     ”'\nn ঘেক্ষণ গেছেট                  '. শমাচার সর্প                                 :\nN                      TR:\nক     Tora 0 ATER TR - 14:2০ 5 ল। caal\n1a\nপ. STE met                   N ba TRE                                  a\n.                                           Li    &\n&°\n&\niS\n২০.\n&\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 416,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 10,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 42
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:32:04.598Z"
+}

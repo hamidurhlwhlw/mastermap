@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 10,
+  "text": "Mes                — লট\nwn alter ifs orp          .            A ২\nক এন্রুতান HS     ৮৮৮৮   he\nপ. কথা om he        ©. লেখা ও Tem dfs         =\nFF লিপি হতে বাংলা লিপি ও বর্ণঘালার TER Be) ওধু বাংল\" দয় সতল      নি\nএই 8) নিলি থেকে Ter TTS | যাস লিলি ভাতের le লিন Fre uyhy\nTR ও Coals Flow উৎ্সও rd #0) ক্স TET Ad দিনি গেকে ven লিল\nAGERE লিপি ও পুষ্থী লিপি-এব তিন'ট wen সৃষ্টি ফয়। পূণ চি.” aod ফল hy\nসেন যুগে At Fi A ছক SEE পাদ মু এ nS wh ara দার\nকরে। ১৯০০ BITE SAME Trin coir Wiz ২ও্য়াব পূর্ব rhe সুদীর্ঘ সময়ে যাতে om\nহয়েছে বলে A A নান REET A Wats TTS | WATE প্রহাবে wre\nNw লিপির আর তেমন কোন পরিবর্তন ঘাটেনি।                              oy\nFEE শিশিমাল'               .     ? i\na         4\nI'd   J                         —    re   1\nসস. সপ JR\nartis রাহানে        লতা   নলের           i\n            রস        ~~                      ৭   5\nযু    আমে ee\nএশিয়া পিপি মধ্য ভাষায় দিপি     of পি -      Pe          টK     ;\n৷      |\nএবলা লিপি ও বণযালা                        ,       i\n' শবরেস্ট্লিপি cme লিপি ভার্পদিব থেকে লেখা ছতো।       :   |\n = অবয়লে বাংলা লিপির wd wn তৈরী কারে WE গঠনের IwT                !\n|                ব্রিস্িল্ন প্রতিযোশিতামুপক পরীক্ষার 47\npry রেলিক pi GRA? :;TRI TATE LA                          ;\n& ar?                ou.oe                  hus [\n«TAT                       vm                    দল\n¢    am fom সস fing loz vhs Tr STE ATE fem so ERS         :\npage AT TR                                                       না\nক                              ড়           = চাকর লা Hwকণা\nam saa AT ও              «\nব্বাংলা লিপিও Se হয়েছে কোন প্রাচীন শিপি Cu                     কঃ\nPR Fs হয় সঙ জলা! ১                                                                      S$,\nক. move লিগ               h ish                  ST\nn আববি লিপি             ax                  8\n&\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 499,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 32
+    },
+    {
+      "rotation": 270,
+      "bnChars": 50,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:14:33.130Z"
+}

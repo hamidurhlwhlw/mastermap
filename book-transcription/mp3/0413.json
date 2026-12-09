@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 413,
+  "text": "By\nMp mame\nভন দলে Ted Ina bgniydEDED _ | te\n3g Fr Eh. I          |       TRY          এক GFT og]\nRa      ea হাঁস                    কাঠের আগুন | Ra গালা\npL “sizorft                  To দেষা | বংলে কলঙ্ক মরন\nকভার ai             ud       i\nPrd hss         Rus SNE To)\nrt Bey (own | TOI বুলিত্তে                  জেলে শিৰে মানুহ  i A পালন কর\nকখসাধন __._        =_ _]\nFam el     aren ia কথা          কুলোপনা=        Fa\neen         FI ন্যা              TTR MT            Lf\neon        _ ফন জরা                TOE বন্দলা      SEPT\neat | বাদ প্রতিবাদ করা মম          Ft অত,\nAY আসর\n4                                           — ড ও\n“raf Ta | Sine aR কণা         TAT গোমাংস | fue\n—-            | বের                   লস er rr\nee pl Eel =             =]\nকল AH এর    গলায় Bem        EAS বস\nmm En | eed দান             Aran      yr\nন্ননে তুলো দেহ STR না va            [re  Ee\nকাল পাতল।        AE বিশ্যাম্প্রবণ          বান লেট ুর্ির  ew al   1\nকালে tr         দে কম হৃল্তে সায়           |=LL        —\nজালেলাগ | ofoef ow               ect         J Fars BN\n'জানা ছেলের নাম [RAE e |    [ mex Ee ==\nmA           oi? ভান করো        |       aw TET IN Ss\nwo         তেনে    তাজা জার -       arm\nhen Tn | am কলা                   [met লন\nLEN perm        Zam                  |ow =    =\n[a          prin | ETE ee |\nA ora           সৌভ গা শত                 :                       smc\n1কপালের লিখন] Frere ইচ্ছা               (গর শন দা       |\n= we             রা        বাসে বল গেছে put)\nnes        EE.            len __ বড়া লঙ্মায্োর ল্য রে\nনা     Ama    wy EE তাসের সা\nদকেষষণ হাকিম অনল ___.           L _ se fe Sore\nITE পাওয়া      [mma | | me a     mene |\nভালে (শীত মন | TE qf. কারও      Lal       dae |\n2A Wham           =             [I we | oe Sam |\nomen [Ne |e — —]\nপিল মেয়ে বিল | অপয়ন wp       TTR JE  bl       PS\n[Ei            er     wn am | গা    —- ০\n[eras or           ls                            5\n[Bui BE     —_                         &\n০ 1        X\nরণ                AS\nSl\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 379,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 31,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:39:11.250Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 395,
+  "text": "নাশ                                                                              -\nপে          |\n|\n৪০০                                                                  fie বালা ধ্ু\nতিনুলিদ্যালয় ভর্তি পরীক্ষা      টা!\n,         প-                                                 =\nby শোকৃহীন       ঘ.বীতকাম                                                 8\nরাখা: - গিয়েছে বা দূর হযেছে এমনল বীত, শোক দূর হয়েছে- বীতশোক, hl য়                                                                  টু\nawe, a হাবিয়েছেল HE 1                                         a                                                               ¢\n২, \"এক স্থান থেকে অন্য স্থানে স্বরে শুয়ে জীবন যাপন করে যে'                                                                                              E\nRIN প্রকাশ কর। [ঢাবি (গ ইউনিট) ১৮-১৯/                             “Te                                                                                             Fi\nক. যাযাবর                  +. পর্যটক\nগ. পথিক                      ঘ. অভিযাত্রী                        x.y                                                                                      3\nTT: যে এক স্থান থেকে অন্য স্থানে ঘুরে ঘুরে জীবন যাপন করে- যাযাবর, Te\nবিনোদনের SIT FI ভমণ করেন- BF, যে দুঃসাহসিক কাজে থাহির we “org N\n৩. অরণ্যে ফির আপ্রমকে বলে. (রাবি (ক ইউনিট) ১৮-১৯]\nক. RRA                   4, শান্তিনিকেতন\nA, আখড়া                    ¥, কুটির                              Bay\n6. 'মিনি TTR পটু' তাকে এক কথায় বলে- 7 (থ ইউনিট) pz)\nFW                          + AHH\nগ. THT                    w wi                                     fo\n৫. cocks অবিবাহিত অবস্থায় কনিষ্ঠের বিয়েকে'-এক শব্দে সী বলা qn ick\n(ধ ইউনিট) ১৭-১৮]\nক. অগ্রবিয়ে        খ. প্রিবেদন\n+f, পরদানি                  স্‌. অধ্রদানি                            Tet\n৬. 'মৃত্তিক দ্বারা Be বাক্যটি সংকোচন করলে হয়- (জাবি (সি ইউনিট) ১৭-১৮/\nক. মেটো         খ. মেটেল\nvm        ww           wa\n৭  Bd থাকেন' ok সমকাল করলে হয়ণজাবি (পি ইউনিট) ১৭৯\nগ.স্থিরযোদ্ধা                 x on                              rt\n৮. 'বন্দুকের গুলি ছোড়া অনুশীলনের\nJophi Jo  নের জন্য rE লক্ষ্য' wef সংকোচিত BF\nক. চুর                    « চাদমারি\nগ.অধ্যাস        «for\nff ইছো' -্রর বাক্য সকোচদ            উর\n*. সুশীল                    পে oe ফানি? [জবি (খ ইউনিট) 3539)\nগ. সৃজনশীল         ঘব্দি                   রে\n|fi              ব্যাখ্যা: সৃষ্টি করার Tay. সিসৃদ্কা, দেখবার og.Tw )                           সত্তর:\n",
+  "engineConfidence": 59,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 25,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 232,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 729,
+      "confidence": 59
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:31:48.913Z"
+}

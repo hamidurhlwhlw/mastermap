@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 91,
+  "text": "gl\" পাল\nERT SR PT en জে ক মন্দ\n০ না গে  —T————\nমা I —\na fe-iREx Tm ———\nFw [scRveia yew\narama toes |e oo না omnes\nember |e জাতীয় কবি                     + বিড় ofi\nনাবন্দ দাশ               « পকুতির কবি                     XL বাংলায় করি\nরা             + ভা কৰি              TT]\n[= 13 Goal                             .\nTARE * মুসলিম রেনেসান কি |\nসগোবিদ VE লাল __ ___| *সুলাব কৰি                 - ্ঁস\nTEE   __ ; *৮রিণক্কবি\nহাস রাঙ্গা                 | «ntl কা\nom       + আ্বাধুনিক ER নাপরিক ফি\npt রহমান         CT Ti eam কবি 7\neet    sm\noF             ॥ * মার্থসব্যদী AR\nদ্য        | * nf কি\nTw চক                  + TR FH                                         ~\nOF Brn GIR সিরঞ্ী ¢ vg 21%\nসুঙাৰ সুগ্যপাঘ্যায় o পদ্যাকিক কৰি\nme        : * qreanh কবি\nবিভিন প্রতিযোগিতামুল্ক পরীক্ষার gore\n* নালা সাহিতো প্রবম of Wier THR যে! 6 OF oc নদ গা রখ vl\nবং tm Ko is nd 9 sed\nwet,\n. বাংলা Rr চলিত Wien প্রবর্তক কে চল cd fr fu । ধাম শরম TO\nনে     {ere পু চ্যাম রোদ বনাম স্রাব ফল ১০%\n5    ক. Ws; বিদ্দযাসাপর      , মাইকেল Ip পল         ভগ\nEs  শ. প্রয়থ চৌধুরী          4 fh rR SH   py\nলে    em সাহিত্যের 'দুঃবীবাদী WF কে! ট্রি দল দলে মনন domi\n5         ক. পোবিদ্দচন দাস                 ও. মতীস্দ্রনা (rea\nNa   7m son      wap fe      wo\n[4        - কেনোটিই নয়                                                       &\nH ঢাক কে? বাণ of gm জান wel গা ঢল oid il            &\n.       দ. whl             ক. সুকুদ্দ দাগ                  TE\nপন. মোজান্ডল হক                aw চৌধুরি                      চা\nকী\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 461,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 20,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 18,
+      "confidence": 42
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:29:59.324Z"
+}

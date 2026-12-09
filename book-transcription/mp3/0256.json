@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 256,
+  "text": "॥ কোন বামানটি A ae ডিন (9% 3 oh]\n\nhd oe              Ws taeagcom\n\nগা {IE                       N\n॥ coral ow বানান ede ml Feepo                                      ha\n\nwR                       En\n\nA, i                   A Np                   টব\n7 ফোনটি o% বলোনা RTFHRY       ৮১৬৯       গে\n\nক fore                    A oo\n\n« SE                     Ni. ATE\nbrow বানানটি cur RRR                        ha\n\n=, R=                       TWEET\n\na sas              ¥. ITE                  [\nbp কোন বালামপি on: চিন্তন\n\n₹.ক্পালে                      «, রুপ্যয়ল\n\no কপায়ণ               © FATE                    Samy\n৯ কোন যাসাযটি সঠিকা fe oe Rk ot\n\nক.চা্াসক              চালিত\n\nদ rays            5 veifer                Yom\n)   কোনটি শুদ্ধ বানান? inet Re\n\n₹. তৃছাচন                      FET\n\nTE                      ©. Ev                              Yom\n১ যাংলা ষানাসের নিয়ম অনুসারে নিচের কোনটি শুভঃ dimen wbx\n\na *তণীর                       «ren\n\n\"Re                                                               hah\n2   দ্ধ হানানটি fis করুন। hype wicks\n\nRi                        LE Ld\n\nLE (5                        x. hol                                baad\n) কোনটি যানানে ণ-দু বিধান পালিত হয়নি? Efrewhvepel fm\n\nTERR                      xX,     %\n\nA. rad                         x -                                a\n) শ-তুস্িধান অনুসারে ভুল বানাস আছে. ered\n\nBE uh                   v ATER weme                    ET)\n\nN SEE , পুণ্যবান         XT, নিরূপন .\nY  TAS = AT RTE RS on\n\n₹ প্র                $m                         ‘\n\nগ. ধরন                    © EEE                        =F\n\npe\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 266,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 13,
+      "confidence": 49
+    },
+    {
+      "rotation": 270,
+      "bnChars": 22,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:06:59.650Z"
+}

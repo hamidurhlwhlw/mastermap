@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 404,
+  "text": "পক্ষ পপ পাক\" amy,\n- Rr tam\nSADT দাও ADIs + om ATE SERGI\nbE et na | আবিদ্েন্ড       রে\nযার বল ER এবং THA কেউই AA A   জাTTT\nস্বর গ্রহণ Af য়ে প্রাণ্ধাবণ করে                      অনুগত প্রাণ\nস্বা মাধাবণের HA দেখা য্যয় না এমন          Weep\naE যাবা TRA                                          we           তে স্পা\nসম সাহস যাহার                         _            অস্মসাহসিক\nআম কেনো বিষ থেকেই যনে. 5 াাা\n, Awe TEE আছে TR                        ভিজ _\nTT = কর য় না                       Cn __ __\"-ল\nTTY ঘটবে                                   far            |\nTm Tum f= করা যায় না      আব্শনীয়\n অনপস্পম্ম\nwy নেই                               আতুলবী'য়            -\n[ঘাজামাত পায়নি                    REC             রান\nমা SOUR করা TE\nআশি TER বেশি TOA AE                                                            1\nATH Fran করা 70 নাই এমন                 _ভ্রসমীক্ষিত\nTITRA                              অসম্ভব\n12 সংগত নয়                               : ভদ্বোক্তিক                    লা\nয়ে বিষয়ে কোর fe নেই                    অবসাদ\nEmma [Sew ___ _  __\nWEE নষ্টা আস্ছ্যার   EL _ _ _ .\nEGA TEATS MTT. S19 হয় যে                  wor পাটাসে_ _ .\nYODA না সাধাবণ পয়  __ ___ তমা রিলে\nলবণ কম (দেওয়া হয়েছে এমন           BE. 7               তা\nFC WIE (আহ) গন্ধ AT                EC         —\nHOR ঢেউ                               EE: ।_ী৯ জলা\nযা য়াটি ভেদ কবে ছলে ®w লা\nFe ছে এক বার আস্থার করে _       CC একাযষ্ী __ _  _ তা\nTT (rn) ছানেন যিনি.       CT aw\n'তিকালের nw য়ন fam, EEEরা\nঘা ITE Feds                               কদাক্ার           তা\nSova                            5\nকয সম্পাদলে ভহ্শিয় দক্ষ                                         _ পা\nSi ফিতে ন৷ শাবি og মে      i\nচেল্ষেক আাণাত TR. 5% 55% [নি নস Xm A wry             El     EA\nগলায় iets দিয়া                রে [wm IEC\noa ma. 7 4 দদাত্ক ed সেনা          mT\n0 foam চা shed Shae                   IRN       বা __\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 526,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 47
+    },
+    {
+      "rotation": 270,
+      "bnChars": 10,
+      "confidence": 43
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:38:21.316Z"
+}

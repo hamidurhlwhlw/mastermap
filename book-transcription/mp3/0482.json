@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 482,
+  "text": "+ Feros aw (vou 3 med fey ওঃ বাত্যানি] ছাড়া শাশেন পেকে নিসণ (154৬0.\neas         oii EC |\nTE | প্রধানত            LEE. ChE\nপ্রায়শঃ       | amy             Fay    —+% -— 8\n\n+ WT TYE mia ই-বণর হবে।\n[Fos তব Rae | জজ ০ JF™M [অক ক্ষ ] [গস]\nELEC [দরে বেত.\nTI       | erm            GF TERT\n* স্ক/ হস্ত 3A ¢\nই-যুক্ত বশের পর সাধারণত CW ২বে,\n\nযেমন £ fee Few faa, fae , জ্যোতিষ্ক ইত্যাদি (কান 5 Ene, gx\n\nHIF ATE WT পরে NEE সম হবে।\n\nশেন 3 নমছ্চার , পূরক্কর, তিরদ্ধাৰ হতা।দি ৷\n\nরী লঙ্ষ-ঘটিত ahs :\nসামাল মলম\nঅধর ET                 ERR        —\nঅন্যথিনী         অনাথা                গোশিলী      Jed __\nজ্বভাণিনী       x            Co _.__ জাতী\nyA            SH               i [Fal        : ১২ (খন) _\nঅশ্বিনী           আশু fo            CC. cA\nFert        Fm      =i     aE       _\nনিরাপরাধিনী      fata __       নিশটিশী_._ পিঠা _\nনির্দোষিনী         fim               Ae        J ___\nপণ্তিতানী          “a=        i       Ffss Emm ___ _\nPal              ড্জঙ্গা                     afew ceed\nFeat     lea smd __ __\n:                    Ferm Lo\nত্র              শুদ্রা/ শুল্            | সুকেশী! Te\n5°\nও\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 295,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 19,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 10,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:44:37.577Z"
+}

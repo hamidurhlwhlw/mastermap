@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 199,
+  "text": "২০৫\nমা আআ                                                                                               2m wis;\nরঃ            আফিয়া কেক]\n১৯১১ সালে বরিশাল জেলাঘ TPE WIT                      রা     T\n* Sawn সালে TETAS TT                                feটা .\n| ame WER REACT TT                            ET\n| fete ছিলেন TRE TTT Fria                          $v\n”~\n[© lesen fice vm       ০০০\nগযা_ i TOA কাটা : তব দিয় LY\nRE AEN CTEE SAL $ যায় |\n| + উদান্ু পৃথিহা                       + asus\nWE |e তাহারেই পড়ে অনে (AmREm) তা\n(ary) | Wor রাংলা (Few Im)                                           |\nd          edeaRer  erorfrmme 1\nwR | ¢ একালে STZ কাল                                             -\nWE | + mE Te\nক কোনটি সর  বল Sera ees Hem পুরে EL\ndpi AT ফাঘলের কবিতা? নিয় নয বন 7 RT sh লাম vw wR\nPe\"\nদন onto                   ৰ. করব\n+   \"AME পড়ে T=          ঘ (ETE WA            ten গ\nom XU ঝাল কোন ধরনের Fy BER fi\n¥ mek             ৭ পীতিকৰি\n++ সান ৯                    ৭. ৮০০৫ তার                     রব: *\nPp TIT কাবা কে Thal করেন? হব Fy GOR STR বাতের FEW ১৬৫ JHE\nog TER চির NTE ৬১৫, ঠা উপ te £ AAT HT SAOFPEE = TE\n» CTR 0,\n| AM সু 2       « বগম (FT\nwi          গম (ToT\nLl                             . 4                                :\ner দেবী                  য় wer? দেই                      a\n&\nBR\n&°\n&\nটি\n০\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 241,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 33,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 26,
+      "confidence": 42
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:54:53.106Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 399,
+  "text": "খচিতপাগল mam\nPeg FET                 jul      এন থে য়ে              =m\nBERET            . [ক্রি         TTT ML) TAR যে tow  |\nA man | পি Ween SRE mew\nFees কথ a আছে AF  1Linc]       oF ক্ষণ জন ধার               wy\nSeren           বিলিন Aeros\n+ @ বাকি পূর্বজন্যের কথা স্মরণ FACE পারে- লা ডেকে any Bin Sear Drier\n7 প্রত                   স্ব wore\n1 =                    w, ATT                    চতরখ\n4 এক ব্থায় প্রকাশ করুন NITE কয়ে WTR ফা ঘন দাদ ৪৮\n4 TRE                      LR                   গ. fn\nUI                        Pe]                      LTR\n$ দু'ষাৎ ফাল যা ee\n3. G4               + Tm\nLET |                 uel                     mF\n₹$ গ্রে ETD TR আছে UR ওককথায TA Ney em 2\nত. yl                    ¢ wn\na শাল              © FSi                   LL]\nSee,     En         [2270      we TET       Ji (agi\nছঘূরিক খাব te       রা!   শূন্য য়    Co    J\nER waz om | WR AS       দেবে রা © Le\nPr তাত           Toms __ তে -[we\nLae yr cea [দির ETEwot TE\nদলে                    ডলতে RU          ney |\nনস        vitae LIE উজ জিত জা T T\n৯৬                                 পাপা]        প্রো\nলে]       সক CT fei ew |\nসের চস prt তে\n৮৭  2 ৮ চর চা\nদে পপ _        সা        &\n[Sits my রর আআ                 S$\nগে কারে এ __.                             তা\nডা\n7    ৫১          |\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 244,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 36,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 64,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:37:54.178Z"
+}

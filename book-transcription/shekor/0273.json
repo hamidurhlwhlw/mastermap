@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 273,
+  "text": "pos                                                           ২৭৯\npox\nWEL          বিনতিদ্যালয় ভর্তি sit\n|     ধা থেকে wp ধানি-পরিবর্তনের কোন নিয়মে হয়েছে? (ঢাবি (x ইউনিট\n;\nRr) Ly                খ. অভিশ্রুতি                                                                                                                      2\ni     5.  সান               ঘ. শ্বরসঙ্গতি                       উত্তর: খ                                                                           পন\n'[ HEE                                  ট\nগস            ধ্বনি পরিবর্তন প্রক্রিয়ার দৃষ্টান্ত- [ঢাবি (খ ইউনিট) ১৭-১৮]                                                                                                                             E\not পদটি যে                                                                                                                                                                                      8\n২       রক                   খ. TEE                                                                                                                      S\nবহি                      স্ব. wats                         উত্তর: গ                                                                                   E\noa. ialপের জালা CVE OF, মধা বায শেষে কোন শবরধ্যনির (RE বলা ইয়                                                              ঢা\n: id SATE, BEB)                                                                                                                      g\n“RTE এটি ধ্যনির কোন ধরনের পরিবর্তন? [ঢাবি (ঘ ইউনিট) 39-38                                                                                                             8\nsa                খ. অভিক্রুতি\npa     8. মধ্য wr        উত্তর: ক\nRF               SEITE VAT আসে ৷ SAE বলা হয়\nবোন কোন সময় শব্দের fac iT           q                   মা     ii\n৪. {FY 'আনানম' থেকে 'আনারস'। এটি কোন ধ্রনের পরিবর্তন? fof (ঘ\n ততন্ট) ১৭:১৮]           ৭. বৈসাদৃশ\nHTS                   :\n.৯১                   সম. fer                     উত্তর: ঘ\n৫. কোনটি 'বিষয়ীভবন'-এর উদাহরণ] (জবি (ঘ ইউনিট) 36.59)\n7. লাফ১ফাল                 A, লাল১নলে                       ড্র\nগ.কবাটকপাট             ঘ. AER                      স্তর :\n৬. TF শব্দটি ব্যাকরণের কোন নিয়মে তৈরি? fey বিজ্ঞান ও প্রমুক্তি (5) ১৩-১৪/\nক,বড্রাতি                   +, স্রলোপ\nগ. বর্ণফিত                    |, সমীঙবন                        উত্তর: ঘ\n৭. 'তুনতুলাসধুতলুতা' কোন ধরনের ধ্যনি পরিবর্তন? (oft (3 ইউনিট) ১২-১৩]\n₹. FEE লোপ                oA, সমীকরণ\nগ.বাষনহ্যতি                       ©. wif বিপর্যয়                            উত্তর: ঘ\nv.                   3                   -০৮]\nhist pt\nগ.ধ্লো১ধোপা              সখ. RUBE                 উত্তর: গ\nI: Tz নধ্যে বান পরিবর্তিত হয়ে নতুন TE ব্যবহৃত হওয়াকে Tu বিকৃতি\nদল, যেনে : কৰাট সগাট, ধোবাধাপা, GRE, FEA ইতাদি ৷\n৯. We অনুযায়ী war পরিবর্তিত হলে কোন ধরনের সরসঙ্গতি হয়। (ঢাবি\n০৮-০৯)\nক. পরাগৃত                +, TIT\nare                     স্ব SH                         উত্তর: গ\ni\n|\n",
+  "engineConfidence": 57,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 18,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 291,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 734,
+      "confidence": 57
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:02:07.191Z"
+}

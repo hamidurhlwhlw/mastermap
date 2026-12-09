@@ -1,0 +1,20 @@
+scanned 20 questions 1467
+scanned 40 questions 2877
+scanned 60 questions 3698
+scanned 80 questions 3698
+scanned 100 questions 3698
+scanned 120 questions 3698
+scanned 140 questions 3698
+scanned 160 questions 3897
+scanned 180 questions 5252
+scanned 200 questions 6746
+scanned 220 questions 7751
+scanned 240 questions 7801
+{
+  "pagesScanned": 240,
+  "parsedExamPages": 94,
+  "candidateQuestions": 7801,
+  "candidateVocabularyQuestions": 474,
+  "quarantinedPages": 1,
+  "status": "Candidates only; not an approved or fully verified dataset."
+}

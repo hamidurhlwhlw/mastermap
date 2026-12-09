@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 87,
+  "text": "থাড ০ বাল্য\n2০১০০874002 cd tc:\nক. Samm            y\no, vA                        u, Ta                            নতম\nনি   we ও 70 চিত্র দুটি কোৰ উপন্যাসের ? বয়ে আবম বম vu        নয\n7. fais বাবা                  N97 পাচালি\nof, বোবা কাহিনী                     ঘ নৌকা gh                               ora\n++ “অপু কোন উপন্যাসের of deem x uy\nকক, শখের TEA               +, +m নদীর যাক\n«| লালসালু                           আ. ফাদে নাট dar                         ae\n§ HAT কোন BOER চিত? uname Ta ৩৫\nক. তিতাস একটি Tim নায়       + Fp woh কাদো\nof, ow 02 মাঝি         0, ZefrgEm               [3\n& দঙ্গলকাবে কোন দুই GAT গ্রাধানা CTS brs ee ৯:\nক, শিবায়ল ও wife          ¥. মনসা ও frame\nA, 58 ও শিবায়ন              0. 77% ও চতী                    EN]\n& অমিত ও arr চক্ষিতর দুটির aie কে? না drm RAR ৬১\nক. সৈয়দ মুলতলা আল:            X, TR THEN Di\nগ. ধরীন্দ্রনাৎ ঠাকুৰ                      PR চৌধুরী                                  সত্তর\n₹ কোনা প্রহসন! শান GTR SER RT ১১\n%, শীলদপপণ             খ. ফুষ্চকুষারী\nগ. MTR একাদশ             un, যত কনার যল                 ma\nক ক্যুদিনী' কোন উপলাাগসেহ ARE 0160S om RA\nক, যোগাযোগ                  wv wz Qin\n91 FeTga                         =. om বকিতা                           ডল:ব\n+ শ্রাকৃদ্ কান ব্যাব্যের বড়ায়ি কি ধরনের SE যন\nERE Cat od           «+ & mre শাড়ি\nশ বাধাকৃষ্ণের (প্রানের EH          স WAT গাপএলা                        LL\nক মনসামগ্গল' কাব্যের চবিত্র re 1 FT GR Bed re\nক. ফুলুযা             «DEE\nগ (RE লখিন্দর                © re TTT                      Lod লা\n++ চাদ সখদ্যগর' 'যাংলা কোন STIR চিত্র? So SRO রসে পল বায 4০০5\nরব 15 নে নস FR পাল লং চলো Te\nEAT                      আখ. মন্দামঙ্গণ\n7. due                           ©. TRI                            । উন\nক লতি NPA কেন নগরের অধিবাসী ছিলেন? dame e সম নয ও)\n₹.বিলুদুলণ                        ছ₹ উন্চা্ীম়গর                                  নন\nfew                             1, ERE                              Raub\nTIM Sib RB উপস্যানেং ane wee mean দিলে            &\nFear |                                      &\n¢       ডাহুদন্ত ফোন A Rs ATTIRE A                             &\nও. s8rawa                   §, TA                   Swe\n৭. প্রীক্দ্ধকীর্তন                ঘ. Fer                S\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 611,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 32,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:29:05.921Z"
+}

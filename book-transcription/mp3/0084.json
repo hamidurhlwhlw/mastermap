@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 84,
+  "text": "১০                                         TM সাবিত\nwy লা\nWww.  ripe ald\nক কোসটি win wai ১২07 3th. (RA AK\n© gupta {OW hi     ১ ওড়ার দিনৰ লি- sERMT EAE     LI.\nক aa Re IEE EE         চা             wi br TE বত (TE\no “একজনের Re কে লিখেছেন? pia   id\n=                         .      \"\nrh                 \\ Tw ইয়া                    TR\n৫ এ        বিস্তর গা্ঘ' TR at hid rd EER কং সাম or)\n» ys SETTER         « wn er চৌধুরী\n৬. বেটা €ড়ন             হয. cae রফকৃদ ইসলাম               Sex\nক we উঠি রোল ধরনের কনা! ০7 eer en 7 Ferm pein y\net ogre TE ATi TET Rf yg TPT Tale DUTT দা TET TY দম\nক. FOR TRA               ₹ মুকিুদ্ধভিরিব উপন্যাদ\nগ.বুতিয়োদ্ধাদের Res © TE STR          30\n& লেক কোনটি মুক্তিযুদ্ধ ভির্তিক এছ mr oA Tod WOT {cl\n* gm [vsafy         «F478 নিল্গণ\na srw fem 2578           © TTR vil                     Tv\n¢ iE কেন IR বাংলানেশের দুকিছুছের BR সেপ্টেম্বর অন AUT (TE কবিতাটি রূুন\nকরোইলেন! ঢার। fy a «EC ঘা ca ond ST fit FEA CS ah\nক. ax FRO                A, তযালেন find\nof, Sh TEE SET 5. বেট ফ্রন্ট                               FE\niE বিষয়ক কানা কোনটি! fr ৫ স্তন aw vd ove; od |\nক. লেলছে WT                আ*, TV নদী গ্রেনেড\nবামন                  ঘ্ব TER বছর ধরে                   TE.\nক গু সংকলন 'মুক্তিত্ান্ধর AF TA কবেছেন- Me লিবিদানচ 35 A RIEL ob ol\n₹. মানু WHR TERR       * জানোয়ার পাশা\nALN                ঘ. সেলেনা ছোসেন                         [22\n+ TT BT দিনিত ও লামার বিষ কথা এর লেখক cons ¢ song me মর\nশু. fm fiw          খ. TF ঝায়হান\nলগ. ST eR চোধুরী        © 19% YR arma                     [\nলী\nK\n&\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 417,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 26,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 18,
+      "confidence": 31
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:28:11.734Z"
+}

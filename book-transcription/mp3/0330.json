@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 330,
+  "text": "oT\namg,\nPR Kadai HARARE FTI FT বা fare og.-\nনা. ডাকে 57S বলে।                    ভি\nwa গতি                                  শাম প্রকৃতি\n+ থাড় বা Eng 'ত্রিয়াও TE TN ২% এত । AE Trl AIG জন্য ধান av\nএ চি YER TR হয় 42 চিক্ছ AIT TN OF কথা লেখার ames wa,\nযেমনঃ % কন, [WENN (পড় TE)\n+ নাম প্রবৃষ্ধি বা প্রতিপদিক 7বিডক্ডিনীন নাম শতে প্রতিপদ am যেমনঃ মুখ, wa,\nভবন বলা যায় ভিন বা শব্দের মুলই পুকৃতি .\nআ ফুুপুতায় হযে VIPER RT প যুক্ত হয়ে নতুল শদ গঠন তরে. তাকে maa\nকগে। বৃ প্রত্যয়ে -\n3) Vw ৰা ধালুকে ৰা হয় frente ।\n7 ২) বৃষ যায় TON FRE TE To বলে «\n ধাতু                  + wT aff          =           নতুন লছ\nকজ্ধবনি।                    (ese)                     {3 TW)\na খকু +E cedar\nATR, [Emel cg= কৃ: gedom = mal.  কৃল্ছপদ = কর্তব্য ।\nক বাং শ্রতায় দুই ধরার দাঃ ক) যাংলা FR HET ©) সংস্কৃত কৃৎ প্রতায়।\nSes খপ + যর         উক্তি - খ বু কি          উত্তর A +3\n= =vFea          $= Fm          কারা5 V9 +R\nলেra      hic - রখ ক্ষি + ইনু     a= fe + অল\nলা ow va       N= qm         খেলনা mW\nag   LF      =       m=vm+l ©\n= VT - এল     পড়ি - yaw 4k       »   i 4 8 রি\nTD =. বক       ত NE + bf কি     fz = Nl   a\nse         R= aw + লিন       ym= খ চয + ইল\nEe vacsre    =o = Val ez     stv = awn + রব\nhd         TVR + আদ            কারী =a +h\n",
+  "engineConfidence": 47,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 393,
+      "confidence": 47
+    },
+    {
+      "rotation": 90,
+      "bnChars": 32,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 51,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:20:29.392Z"
+}

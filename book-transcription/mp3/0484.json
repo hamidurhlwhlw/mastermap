@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 484,
+  "text": "MP3          Bho            rig,\nঞ্ঞ বচন.ছটিত wef eT EE AORN T পণ Has Twa\nচে কে | Ee কা\nSow পরীক্ষণ 1 দলে eRe;      EE  দনঃও হত        |\nEL... লা                    saw\nলব মাহগুণি,      | মং মাদ/            weal          আটে \"ভয়\n| wwমাহচশল | ভদ্মহোল্যগণ        THT\nRBA বানকেরা     EE oT        ne BTR | Tne Ao;\nRie]                                 সুন্দৰ Tan 7\nএলশ' বলত | একশ' aE  [=TT me\nআ। স্ঘআদ.ছটত Go -\ngon ~~} we [J] ow পাচ্ছ |\nTE lt       xr        |wre      দত,\nSawn প্যাচ      Cr         সাও,       ১০১০     —\na Wy rive avr Rll wed     নে\n'    Sm         মেসে                তে\nলিম্লট দল Mums     Tem _ _ __\nLE    EE RRs 1 BR\nfk ot ew   Te    a\nদখী _ _ | দন |\nFr         Rig.         Fri      wm\nad        : লব্ধ BoE     EET\nPron, EE) __-\nwife's re          arty as        Ea    চে B———\nGad       Ven    I তত\nafar                ER ESS |Ee ___-\nTr.         [দেবনা        স/নস্দিত      SA\ncir    চন চেages 773\ngre          “iagre       | writ 2       AT    —\nEra                      Ea\ntem     — gz    wet Helae    .\nRCE | পতামত    | wef _      of\nBE ET ০\nAmal:         | eam / মাত      Trait      Spersifa     চি.\n5°\n&F\nও\n",
+  "engineConfidence": 34,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 180,
+      "confidence": 34
+    },
+    {
+      "rotation": 90,
+      "bnChars": 32,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 28,
+      "confidence": 42
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:44:48.176Z"
+}

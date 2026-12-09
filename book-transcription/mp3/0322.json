@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 322,
+  "text": "৩২৮\nআআ    Tag,\nay                   ATR\n১১                                            w.bdniyog.com                                       «\nwm                      ছাদশ             oa\nol                RL                     Tu           -\nহত                                                                                                                        Tsay\nবিভিন্ন sf reframe প্রীক্ষার প্রস্রোত্তর\n§ কোনটি TEE সংখ্নঃ।লমরে ANAT বচন VEE বলয়ে মেক ১০৬.\nফ্পাচই          wnকুলে           .\nNL\nসেলের\nআআ স্ব্যা:\nক TTS TTR খর তমার EFT হয়, এই eR ।\n/৭ বিশেষা ও সালের ITH ATT OE বলে ।\nছ. পুরুষের শ্রেণীবিভাগ ;\nos ভিন প্রন :                                          -\nTM পুরুষ ' TU THY উত্তম EE যেঘন: aT EN ।\n# TY পুরুদ্ব : TESTE BNE AE ৰা MIR TTD পুরুষ | opr: কৃমি, তোমা,\nwf, জাপনারা, তুই, TOR                                          :\n* নাম পুরুত্ব - অনুপস্থিত পয়োদ্দ/বে BE ব্যক্তি . ag বা AI নাম পুরুষ রেমন: সে,\nকর Ran এটা, বলো. eel                               .\nWIR, Rr ও ম্যাদাডেদে ক্রিয়বে রূপ!\n+ পূকুষতোদে SET সাপের পক হ্ছ ag বচনল্রোচ্ Sane রূপে তোলো 4G BI\n=\nATs | আনি হাই     Zid Wo    tema  __ _.\nEE | Sw     enna | le ux\n» WW (সাধারণ, SPAR, Forde) লেদে মধ্যম ও নাম oper ক্রিল্যার SOR ati\nWL থাকে ed FH ww am wx\n23 | সাধারণ         Ts gue) Sb?\n[Fay maT                Lo             :     লী\nnan             শা\nPUT RT তুমি য়াও      fide | ভইরা     1লী\nTr [তি খাও mwa যান | তোরা _ _ ৭\nEa       তিনি m=      amar © |\nএশার যায়         Fa যান        এগুলো যাৎ ২ _\n<r\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 408,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 62,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 38,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:18:55.916Z"
+}

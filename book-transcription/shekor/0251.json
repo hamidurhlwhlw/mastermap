@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 251,
+  "text": "PB      _       i dS                  * MI               5 =          MN\n-       রঃ      yd     .            ই.\n|                  ~        তে জে     J\nFay                                              -\nLNA Pe                                                    ৷                                                      |\n-     |                                               f     না                                       8\nটে টা    fl\nEY      ড়\nidl ১২ ay   !           4                                        |\nFara won                                                     |         3                                         |\nদা\n-        |                          H    we\nt              :                                            |       :                                   |\nলিচের কোন ধহছে | ;                                                     |            |                                         |\nast                      :                                                                            {            i\nOF থাকে ।'. ag  :                                      |       B\noa                                             |        5\n' বাকাটি 'বায়াম্র দিক | :       i\n7 হয়েছে।         :\nট            ;                     ্\nal             NS\nসংল্য     :      |\nLibpa   i                                       |      :\n2] ১৮-১৯/           ;                                                       |         2\nFORA      ;\npe\n০২                                        ।     |\nwe) 27 |                                               |\nরি গোগইটি হর |;                                    |\n|                                         J       i\nJ             ৷   =                    নেন শা                      |\n¥       Sof?                                                                 |\n",
+  "engineConfidence": 46,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 15,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 38,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 88,
+      "confidence": 46
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:57:46.410Z"
+}

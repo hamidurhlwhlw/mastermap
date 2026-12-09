@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 418,
+  "text": "MP)                                                                ৪২৪\n— ০. | বাল\nতস্মে ঢালা            TF TF biog] BHR A [aa gyরম\nচন         =                   =            a\n     FET Fo.\nসে জকবলচন্দন, MR | শুভ RA 4a            Bg “TE ন                hid\nTE Ng ay\naw                           =                      করা য়           |\nমগের FF            AE দেশ                  ww a |\nEl i         Tm          Tw ~\nজল                                                             —\n\nIm mma\nসেদে TWH লল্য | 0 লাভা                      T= দোসব           ভয়ানক লে Ra\n৮১.                                _            যার লাচি ola | Ohi TOE ER\n\n I মধু wie fm          TARE তাহা | দুম সান্মবা aw\nচু জার চারের ছা\nTOE মায়ের              FAB নেদনাতেখ\nপুত্রশোক                                          Lo aE বৃড়িয়ে বেশ        ক্ষ সময়ে\nTA তেল AN, | পরে পরে JT          [Teron           পদছ্‌ বা নেয়\nভ্ডাজ্জা                                        বাজি.\nwits মানুষ           WE ন্যাকা         বাগ বোয়াল       EET\n:                         উপযুক্ত Fond                                           Rg\n{afer             Fara ললা afi      The bea Ta HWE __\nore                                         Fran @                চু চয়কাৰ BE _\n:      “TE           Eth)                    7a oon al বেড | এক সিনে সৃং পথি\nLL পা\nTA FIR করা    af vom                       wm\nwas | RTE               রাব্ণের ডিতা          ছি? অশাস্ছি_ __--\nELE]        I=        >         Trac TT রা   বম পিক\nRTE স্রামন       আরতি atta             ATT           ifs ye ©\nTEES IVE           TRI AT                                  জে,\n[wm উপর arm | Time Bw সবলের        Taso ছা | Cert\n-                        meri                         Pe CE KL oy\nI= FATS Fer | An বা' RA বৃহৎ          TE | 9 কর্তা;\nদাম               lid                 অন্ধ ক্ষ কলা __  anf? pe\n[Er | সানু                           বন্ধেন্ব টান     ca\nস্ব পুরে মিন ava | ved                   men      Cedar\nলে                                       লাগে টাকা দেবে     চাওয়া বা\na ল্য Bm কখায         =a                      গৌরী লেন            লাকা NE\nললে_ _ RS                        ow ora Fee\nwa Fen                  own           dE\nকমালে ANG ভয় | (AR লক্ষ, সেশালে          \"nats জ্বলা     AN\nসেখানে বাক য় বিপদত়         TE পুরু       চা  ;\n==                                                                   ক\nকী\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 431,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 57,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 38,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:39:38.477Z"
+}

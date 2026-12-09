@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 278,
+  "text": "a]                                 ২৮৪                 মা   |\n“ওরে A GTR রতনের যাগ STH 00 TT 40 From cv my         |\nHa (PG 400,                               Veron\nক won                      ow TES                                       !\nno                ঘ. W- go\nft বাংলা = Fen (AW OF ছয় না? foEE RE 0s  Fo   |\nফক্স                          ER\n\"a                         দন\n\n3. কোলটিই নয়                                                            চক,\n\nUEC TUR পন্দের BT? ea cont FBT 0 od peta sag      র্‌\n\n&                 ৰ্. জোছনা\nগ.পান্স                        খ. কাগজ                            [So\npow an A ols ERT on                     ’\nফ. ভার সমান                  খ. তার থেকে STEN\nপ. ভার থেকে উৎপন্ন            TE সুবন                         any\n$ চন্দ পন্দের TR কূপ. perdieivowd\n5%                bm\nগা. 5S                            a চন্দিমা                                  TR\n$ কোনটি awd «ry hfe rrireR Rr A Ra এ\nকু চদে                TH\nগ,লক্ষত্ু                     G me                            bi:\n¢ নিয় ফোন শব্দটি TR ba Ree\nক. WW               +, fsi\nগ.কফল                  ঘ্ন্দী                       wd\nক নিচের কোন শব্দটি Tar pric aro wed\n“us                    a. =f\n9, wes             © am                  Alo\n§ কোন শব্দগুলো EWA fe %$ yn foe od\nক. আকাশ , বাডাস, চাদ          স্ব. Wy, Tre, তামা                      রে\nগা. ডাব, বুক, পে          ঘ. লুঙ্গি fig, পাতা             had\n4    ফোনটি তদ্ধব শব্দ নয wre)\n¥, 9                      «FT                             চবত।\nng                          RT                              রে\nun) দেশী শব্দ : বাংলাদেশের আদিম অভিবাসীদের (ঘেযন : কোল . Jal প্রভৃতি) re oe\n3 Fo উপাদান বাংলায় রক্ষিত হয়েছে। এ সব শব্দকে দেশী শব্দ শে রিprey\nTe: আড়. ওত , উন্ট। fs, 7, কালো . wg, খেয়া . খাড়া - খোটা পল, ঢা\"\notf, orl, চাডল , rors, Sta, ভাশার, ডিঙ্গা Fat, আড়, SF ঢোকে”\nঢোল. পাঠা, পেট , ভিড, মোট , নাবিকেল্ম ।               5\nTER য়াথা ভাল             &\n২ ৯ |) জেসেয়াখাভানল AP For\n",
+  "engineConfidence": 47,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 453,
+      "confidence": 47
+    },
+    {
+      "rotation": 90,
+      "bnChars": 44,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 30,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:10:43.164Z"
+}

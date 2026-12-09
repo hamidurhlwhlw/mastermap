@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 360,
+  "text": "১.৫]\nদর আট\n$ কোনটি woe ed RHR LR TRE Trg\n\nose\nক, কোক্লিকরি         সখ. রাতক্ষাখা               se\nগ. ছাটেবাছনকে           x. শেনিদ্বদে\n\n& পথে ও OTOL = পথে AE এটি কোন সমাস! [RGAE oT Bow     ed\nww অভ. oi                      TE oy\n3. feo               ৮১৯৬\nof, Tega                           শখ. aden                                     :\n\n& was Te পদাটির সঠিক ব্যাসবাকা কোনটি? WE arn 3 মা rE 1\nFava der ont Rm)                                                                                       ha]\nTWEE                   ৭. FUE খরচ\nET থেকে খবঢ             ঘ. FR বরচ                        fu.\n\n$ কোনটি ew wT উদাহরণ) RAS)                                                                  M\nক্ক,সিংযালল                         a TELA\no. কানাক্ানি           'ঘ. গাচ্ছুপাক্স                ee\n\n& “দম্পতি বেন AOR উদাহরদ? eds ATS TI Mister চাচাত wl ১০১৬\nERT)                                7. fie\n1 TRY                           এ. THER                                 Tea\n\nক conf VA সাজসের SRI METER NO. যার RE de\n+ দম্পস্তি              + মহাবীর\nগা. নিটোল                            ঘ. গাতিনিন                                     ms\n\n& কোন wR দ্বব্‌ সমাস\nক. সিংহাসন             + TH\nপ. শ্রভাত                                            ঘ. TE                                                          ইউতরৎ\n\nক ফোন oT I FR es 5 559 ৭\nক. refed                     x, rE\nগ. ITI                      এ. েনয়ুদো                                    FAN\n\n+     aes পদ কোনটি? VT Ec ae রক ১৫\n\n.                           ER\n\n. wife                            মম  pha                                      LL\nam Ww AHI CTD jw ইরান ৫ স্যর Fe ই TW TPT wi\n২. বাড়া ও মিঠা                              ড়া\n\n$     গ. কাচা fam                     য় ivi fer                        LL\nযা.                না\nযয  SUT কোন wd Wp (ছা gk সেল rom x Fre 2. গা                                 «\nps  wed                         © Fuck                                       —\n\n*            ria                      7. farmed                              se\nfeao, By oe দের মন্দ ff CF tl\nTo                               রত\nগ. Pe             বদি            &      M\n\n™             দ্ব. অবাগীন্ডবে         কী      Ld\n",
+  "engineConfidence": 44,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 360,
+      "confidence": 44
+    },
+    {
+      "rotation": 90,
+      "bnChars": 31,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 27,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:32:36.437Z"
+}

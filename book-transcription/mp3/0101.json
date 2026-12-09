@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 101,
+  "text": "gp\nsew\n+   বাংলাদেশের প্রথয MATS .       মেন যা                A fry\nvpn পা ions takai\n3, JAR            a\na সমাচার >                র্‌ ক\nনা এরিকান্টি কত সালে IAT        পেট\nক. ১৮৩৯ সালে                    দা LL TT চনে এন           ডর «\no ১৮৩৩ হালে          ২১৭৮০ সালে      LL TTI\nyoru দর্পণ প্রকাশিত য্য-         . ১৮২৯ লালে\nক ১৮১৮ সালে         ARETE ৷ Fon be এ      চূরর:ঘ\n৭১৮২০ সালে                      সব. ১৮১৯ সালে                এবং এদাওগ\n। অসি\nনলের পরব! লে বল hee Sea eo it         .         wa\nব testa                     Fob ma fussrn\n+    ৭ কবৃশোধিনী                       A, সংবাদ TI            ol\nবাল ER প্রকাশিত দৈনি        সব. নক্মদশন\nক. নিগদণন          দেনিক সংবাদপত্র কোনটি ? Revs                LY\n+    গ. সংবাদ ara                  ৭. লমাচার দর্পণ         ELT\nAT সম্পাদনায় সংবাদ গ্রভাক্র'   ঘ ত$বেথিবী\nSAV প্রকাশিত TE fe                       উর: গ\n—— “frm Fobra সম্পাদক          oo\nnr. RT ধনের et 5       ছিলেন ফচ লং ফরম কলম সদ\n. #99 AT GE           লক বাম লায়ন বায SEW             ET লঙ।\n+     of ETS মত্ত                    [ey    EFA\nCRAB পর্রিকা                    ম. Wg ton\n২: ১৯৪১ mn  ow প্রভাশিত T.-H                Co\n+       ১৮০০ সালে                  ব.১৮৪২ সনে\norবেখিনী' শারিকার সম্পাদক [ই  স্ব ১৮৪৩ সালে\nIe                            ছিলেন + 1:১৯ মদদ                          Lo]\n3. $m ag                         লা গর on AW eS\nনি    bid faz                  স্ব. আক্ষধসুনার দর\nফুজেনেত বৃষ iden অং বত aor                Ba\n~                                  !\nN Tom    Ff 3 nb, 1 ইটনা: jo\" oA Tv ST TE FACT\n+    digi                      +. Fre we\nকয প্রকাশিত                uw TE\n7,                       ad\nwom         শরথম বাংলা          চর: ৭\ny mam                       fips কোনটি? চট ২২ লনমি ঝট GTR ৭\nNahi                    . ঢাকা সন্সশ\nণ MAR 0 সম্পাদক Phils                            Tae:\nN  পা'রীচাদ Re A FR 2 of]        পাএরা oy তা শক\nim ঠাকুর                1 feng VOID                                R\nঘ. mia চৌধুরী                   wy   রী\nSN\nK\n<\n&\niS\n২০.\n&\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 545,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 39,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 43,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:32:21.170Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 77,
+  "text": "La)\nMeL TT mm\nব্লু প্রতিচয্যাপেভাগূলার spfiveery\n=         পাছা CHET পরগ্োতর\nনিচেষ কোন ATR আত         = ঢাকা em কাএন igre\nক nm             1 Fup Af                      2\nPTA          qe fag\nog? বকের উপকথা' কার লেখা? FAT pee                hall\n&   ক্র, মালিক বন্দোপাধায়         3. \"FEY bli\nZEEE ET       x. FES among\nরদ সকার FAITE ছোটগন্েন পা? তলা যী সেল ৬৫                    hal\n[J   ক. Zan AVC            ¥ শহীদুল sf\n৬. গোনেন চন্দ                A= Serge হল             pe.\nLJ    FART BTA গড়ের WS কেঃ BT (ঘন ধর: dove\n». ams আলা                      A TER at\n4. oT] রুপদ             TT আলী fan             3\n¢ TEE A ভার oT Ev ও রানা mop                        wa\n¥ TEA রায়                 A, netfee গে\nif Bits সেন                 x. দক্তিণাবঞ্জন fm                    Porn\n¢  'শাগেছিহাসিক' Ted রচয়িডা কে?।এব TT Si AA rr a5. %৭\n₹ ia বন্দোগ ধায়            সদ. FER বন্লোপ'ধ্যাযফ\n« Nrq BFE TWEE, শওব্ত এসমান                  টবে:\n§ mre fer ফী AS রচলা MEA? cozy Rs\n3 mre             A. ping\n7. arta                               সখ. কণফ্থা-ডপকৰা                              Ir\n[rel\noff Wh (১৭৬৩ Ji)                  Uy RTE না TERS\nVocabulary {<r - Safi শব্দকোষ           nN  ——\nPT BR We (১৮১৫ খ্রীঃ)                 Sf _  _\ndh (rer wy                  El ui ._. __-\nWHপণকোষ_                           lec EST . __ . |\nপদ বাংলা বিসগাস না rds we অলিধান           ae TCC              =\nLAGI বাংলা অকডোমি থেকে প্রকাদিত | Aeon Db\nSM afer zur অভিধান ___ 8 তুদদ গর ১ এ\nবানা গাদনদক্ষিণ্ত men অভিধান       Ey —— 7]\nTy বনিইংরেন্দি বলা we        J fc যা চি\nবীণা বানান অভিযান                  OE ——\nTO যশ ভাষার wom | SAPS —— —\nFors Seam | TE RT            ~      -\na\niS\nSl\n&\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 410,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 31,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 31,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:26:32.400Z"
+}

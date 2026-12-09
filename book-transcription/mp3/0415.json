@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 415,
+  "text": "nay\ni                                                                 বাংলা HEE\n71Fer [ নিসপেহ iffy,০৫ EET | অজ চাপা™\npi)                         :       TI _   halal\nSRI [i Ee\nWATE     [০৭১           EE EET        IAT          K\nরেলে ES ig Tas\nney ২ পাড় আমন    ডালা         \"Gra, নাক\ngot হাতল | Saiz পালে |        li vd        In,\nron aw সাম্মানান ACT          | ভাল / দক্ষিণ      | Ld       —\n|om        Facet]       |   , YET Ame 1          4\nat rr |] ডিবেড়ন্বেহতল a\nTm oasis TF | দমে লা WTA TATED        | wea             |                     |\nhd          cies           P| জানান        EI\neres      RPT            কুরুরেল গুল      TIE চীচ্দ\nদেও ও ইনজেকশন\nTMI | ex aT                  Ga faa           Speco |\nfem HITT দোয়া? Fane: বন্ধ       [oe wel  —ed           i]\n:               EEL]  =pরা\n(Bad 4m         FER\nLE vi — deaw    N     |  -        | যার কোনো মূল্য A\nCy Fr নখে] [এতে শন KL\niim সাব | [sw ঢাক এ oe | rem\nIE Tambien       [omen | অভিশ্য় qe গাড়\nVRE | lA -|  | লোঢদি      | va Aa\nfc\n[hd          I              a > |]\nCrm men —|    lo #6     [ STN Tam\nee Tv      zor mam             t aa       BE]om |\nডেম — af Ps\nES irom wml wa ae TT    [ আমার ?   — | সের কৃ গুভবে     i\n py          দহ            Poze      Tra    7\nin নিলে ase mmr | TIRE Taf ng da          |\noy | Soe নিচ্ষা দেখা | FOTO ER এয়া _। অবিনাঞ্জত কল 1\nতা তায | TT ew | |\nHay      করা   |জলেair te ভন  |\nTon gh  Sd  রা |    on         Lore 7]\nEre ai Tete —]    from on siz   www ””\nBrom Temi | ww |S          |\nECT stein cn |   fEAE —\niran == heen iv | ক টা] aw Tomy\nLr Er a I |\nrope       EE RO TI T= SA\nog                    উস মাং ।\n-.\nরে\n&\n&\n",
+  "engineConfidence": 37,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 243,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 41,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 40,
+      "confidence": 29
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:39:26.513Z"
+}

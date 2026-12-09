@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 56,
+  "text": "বায শাহ\nM2 লা নেেদেছ ১১\nwww.bdniyog.com\n+ Your. বাংলা furan avr সার্ষক frome বা        has\nYr ws এরি রন কারেন।\nপ্রশ্ন Lief, wef এবং OT সূল পাখকা কি।\nকক 1 Rags গরীরভয় /\nবায আটক ও sv Tw কি।\nWen: aw ler\nig প্রতিষ্ষোগিকামলক পরীক্ষার soy         A\n¢ Wen ROR A AR গ্রাজেকি WOE So কা দিম এম-গান BR sh থর ci\n00 208 বল ERE TOE ORY 16 0 বাচা ৷ ধর? যয? Peabo [EF\n[CE LET BRE Ee                               ’\nক wep           ৭. ¥TR SH\n«uy         uf               LT\nক নার কি সং RO WE ॥ ধার) লাদ a,\nwey               +. বযবালটা\nv  লগ. মাল               স্ব. Jar                       LP\n1     RECHT evils কোপা) ই এব em Tye ৬1.\nক. মিলতে       hE ol\n=m         mE\n.                         Tarn\n$7 বংশ সাগিত্ের ew 3ড্খাসিক aveAH NT Mn লা\nক্স                                        ULES\nhd                      Yr\nLd    TT কতে কি rs oem fo                       Tey\n2   3\nby ০০,১৬৯            *. Te Sree নত\nPR                         §. Fed 2% বিদেশএ নাজান্ুক =r       :\nby AdTE -- যা জমার খাও তুমBL   ne Ba\n« oy                 VB mm\n¢ ewe we            hung\n:    এবং কারের              |           Eo: ¥\n* bir mien ই” ~ “১৫ যন, cn a ik যনে এর\n৬ LE         নদ\nকলকাতা? প্রথম                Studi.\nব. ১৮১৭ শালে পারেfay                  bi\n৯ তাও সে            ¥ ১৬১২ সালে\nTOT TEE Teg apy oy Edy                                     Tr. ©\ngvnigsio এ                TR না প্রথম ছআসে। lag স্িডিপ\n৭ EX লেট          N Scag                                IN\nনা যেকদে                     wr ©\noS\n&°\n&\nIS\nSl\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 325,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 18,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:22:27.249Z"
+}

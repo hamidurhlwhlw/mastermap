@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 1,
+  "text": "A বসত, ্রালীমনারি গ্রীক্ষার নতুন সিলেবাস অনুযায়ী রাত\n১:    * রিটন] 0) 00 corn TENG AR\ni * Biv fomictRes * শিচত বিল\n-        ‘              ——     -\nBn        RF তকতননা সহায়িক\n গেপরীক্ষা         0             বিসিএস Rewer\n[nm we                   EH rte Pyeng শিম\nবাংগা ভাষা ও সাইতা | of          \\        Fan cheb of BCS Expert - Shakhawat\n.        r              HALE me\nan    JRA Wy\n2    J গ্রে বিডিনিয়োগ.কম Fy\n3)           —     হাতের মুর্োয় নিয়োগ পরী ্ষার সকল তথ্য\nConcept & গাগা\nDr. Mohammad Shakhawat Hossain\n",
+  "engineConfidence": 48,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 154,
+      "confidence": 48
+    },
+    {
+      "rotation": 90,
+      "bnChars": 11,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 12,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:10:48.318Z"
+}

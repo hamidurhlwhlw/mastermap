@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 102,
+  "text": "তলা\n১০৮                           সর\ni           J BT Te ew ay,\nts; প্রিক TEE                  তা\n*   von            ! ১৭ TR SE fg\nLan J id ৮ pn fri আহম্মদ      -\nM     fo caer GERI EC হোসেন rT     }      (৭.\nলাস              pA    গদ্য Be RFE Te fry)\nগ. শেষ ভ্রঘুর de     afore rTP\na         . a                                Lo\npon                          .                  ঘসা EF ১০১৩।\n» সুর  firs of FR-FR €OR4 TR 0\n৬ coon?                    ¥ SFR                                ug\n=, wget         hats\no hich                  nz or!\n¢           3% i fim =      3 HOF                                                 _—\nরঃ                ক AE Ee ০৫\nar        a     সম্পাদক fee য়তদের AOE AE সাত: ০\nM                                   4 Tord 98                            বন\n>০০৭                 ম.দক্ষিপারপ্রন fox রর\n          বা wi                  wd বে; oy\noy                        - foe কোর\n*                   -            ®      7. ১৯১০ সালে                                         চরণ\nক.১৯০১                ua\nগ. ১৮১৪ সালে              Rd   oor Fo. ph a       vo\n¢ সযুল্ত পত্র য়ংলয ভাষা ও ces          পরিচিত? রেলা\nপপ!        AT আলোচিত বনা সংকলন\nxbainor for dom       by লা স্টরপনাস ও লা          hah\n+     পে ane ph How sore Tw ome কোন পরিকা fae ANAT\nরেস wT ay\n*. iw            1. am                   কন\nগ সবুজ                    ঘ. aE                 |           ir\n& Te ৰোন Ss sve wrt frm রেখেছে ?\nলন\nক. লমুভাছা             1. চলিত Em                              i\n. আচ্লক অদ্ব        ছখ Sey         জা   A\n৩ Ww wis shes ভাষ্য TV Ten ফ্কোনটি? ক্র ee i টো রগ!   oF\nসাছি          Te,                    5\n-                  নর SER কোন পরিরষার ere বেশি? oi wr\nক. সমাচার mda                Mh                          ee\nবা   সাহিতো কথ্য          da\npe                   VTE কোন Rare a an,\nIR               M                 4\nপদ বালদিকলম             Pw\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 320,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 37,
+      "confidence": 31
+    },
+    {
+      "rotation": 270,
+      "bnChars": 39,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:32:31.646Z"
+}

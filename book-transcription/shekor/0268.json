@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 268,
+  "text": "|                          ২৭৪                                                                      TO 0\no 'লক্ষণ' শব্দের প্রমিত উচ্চারণ- [সোনালী ব্যাকে সিনিয়র অফিসার-১৮/\nক. ET                খ. REF\nগ.লোব্খোন                wT                        [SY\n৮. CA IR যুক্ত হলে যে ধ্বনিটি মহাপ্রাণ হয়- 11001. Hy জি, |\nক্ঘ             4.4                  kK                                 5\nLA                               ঘর                   রঃ                 ইল.                                                                                হু\n৯, 'আসমান' শব্দের 'স'-এরউচ্চারণ হলো- 31331. সিদ্যিব মফিস্যর.১%]\nক্‌ণ্টা          ব. TE\nগ.দ্ভ্য            ঘ. FE             চল                                  ও\nযা                              =\nso aren নামিক্য ধ্নি- [প্ররাসী কল্যাণ ব্যাংক লি. অফিসার-১৪]                                                                                                  g\n=, তিনটি         « চারটি                                               E\nof ণাচটি       v. wife         Wy                      £\nen : বাংলা A A পাঁচটি-ত, ঞ,ণ,ন,ম।                                                                                                                                  8\n3, OTE WHET একক কোনটি? [রাজশাহী কৃষি উময়ন AE সিনিয়র wey)                                                                          |\noof            খ. স্বরবর্ণ\nগ.বাঞ্জনবর্ণ                        ঘ. ধ্বনি                                         Lo\n১২. কোন বর্ণগুলোতে মাত্রা হবে না? বিশলোদেশ ব্যাকে অফিসার-০১/\n3                         ক. এবংল                 খ.টএবংঠ\n2             গ. এ এবং এ        FART            I\n|                                       forgave তর্তি পরীশ্ষা\nBr                      ১. 'সুন্দর' শব্দের প্রমিত উচ্চারণ কোনটি? [ঢাবি (খে EHF পুনঃ) ১৮-১৯/\nক. শুনদোর         খ. শুনদর\noF                  ঘ. শোনদর                         উজ:\noF যুক্তব্াঙজনের বিপ্লিষ্ট রূপ কোনটি? [ঢাবি (ঘ ইউনিট পুনঃ) ১৮০১৯\nTHT          খ.হ্+ণ\nগহন                    ঘ.ধ্+ল                           a:\n৩. 'আহবান' শব্দের ধর্মিত উচ্চারণ! (ঢাবি (1 ইউনিট) ১৮-১৯]\nক. আহোব্বানু               খ, আওডানৃ\nগ. আউডান                  ঘ. SST                       টয়\n৪. বাংলা ভাষায় “ত' যে ধরনের ব্যাকরণিক উপাদান- [ঢাবি (৭ ইউনিট) ১৭১৮\nক. উপসর্গ         =. wm                ‘\nগ.প্রত্যয়                         মঘ. বিশেষণ                               টা\n\\                           ৫.  hid সম্মত সংবৃত TERY [ঢাবি (খ ইউনিট) 39-567\nরত                         ঘখএ                                 Ki\n|                   1.9                     3                           wo\n",
+  "engineConfidence": 58,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 27,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 201,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 662,
+      "confidence": 58
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:01:10.475Z"
+}

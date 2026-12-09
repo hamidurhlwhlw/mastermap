@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 251,
+  "text": "লা oman\n। smn RTE পট\nকাফলফান                  F- 343\nদল         NE=F 4a           Py.\n| রা পণেন সংঘ বর্ণ কোন ef নিয়ে গঠিত! সম 1 A তে দিম on\nPL)\nFRY                        ToT\nv.61             4.313                Pro\n3 wT ফোন দুটি বর্ণের সংযোগে WE fra oR চর ১) va £3 Tea\nsan fie BREF HER $205 3 TARA দানে খানা গন min dy\nFRY                   €য়+হ\nগঙ্কুস্ম                   TEE                       fom\n§ wT ডালে কোনটি হয়? টয় ক Ee গুদে স্কট a!\nE+ T                  LFA\nva.          .        TA                      Lr 2\n+ goad cad eR aft মিললে AS হত? Ee নয ৫৪ mo\n10a                       Amr ®\nnoi.0                 n+ D                    চর\n$ মে হে Th TIE W বুগধধর্ণাট পতিত, হয়েছে, Crom BRAT To. ow আমা দেন\nজজ AT OTE 0 TR ee)\nmE                   CREE\nAT:                   TE4 3                       ea\nএ ক্র\n|| fer পরিবর্তন |\n\"সম BAK FAT জন্য না অন) ফোনে ET পদের WD পি এলে\nশে আদি TI | যেমণ-স্কুণ ১ বুল GOH TT এজ. SR,       '\nfl             .\nwae fuk 3 ite সমদ্ধ সমর STR FAT upd - বলি\n২ ৭. Pap SK 143 am যয vg Tea না Reed 3   pofed ।\nDem নিরীি, ক্লিপ » কিঙ্দিপ, ফিশ > fire, রত » 7\nH       এ ল্কোৰ.  শ্রেক ০ com, Or» মেবেব ইতাদি\n4+\ni   Sm — ক্রেন সময পনের শেষে FT EH তবাসে। এছ\" hai\nনম TR:\n:   Fo , (পাখত » or, বেক্ষ ? fw, সঙ ১ শর্ত Lil\nat                                                              আনাম           RS\nH   fii) : পরের Xare ম্রাণে hE জলে ঝিবে মুক্ত mo               ওঁ\nয় \\ les হালে we ATE EEE aS\nক. নাধু ১ সাত, fen > oF. TE      ’             &\n&\niS\nSl\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 357,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 73,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 38,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:05:56.930Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 207,
+  "text": "BH\nকোন AREF ১৯৭১সালের ১৪                                    Tm wey\n০০          biota ns car IS « svg\n3 fF AWE      ৭. নিল্যায় ইদিন            own\ncue গিয়াস ERE          ©. gta চৌধুরী                                              |\ngna “ঢায মানস' কোন জাতীয় an Fa                                           |\nFFI                          ২ sas      ১৮১           Tq              |\nগ. নাটক                : ow                            !\n৷ রক ay AAA রচায়তকো ii                           !\npare                ’       rd rf দর ইল ৎ         )\nx, জহির IA                পি                     on ভাস          !\nব.পরকত ওদমান           Ny মাতা                            i\nচৌধুরী রচিত লাটাকের       a      2\n|   hy (21        নায় in de gw sw এ পয             Smo\nLew nce            CIT ew      pall\ngeil          w Fret                         in\ngat উতিযাসিক নাটক?          রর                                     \"n\n7 ofr     তক? চক RAG 0ST ff die sv fail      I\nদ. পণ্বশীন মুদ্ধ               A, AE                   Lh              | \\\n৷ কোনটি              খ. TATE AR                      IA\nক ud চৌধুরী রচিত নাঢকপ্রবেFi             [1             .\nএ. নীলদপণ             ¥. IEE                           i\nJ,ars af            on      I\nA            ITER rw si TH আয যত           ’           WF\nww লটবটিয় wi          1 fafarsm                                  .\n\n4      = কে Te     00         ve v        ‘\nhoi app : de) i SOR ফট কলনর         ;\na sg চে না SEAR তমা নক বং\nক দা         রা তা বশ দি ও জমে fi\n\nLE\n  My amamm      N. ৭ ae                           .\naft                    SLRS]                     i           .\nপে li fe আঃ os Sm man!                      টুরর:ৎ           ॥\nসা\nটির                        Fen\nRafi 0.0    Firs fem ও wed ava wd eve i) wmf         ,\n* fay     y +7 5 Typ ka তথ fT oe) SVD দা FPR ১৭            ’\nEw      _            খ. বসত\n১৪৫২ SITET        আয. সিপ্য্ছি GET          san 1\nLL ith ফেব্রুয়ারীর গটছুমিতে রচিত RhinePLY        ;\noye ref পরpap\nTS ey            PTI 1২5                         nN\n+            ier 11             ae      &\n§\nWF\npe\n",
+  "engineConfidence": 39,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 306,
+      "confidence": 39
+    },
+    {
+      "rotation": 90,
+      "bnChars": 53,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 43,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:56:42.981Z"
+}

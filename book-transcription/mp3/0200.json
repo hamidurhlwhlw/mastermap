@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 200,
+  "text": "২০৬                           ৮৫:\nআপ ্ষী পপ শশা শা শে শা\nত্\n.                     A Harr —— সস\nমসলা শশা রা SEE           ৷     BN\n৬ fs Trew একাধারে হবি ৫ ATE                            @ 4   1\n=        ¢\n| rennet ars TRO অবদান      Aven           >\nHarm      & ¢ cides [CTY হিল AF TEL ও বাসন iia\n|              ৬ ofan                         + আশায় বসতি\ni            | ৭ a হরণ                        + মেঘ IT চৈতে TR\n1                ক্সরাদুর | _  _  ___  ___ _\n[=      Tem                        * (KT পারের ছেলে      BN\n[Em        + জরদ্দে নীলিমা                           eTH যাপের AE |\nবিভিন্ন aferatior         le Lc\n4 ছা ee ক্লবামচটয় afew কে A AT TER লন; Cx Sram vival\nFAR Ao NTR ER TN TE Sa\nক. ক্ষাহ্‌সাল Tia                , JIN TIA\nnT রহম              ©, মৃলান্ SY                     চ্জঃং\n4 মেদ বলে চৈত্রে যার IMMER কাঁবি- WI জলে গম নয় NOTE ১৫ 37d NGG\nঢায 811 হয MIs তাহ বদলির চ ETE nt চর\nERE En           *. জাচ্দাদ TER\n«wT TEs                ©, শহীদ Ted                          LL]\n& কোল কালী mer TITER বলা নয়? বান জগত ৫ প্যান ১৭\nLR LETT]                   * ERE\n\"SIRE                    T 33 গান                        Ll\nকৰি জাহসান সাবের sew বৈশিষ্ট্য কি? aod geet পাত\nLC FUSS               ও ad FIR ও TISTRT\nTIMI 6 RET হম rye 202 ভবনে!       Fawn\nক আহলান হাবিবের কোন কবিতাগুলো পাঠককে সহক্কে আবৃষ্টি কবে? দেনা em Re\n€ ATER ef            ¥ লোডুক mz shy\n* Anis বির।        © fern 325            LL\n*      সারা দুপুর' ঝাব্যটির THD ফে? Tre দ্ন্‌গ চালা লা Gx:\nWILE Iam          3. WEE. হী                  Fl\nn, গাছে নী Ere           ₹€ Sw                    La\nbh Ei\n$F কাব্যের রচিযনততা কে 2 ER rr re কা\n(ক) i pew চুসলায়       (¥) আহসান 30m                       re\n[শ) চ্কানদ্দাএ arg umes      (3) হাসল ofr বৃহয়ান            by\n&\n&\niS\nSl\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 436,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 40,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 43,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:55:09.194Z"
+}

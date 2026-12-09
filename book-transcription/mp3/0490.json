@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 490,
+  "text": "মত সম\nEnd                            a\nn  অথ-স্রামঞ্জস্যহীল PE                    ২44840970০9.com\nটা  গে A কাঠরূণে az হয়।\n            TT FATS বাবহার হস্ত\naw      1 ERT Awe ভ্রানদ্দ হল\nhi      ? তাহার প্রচুর আনন্দ হইল ।\nWWE হস্তীটি SER em,\n5      £ WHT zm ge,\nWOT  : ছেলেটি TEE ad\nug       1 DEAD xT ad\nFOE 3 AE STE স্থির 5 তয়হর।\nw%       1 TUT প্রতিভা দ্থিল SF imme\nwR: dE খুব কঠিন ।\nপগ্ুদ্ধ      3 few খুব Ede\nLd     ? NRT UR বপন করা হহল ।\noF      t wR oT রোগন EA চট্রল ।\nTOG $ SEY ছাত্রাসর ST,\nপক্ষ      4 STR হাত্রদেব TE\nআগুষ্ক    ? এই TO ছাত্রগণ কর্তব্য Herm ThE\noR      3 এই মন্ডায় Yam Fé নির্ধায়ণ wf\noof  : আমা উড়তির পথে কুঠারাঘাত করিতেছি ।\noF       £ NTI ইন তির FETS কবিতেছি।\nWw Te Hen\nspe বাঝোেয লি এবং বিদ্ময়সূচক বালো কী হাব ।\nwag 3 FRE অজ যানে?\now        £ তুমি লি IE যাবে?                                     এ.\nvox tt Eres বিপদ !                   .\nos    1% wc বিপদ !\nসর বিবিধ owls -\nwow: বিছান gd wee প্রষ্ঠকর।\noF 1 foes gd sew শ্রেষ্ঠ। (সর্ব২ণে WEE: tm মুখ অপেক্ষা শেষ |?\nmE ১ আপনি TET আমস্তিত ।\nপন্ড      t আপনি সপ্পরিষাথে ITE ।\nog     £ Wife লায়োস্থানো বাফো প্রার্থনা করি\n«5      £ আগ oma IE wd বাকি ।                               R\nTHe $ TORR স্লার Fee                                   5\nwy     £ we স্বাস্ত বাড়ি fees ।                               &\nঅশুদ্ধ 2 AFR প্রতি ছবে ছবে TEER *                       &\nos     ॥ ETT HER TR ।                          &\nAVE 1 আলেন্ট wim ফোলা wT                               &\nও Wek ভোজন vw os লোজ্ন করলাম॥ এ\nকী\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 473,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 21,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 17,
+      "confidence": 30
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:45:16.889Z"
+}

@@ -1,0 +1,397 @@
+{
+  "exams": {
+    "primary2023": {
+      "label": "প্রাথমিক সহকারী শিক্ষক নিয়োগ · প্রথম ধাপ",
+      "date": "৮ ডিসেম্বর ২০২৩",
+      "short": "প্রাথমিক ২০২৩"
+    },
+    "ntrca17": {
+      "label": "১৭তম বেসরকারি শিক্ষক নিবন্ধন · স্কুল পর্যায়",
+      "date": "৩০ ডিসেম্বর ২০২২",
+      "short": "১৭তম নিবন্ধন"
+    }
+  },
+  "questions": [
+    {
+      "num": "primary2023",
+      "q": "২. What type of noun is kindness ?",
+      "o": [
+        "ক) Proper",
+        "খ) Common",
+        "গ) Abstract",
+        "ঘ) Material"
+      ],
+      "a": "গ) Abstract",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৭. শব্দের ক্ষুদ্রতম অংশকে বলা হয়-",
+      "o": [
+        "ক) ভাব",
+        "খ) পদ",
+        "গ) বর্ণ",
+        "ঘ) ধ্বনি"
+      ],
+      "a": "ঘ) ধ্বনি",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "১৩. An ordinance is-",
+      "o": [
+        "ক) a law",
+        "খ) a newspaper",
+        "গ) a manuscript",
+        "ঘ) a book"
+      ],
+      "a": "ক) a law",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "১৫. The word 'respond' is -",
+      "o": [
+        "ক) a noun",
+        "খ) an adverb",
+        "গ) an adjective",
+        "ঘ) a verb"
+      ],
+      "a": "ঘ) a verb",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "১৭. NCTB এর পূর্ণাঙ্গ রূপ কী ?",
+      "o": [
+        "ক) National Cricketers Training Board",
+        "খ) National Curriculum and Text Book Board",
+        "গ) National Curriculum and Training Board",
+        "ঘ) National Communication and Training"
+      ],
+      "a": "খ) National Curriculum and Text Book Board",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "১৮.   What is the bengali meaning of 'time is up' ?",
+      "o": [
+        "ক) সময়সীমা",
+        "খ) মূল্যহীন",
+        "গ) সময় আছে",
+        "ঘ) সময় শেষ"
+      ],
+      "a": "ঘ) সময় শেষ",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "২০. Identify the correct spelling-",
+      "o": [
+        "ক) Perliament",
+        "খ) Parliament",
+        "গ) Perlament",
+        "ঘ) Parlament"
+      ],
+      "a": "খ) Parliament",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "২৩. 'কাক নিদ্রা' শব্দটির অর্থ-",
+      "o": [
+        "ক) কপটনিদ্রা",
+        "খ) অগভীর সতর্ক নিদ্রা",
+        "গ) কাকের নিদ্রার ন্যায়",
+        "ঘ) অনিষ্ট চিন্তা"
+      ],
+      "a": "খ) অগভীর সতর্ক নিদ্রা",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "২৯. 'দিনের আলো ও সন্ধ্যার আলোর মিলন' এক কথায় বলে-",
+      "o": [
+        "ক) সন্ধ্যাকাল",
+        "খ) আলোছায়া",
+        "গ) সায়াহ্ন",
+        "ঘ) গোধূলী"
+      ],
+      "a": "ঘ) গোধূলী",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৩২. কোন ক্ষেত্রে বিভক্তির প্রয়োজন হয় ?",
+      "o": [
+        "ক) কারক",
+        "খ) সন্ধি",
+        "গ) প্রকৃতি",
+        "ঘ) সমাস"
+      ],
+      "a": "ক) কারক",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৩৩. নিচের কোন বানানটি শুদ্ধ ?",
+      "o": [
+        "ক) নিশীথিনি",
+        "খ) নিশীথীনি",
+        "গ) নিশীথিনী",
+        "ঘ) নিশিথীনী"
+      ],
+      "a": "গ) নিশীথিনী",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৩৯. A synonym for- 'synergy' is-",
+      "o": [
+        "ক) autonomy",
+        "খ) antagonism",
+        "গ) alliance",
+        "ঘ) conflict"
+      ],
+      "a": "গ) alliance",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৪৩.  'নন্দিনী' এর নিচের প্রতিশব্দ কোনটি ?",
+      "o": [
+        "ক) মিনাক্ষী",
+        "খ) সুন্দরী",
+        "গ) ননদিনী",
+        "ঘ) তনয়া"
+      ],
+      "a": "ঘ) তনয়া",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৫১.  কোনটি মৌলিক শব্দ ?",
+      "o": [
+        "ক) গোলাপ",
+        "খ) মানব",
+        "গ) ধাতব",
+        "ঘ) একাঙ্ক"
+      ],
+      "a": "ক) গোলাপ",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৫২.  বাগাড়ম্বর শব্দের সন্ধি বিচ্ছেদ-",
+      "o": [
+        "ক) বাক্ + আড়ম্বর",
+        "খ) বাগ + অম্বর",
+        "গ) বাক + অম্বর",
+        "ঘ) বাগ + আড়ম্বর"
+      ],
+      "a": "ক) বাক্ + আড়ম্বর",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৫৭. The correct spelling is--",
+      "o": [
+        "ক) Perceve",
+        "খ) Perceive",
+        "গ) Percive",
+        "ঘ) Precieve"
+      ],
+      "a": "খ) Perceive",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৫৯. 'বেসাতি' শব্দের প্রকৃত অর্থ কোনটি ?",
+      "o": [
+        "ক) বস্তু",
+        "খ) আশ্রয়",
+        "গ) নির্লজ্জতা",
+        "ঘ) কেনাবেচা"
+      ],
+      "a": "ঘ) কেনাবেচা",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৬১.  BROCHURE Means--",
+      "o": [
+        "ক) Opening",
+        "খ) Pamphlet",
+        "গ) Bureau",
+        "ঘ) Censor"
+      ],
+      "a": "খ) Pamphlet",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "primary2023",
+      "q": "৬৮. Which one is singular ?",
+      "o": [
+        "ক) Agenda",
+        "খ) Hypothesis",
+        "গ) Data",
+        "ঘ) Media"
+      ],
+      "a": "খ) Hypothesis",
+      "cat": "শব্দ ও ব্যাকরণ",
+      "source": "W3classroom · ২০২৩ প্রথম ধাপ; তারিখ: The Daily Campus",
+      "sourceUrl": "https://www.w3classroom.com/2025/11/primary-assistant-teacher-2023-1st-phase.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    },
+    {
+      "num": "ntrca17",
+      "q": "‘প্রথিত’ শব্দের অর্থ কী?",
+      "o": [],
+      "a": "বিখ্যাত",
+      "cat": "শব্দার্থ",
+      "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়",
+      "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/",
+      "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"
+    },
+    {
+      "num": "ntrca17",
+      "q": "কোন বানানটি শুদ্ধ?",
+      "o": [],
+      "a": "উপর্যুক্ত",
+      "cat": "শুদ্ধ বানান",
+      "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়",
+      "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/",
+      "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"
+    },
+    {
+      "num": "ntrca17",
+      "q": "‘Invoice’ এর বাংলা পরিভাষা কী?",
+      "o": [],
+      "a": "চালান",
+      "cat": "পরিভাষা",
+      "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়",
+      "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/",
+      "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"
+    },
+    {
+      "num": "ntrca17",
+      "q": "‘প্রত্যাবর্তন’ শব্দের সন্ধি-বিচ্ছেদ কী?",
+      "o": [],
+      "a": "প্রতি + আবর্তন",
+      "cat": "সন্ধি",
+      "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়",
+      "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/",
+      "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"
+    },
+    {
+      "num": "ntrca17",
+      "q": "পৃথিবীর সমার্থক শব্দ কী?",
+      "o": [],
+      "a": "অবনী",
+      "cat": "সমার্থক",
+      "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়",
+      "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/",
+      "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"
+    },
+    {
+      "num": "ntrca17",
+      "q": "‘কর্মে অতিশয় তৎপর’ এক কথায় কী হবে?",
+      "o": [],
+      "a": "ত্বরিৎকর্মা",
+      "cat": "এককথায়",
+      "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়",
+      "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/",
+      "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"
+    },
+    {
+      "num": "ntrca17",
+      "q": "‘যা বলা হবে’ এর বাক্য সংকোচন কী?",
+      "o": [],
+      "a": "বক্তব্য",
+      "cat": "এককথায়",
+      "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়",
+      "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/",
+      "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"
+    },
+    {
+      "num": "ntrca17",
+      "q": "‘রজক’ এর স্ত্রীবাচক শব্দ কী?",
+      "o": [],
+      "a": "রজকিনী",
+      "cat": "ব্যাকরণ",
+      "source": "Daily Shikkha · ১৭তম নিবন্ধন স্কুল পর্যায়",
+      "sourceUrl": "https://dailyshikkha.com/17th-ntrca-exam-question-solution/",
+      "status": "প্রকাশিত উত্তর; মূল বিকল্প অনুপস্থিত বলে Q&A, MCQ নয়"
+    },
+    {
+      "num": 44,
+      "q": "নিচের কোনটি ‘অগ্নি’র সমার্থক শব্দ নয়?",
+      "o": [
+        "ক) বহ্নি",
+        "খ) আবীর",
+        "গ) বায়ুসখা",
+        "ঘ) বৈশ্বানর"
+      ],
+      "a": "খ) আবীর",
+      "cat": "সমার্থক",
+      "source": "MCQsir · ৪৪তম বিসিএস প্রশ্ন সমাধান",
+      "sourceUrl": "https://www.mcqsir.com/2023/09/44th-bcs-preli-solve.html",
+      "status": "প্রকাশিত সমাধান মিলিয়ে নির্বাচিত; সরকারি answer key নয়"
+    }
+  ],
+  "scope": "Selected source-matched entries, not all 2013–2026 exams or an official answer key"
+}

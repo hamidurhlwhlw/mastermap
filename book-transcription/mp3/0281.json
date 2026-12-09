@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 281,
+  "text": "২৮৭\nঘি সস পর ক্া্\n-             wed লালা তা             লা — ————\nFw       77৭ ITPA Pe                    — 7\n                    রুটি ae পানি, BSA, মিঠাই ।\na | চি যার গ্যাপ সম্পদ |\nপার   দাম. সুর. ক্ন্দ্র eA rm ———\nপে —————\nদে তা |\npe]            Fo, FI                        _                               —\nfe —   সনেট . ফাসি           _             -\nf=               anf                        -\nre               PETG                           -\nre EE EN টা\nভুত —\n«7, হবতাল     _\nচাহিদা pray\nEo              we\nমারা মার       ___  _\n₹ কোনটি এক লব্দ? pre ame রক ow Fein A 3০04]\n3.5m              A, সাম্পন\nগন্য                               ছু চাবি                                     টা ৭\nVI কেনে সামার শব্দ? ore os নিয়ন $ sa i (2 ae]\nক. রনি                  AEE           :\nite                                           স. দ্বারসি                                                    ৮৬৬৭\nbE, কলম, পেক্দিদ এগুলে, কোন oR মধ্যে পড়ে? eR Red Fe মন্দ\nEE rw onal\nক. Press                             4 দেশী                                  [A\n\"En                              ud                                   wen লু\n$ এক wm শদ অন্য sm YA পেলে তাকে কি বলে! RE উল ৭\ntym)\nক. fem                            PRL                                wm\nN    Ue ভাষা                     0, Fmt অহা            }\nদিচের QUAD হিন্দি wr 1 42 Ue Bem মার্চে AR 4\nM ~                     +, sn                      boc ক\nyo                                      u ক্কানুন                            qe dol\nTE Sr লেকে কোন, re বাংলায় SR TE ! দিশা er               &\n* wy                              J পা                          san §\nVw                              nT           A                   &\nHG বিদেশী শব্দ srg গম pp dhe od ETO       S erp t\n* are                               + =A                      Sp ছা\nifs                                ঘ,দদা                    ও\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 304,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 36,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 14,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:11:12.535Z"
+}

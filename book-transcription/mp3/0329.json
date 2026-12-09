@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 329,
+  "text": "৩৩৫\nনে স্ রা রত\nwow বি Bord কে দানা তেছ্ো      রর\n+    at rh di XE lly রমা       EAR ফী হন লই রা যদ\nA 552                  *. দাধখারণ\nগা বিচি        পলা       ©. 7%\nwor Tr এবং বাংলা Feet tie          Pp          ma\nরণ    patie) of                                 উভ্য৷ ক্ষেত্রেই বরেছে? op na\nক্র.piসা         |     দল. নির পি, জ্ঞান. সূ\nour, R33         © fs AM, পুলা 5\n§ TROT উপসগঁটা বাংলা ভাষায় এসেছে. ERs                  Tom\n₹ ard STE থেকে        A ফরসী STE ণেকে  ’\nনল. ছিদ্দী ল্রাবা থেকে                  স্বু্স্টরদু হাছাখেকে                                  .\n+    or পদ বিদেশী Boer] ব্যবহৃত ০১ নি ich                 om\n3                              wR\n৬ দত বিদেশী toni পঠিত বেছে!                          ad\nক্দেন       দেশী হ'                                                     v\n॥ নাহি                  x re\n+ নিচের কোনটি বিচ্শৌ উপসর্গ? \"লে নং আনার                                wma\n3 ভ্র-কাব              1, For '\nA fan                       Pi\nনল রর         ম-বেশায়াল              FEY\n[ প্রত্যয়  ]\nNon:           ণ                   :\nahi hi ধাতু T পাদ (az) OF পর যুক্ত হয়ে নখ\" পদ খন\n=\n\"co uf;\nre\nFo ow                                              oes gud                               <\nরা                              —                 — |       &\n|                                                                  O°\na!          [                      F লী\name                             Ee)      wort (219%)    feck\nসংস্কৃত                                      Io\npe\n",
+  "engineConfidence": 47,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 322,
+      "confidence": 47
+    },
+    {
+      "rotation": 90,
+      "bnChars": 20,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 35,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:20:15.807Z"
+}

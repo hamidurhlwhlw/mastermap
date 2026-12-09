@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'bd.shobdokosh.offline'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'bd.shobdokosh.offline'
+  minSdk 23
+  targetSdk 35
+  versionCode 1
+  versionName '1.0-selected'
+ }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+// Uses only the Android SDK: no third-party runtime dependency.

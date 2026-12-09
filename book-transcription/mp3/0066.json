@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 66,
+  "text": "পরত . ow TAG\neRe Tom Tog.com          or\nTw                       —      —_— গন\nThen [ee BA sw ¢ fran          =e.\n-    IEar saml@  *. sod শু +পদাক্কি।\nA 5 | wr                                           oT\nwry ore Fas WIA দে ER মূলক হয়ে TeaBF Rua gy\nww.\nবক লায এরম         «sam\n wny arly         ক. CRP ও আমি                   উওর: 4\nWey SrA এর লেখক কে? fod রমা do Fry এ২০ চোষ বদন pi\nWom pa]                                  fad\nrene               সখ. pT GTR\nন. wn of        nO STF আনান          Sac\nNem WEY ফর 26 ay 7 rey fra                     ঢা\nক TY fag mar\nJ      (reat\n1 TT STA BTN বল mah\n.   Nac হক                                       =\n1 ক্ষাচিতা কে!                                              2\nvagy | তি নদী পালনে দন ফল, পলক i 5 agg\nMhp 202     omer com চুর\nক ar 3020-2000, )    ইলিয়াস              tan\nTR woke reper\nএ এম ওকে জালী      Pd J CRE\nVom mem\nfor fr এ                                       ,\n+ শর bd   - [ofc 0 1 ৫5:  ona\n, 1 যা          . ৮ সয়\nএসো fag             45. ann\n* amg atনাচ্ছো' পেখক (ও) No,০০০wi          LH\na EE ri        vy সরছুদিন\nলা অদদ্দHY রি rp   FR Tay\nক. 0 amy      CO দলে oe, re.         RA\nLET          Aa ahBlin:\nRakuতেলেনি   ঘ. বিচির কা\n লা এডিও           fs LARA                      En\nn ege fy            ব্স্্ম\nrw বালী             ৪.\nও তর oR কতই,                    ডন্তর:ত\n\"bry                A. Mon  api ৬;'\nSy                             S\nKm      &\nRS\n&°\n5°\n&\n",
+  "engineConfidence": 33,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 215,
+      "confidence": 33
+    },
+    {
+      "rotation": 90,
+      "bnChars": 29,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 13,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:24:02.255Z"
+}

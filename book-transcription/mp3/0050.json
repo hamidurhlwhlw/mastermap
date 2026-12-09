@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 50,
+  "text": "www.bdniyog.com                aon we\nMey ee না\nJ rere Sr ——\npr      EER A তত\n৭ 6 TORT        ———— |\nLl Gal          me Fn, Free fog PAG OR        In\nERT         je Fo —\nAN TAMIR      | + কন্মক্তরঃ om সাহিতোর wm IR OT      জেলে লেন\nA cw Ta ৬টি তপন hoa. পক্ায় '\nLTA AAO      u oft SET\n1 ৬ একি করলে cuca কথা ' মুকিযুদতিরিক ।\nরকি                        + জরা কি\nmp—   | oe rim ও pws ww ows\nomar ও   Ie]        CR\nhy         wen pork yaএক wae TSS TE চিত ।\nem EE পত্রিকার fe পৃকাশিত ২ __  ক\ncaret      -           TT. wR DPT Ted I FEI BE ।\nv             mn ম্তাস্কত an +79 ary Fors শিখে দে RET দৃষ্টি তকে\nফলনাসাটিক ডাকিয়া —\nনব কাফন              + আনেন (১৯১৪): TH EE Ha Ah এ Tens\nann wre ren wifes ও safes fi ক্ষটে STs)\noe বিি       sR সাছেমে মুদি    —        i\nave {oh fv সমালোচক দ্বিসেবে we ৷ তিনি লাজ\nFore Tein sR পরিচয় শিয়েছেন। CH সাহেবের EL\nEv Wels অন্ধ SAE উপন্যাল হালা, vn 'ঢললবকিশ,\nwin hl পরিবার! SR afer ERT খ\nবই      ০\nসাব wr            Tie খ/+সীলতার় জলা নৃটিশ সনদ তাকে AT Berk ol\n© Pn AERTS Trea ।\ntw জনন _          Fr\nWww লাহসৃদ্দিন [oe পন্থা vet wget         7\nTE কামিয়                + নন্দী ও নয: ore 6s একমাত্র ST             দ্র\noer _         sm _                                  ~\nFoot Do          4 স্বর দল wy              —    - =\nখন্দকার Cea Ke  METER      - জা   ঢা\npe দিন                 ‘ve         —\nvim ofa     চে রা —\n০০০৭             [EY CT Re hs\nপদ মযমন | জল aE JE\na                    cm =\nrT. erm ৩\n“রা. মামার           [3 hari]               _.\noO\n",
+  "engineConfidence": 37,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 356,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 15,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 15,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:21:34.846Z"
+}

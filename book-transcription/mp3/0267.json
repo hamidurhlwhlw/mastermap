@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 267,
+  "text": "wo          oe     —_—  স্্ ১: hand\nwd ARTE FA\n1   পুল + নি            গাগা\na ধান                » কাদ + উবি\neH ac somes        bey\nLEAS              Tes অক\nBE ahi        ঢা ০০২৭               er\nwoe লম্ষটির সঠিক 3 SFE কোনটি? ৬১ ak Ney (মদ pm\n3 wy + TE 4 তারা     A WHER + অই\n(aT কাই              CFE ay                         —\n) of বিচ্ছেদ TG পনর স FET RH of va nd of\nFR                R43\nLRT            ঘ.পন+ই+ রর             কুতরক\nTe এন সমস, বিচ্ছেদ TOT frye রা সমল yrds\nafr ছন্ড               “4TH\nARLES I        LEIS মস্ত            C3\nনিসর্গ সন্ধি\nবিরোধ mem Tree কিংবা wana যে fs 2a ele Fond সদ বলে।\n:                      বিসগ      + mw\nFed      BREA\nক্ষ + পত - ate           ্      জ্রাশী $* AFT\nরাজ + আব = বরাতরাশ         TW + HE = EE\n| WA = gw         fo + we  জিিরোধ্ধল\nB+ AM Re            fa» ম্যকার - [RAR\nFr = Tey gy         Biz 4 FO = নিষ্চয়\n: + কল দুদ                        Fel Jd\n+ BY = Ay                    fo + য়ন লু শবে\noy = gas        Fa + জন - Foes { Fe 1\nmoms Free       fre + =F = fry Ferm\n+ = wera           os + T= TE\nTR + লাভ এ যশোধাত          wa ৷ ন্যাপ - মন্থর\nUA = তপোৰন                    oT WWE\nBs 441 fay                           p+ নীতি - বাতি\nER vey = pry            নিঃ ॥ ব্য ল শীর্ষ\noy Pind = ges                   HAP = FEIT\n* Hs ছুীতি\n+$           বিভিরন ধতিজোগিআমুলক পরীক্ষা aI\na  ™ এর সন্ধি enka                                                         Ss\n. যত, দশ               «gigs বাপ                  চলা   &\nTE + সণ             আস. sz                      Ra\n5°\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 296,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 27,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 28,
+      "confidence": 28
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:08:51.205Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 500,
+  "text": "পিছ পপ\" Tung,\n$ wns Boma শুদ্ধ TIFT দিল লা 0a\nক. ATER                    খ. ওয়\nগ. AY                          ও. IYER                              Bon\n& fog বানান কোনটি? (IRS,\n5.             ERS LL\na =v                       w, ta                               Rane\n& ফ্েনটি শুদ্ধ বানলিঃ ER a den wr dd\nক.বিপরীত             থ. বিপরিও\no. বীৰবিত                       un. Heir                               উক্ত\n4 কোন বানাৰটি জন্ম? ব্লগ EEE গর দু ড় নন RE TE * চাস Dd fang\nকক ব্যতিত            AE\nn. afte              © বেতিত             Tam\np<   নিচের €কান, শব্দটি TW? fi পে এন মের নবী TR 7 ATER 1 40s\nক. Tew           খ. সমমঞ্জস্যতা\nগ. STE              YN FURS                     RR\n4 কোনটি ue He ? aE ও ছে Sw সফিকুরের ant ১০১৩\nকু FIER              < সাস্ষীদদান\nশা. সাক্ষ্যকনা                   x. সাক্ষ্য উপস্থিত                     নুয়ে\n₹$ ফোমাট অশুদ্ধ? AE লে অধ ey হদ্ধের বলত ol jee TAR TAG\n=. wh              < Frit 7\n- সাতৃষ।                 ©. Fgh                      wa\n4 কেনোটি শুদ্ধ eg pra EE বে SR een drove acl\n= on              + Wp\na. T=                       খু শ্বশুর                             sont\nrw বালান ছোমপিঃ ech div her om ৭ সা A FR\n¥ ym                     a wed                                .\na. icf                      © md                            we\n₹ কোন শের ARR TOR re i : ঝাল জা বর্ন wll\n3  ia i                      3 IER                              gant\n1 ain                       HE\n$F শব্দটি সঠিক? ew ma dR\n৯৬. TREY                  1 SERA                              Ag\nNn arn              পে ve                    oo\n++ কোন OW অতস্ডঃ |W: or 3 te NE SRT\n3. ans                 ~_wifig                       Foo\nLr                     ©. বিশেঘণ                                 .\n+     ৮ কোন ITH জ্যদ্ধ? Tae চান রস FR                      &\nae              = wr                   &\nগ. wifey                                                               Rd\n*₹. কোনটিই a                Ai                      হা\nরা\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 350,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 16,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 40,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:46:08.049Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 48,
+  "text": "লা সাফ্তা\nরা\n৮০০99080977\n| বাহ্লা উপন্যাস ॥\nম্া              am উপনাচ ও খোটগ্ের\n» won কথা সাত hg এদামান   : গগনে i TE পরিসরে জানালেন\nwy ¢ ধরবুতিগিভ oi         co    এফটিয়ত্র fe\n«fot (পরি রে a cg খাকে om fA TOT cs\nEPR                                                 .       i         x\n৯ বাংলো উপলাাসেন পনি ও TA SERGI TOE         Fam\nবাঙগবস wae সবিষেশিত হযেছে।\nর্‌      =                 ff দিপাস (১৮৩২ )- ৩এ Taw\nআনিকার FER), PE Fe (১৮২৫).              1১৮৩২],\n*  wm রত a phat ents তৈরির পদবি oH BEATA গা তয় ।\n+ prt ও কর্ণার মির [১৮4২ সাল] - উপশাদ তৈরির wrt হেট হয\nক্যান Tm এর fr | এই এ, কচু MPs TEA SWI AR TEU\nANT এব OF wr 6 JERE FL -\n+ ROTTS TY ' বাংল: PTE er BET wi¥E Ga এটি ws\nকরেন৷ awn AAR FIESTA agp ধাস্তর AFH পুরু TT হু । [a ui]\nFaron :১৮৫৮। he FIT 4টি ARTE পুক্শিত ঘয়। AES\nNIT BeAr fe amor করেন\noS FRAT . বাংল লাঁছডোৰ গ্রথয সার্বৰ উপদাাল। RR ট্টোপ ঘ্যায এটি ওল:\nTR | এভন] ভাবে পদ্ম সাত AF TN) BATTER প্রধাপবাল ১৮৩৫ ।\n3 'জগুনিক নাংল৷ IEE এখছ dn deri ণকুযারী or\nfife প্রতিযোগিতামূলক iw srs\n++ বন্দ সাহিত PE কোনটি FUT en eA ROT\nZS দাহিভা            ৭, মাবিতোর তথ\nগ নাটকও আনুষি             সু. (5m এ Seam                   So: ©\n$C নাল সাচিতো ছ্ব্পন্যাস THAR A প্রজস কন ea                  রণ\n. id ৮৫৬            Tm             )   1৭  1১ র্যা\n«= fers           ঘ yee            pes        (\nPR i Er Sp ৷ বিবরণ?            Rid\nক. 5 fsa যা               pene\nini               \"৬, যুলম্রণি ও কর্ণার বিবরণ                    1\n+ আল ভাষন প্রথম উনযাসিব কে। বং হাস্য he তে    ।    Lod\nক. rite far ewe pi   ov aa                   :\nTSE কুযার মুৰোগাদ্যায 0 my reve am                    :\nক on EET ধাস্টায় efi we Blip     ji         TED\n>০০7চু        oS sgn  wm               ca\n3       TP           দম. পাা়ীচাদ far                           নি দ্র\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 560,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 12,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:21:13.881Z"
+}

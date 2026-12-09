@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 212,
+  "text": "৮\nVIP)\nNl)\n|\n.  ১৯৬৩২ সালের ৬ ছে FRET জেলায় TRAST IT                    4\n.                                                                       ~\nJ.\nLT — বাংলা সাহিত্যে «এ.            Sg\nBed         ৷ + CTR NG LEE ৷ কত (mie yr ay\nনন  Saga] চল্ছিতাফিত হয়ে FET VHT THe mr mw\n+ oe _: উপলাতীয়াদর Saf নিযে: রত;\nলক      3 TEI লাল গোলাপ : মূুক্ষিমুদ্ধান্ডা অত '         তা\n~       .      & EET                        Siar wT              ’\n— ০০ শি,       *                                                        —\nFRY               ৭ মানচিত                                                      TT\nIH (IER) | © FEW (মানডিত)\nবিভি্ gFacriremae Malwa qas\nক EN TR কৈলচিত্র উপন্যাসের TSA WER নল ভাস সয় THEIR ARR\nHT ERFRIELY\nফ TUTE TiN GI        tex einR\n13:7 TREE           গু. AFGRI আন-হ।যাল          La\nET তৈলচিত্র কোন ধরনের SEA লো নিয়ন Soro\nবং                       ¢ 3am\nLRCEET)             *.ন0৩              টন   hid\nক 'ধান-্ন্যার OIE RT CHS TW. pk 06 কলার হে RRR\nক, 45% রায়হান                  TATE আল -আত্বদ               et\ni. শঃ TIS TEA              মু TECH মনসুর উদ্দিন                পান\n+       FIER আল WT ফোন SUE রচা়িভা! i P< RT Fema\nT =Ea                    খ. তেইশ নম্বর তৈ্গচিত               wt\nশা. শর re          ছ. চিলেক্োঠার সেপাই -\n&\nS$\n&\nnN\n&\nক\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 287,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 36,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 40,
+      "confidence": 43
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:57:50.230Z"
+}

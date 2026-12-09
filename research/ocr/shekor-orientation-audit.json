@@ -1,0 +1,3362 @@
+[
+  {
+    "pdf_page": 1,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.127,
+    "blank_bottom_fraction": 0.172,
+    "blank_row_fraction": 0.061,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 2,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.104,
+    "blank_bottom_fraction": 0.306,
+    "blank_row_fraction": 0.096,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 3,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.03,
+    "blank_bottom_fraction": 0.343,
+    "blank_row_fraction": 0.091,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 4,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.381,
+    "blank_bottom_fraction": 0.381,
+    "blank_row_fraction": 0.261,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 5,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.047,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 6,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.388,
+    "blank_bottom_fraction": 0.239,
+    "blank_row_fraction": 0.248,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 7,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.358,
+    "blank_bottom_fraction": 0.701,
+    "blank_row_fraction": 0.316,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 8,
+    "sideways_candidate": true,
+    "blank_top_fraction": 0.963,
+    "blank_bottom_fraction": 0.933,
+    "blank_row_fraction": 0.892,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 9,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.261,
+    "blank_bottom_fraction": 0.515,
+    "blank_row_fraction": 0.236,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 10,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.358,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.104,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 11,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.127,
+    "blank_bottom_fraction": 0.343,
+    "blank_row_fraction": 0.11,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 12,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.463,
+    "blank_bottom_fraction": 0.291,
+    "blank_row_fraction": 0.274,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 13,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.075,
+    "blank_bottom_fraction": 0.388,
+    "blank_row_fraction": 0.114,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 14,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.172,
+    "blank_bottom_fraction": 0.582,
+    "blank_row_fraction": 0.165,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 15,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.058,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 16,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.351,
+    "blank_bottom_fraction": 0.388,
+    "blank_row_fraction": 0.206,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 17,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.149,
+    "blank_bottom_fraction": 0.448,
+    "blank_row_fraction": 0.147,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 18,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.381,
+    "blank_bottom_fraction": 0.231,
+    "blank_row_fraction": 0.162,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 19,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.381,
+    "blank_row_fraction": 0.101,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 20,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.049,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 21,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.261,
+    "blank_row_fraction": 0.091,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 22,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.224,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.064,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 23,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.09,
+    "blank_bottom_fraction": 0.299,
+    "blank_row_fraction": 0.092,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 24,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.366,
+    "blank_bottom_fraction": 0.545,
+    "blank_row_fraction": 0.285,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 25,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.306,
+    "blank_row_fraction": 0.082,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 26,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.396,
+    "blank_bottom_fraction": 0.597,
+    "blank_row_fraction": 0.307,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 27,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.055,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 28,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.373,
+    "blank_bottom_fraction": 0.597,
+    "blank_row_fraction": 0.335,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 29,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.306,
+    "blank_row_fraction": 0.08,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 30,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.134,
+    "blank_bottom_fraction": 0.388,
+    "blank_row_fraction": 0.148,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 31,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.187,
+    "blank_row_fraction": 0.059,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 32,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.448,
+    "blank_bottom_fraction": 0.231,
+    "blank_row_fraction": 0.224,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 33,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.463,
+    "blank_row_fraction": 0.108,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 34,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.306,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.093,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 35,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.388,
+    "blank_row_fraction": 0.096,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 36,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.179,
+    "blank_bottom_fraction": 0.224,
+    "blank_row_fraction": 0.108,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 37,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.157,
+    "blank_bottom_fraction": 0.478,
+    "blank_row_fraction": 0.141,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 38,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.254,
+    "blank_bottom_fraction": 0.425,
+    "blank_row_fraction": 0.22,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 39,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.216,
+    "blank_bottom_fraction": 0.179,
+    "blank_row_fraction": 0.11,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 40,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.261,
+    "blank_row_fraction": 0.111,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 41,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.157,
+    "blank_bottom_fraction": 0.396,
+    "blank_row_fraction": 0.126,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 42,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.164,
+    "blank_bottom_fraction": 0.373,
+    "blank_row_fraction": 0.11,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 43,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.075,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.056,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 44,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.119,
+    "blank_bottom_fraction": 0.261,
+    "blank_row_fraction": 0.082,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 45,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.261,
+    "blank_row_fraction": 0.088,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 46,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.201,
+    "blank_bottom_fraction": 0.231,
+    "blank_row_fraction": 0.088,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 47,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.127,
+    "blank_bottom_fraction": 0.306,
+    "blank_row_fraction": 0.089,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 48,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.336,
+    "blank_bottom_fraction": 0.545,
+    "blank_row_fraction": 0.246,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 49,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.336,
+    "blank_row_fraction": 0.085,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 50,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.209,
+    "blank_bottom_fraction": 0.396,
+    "blank_row_fraction": 0.246,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 51,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.418,
+    "blank_row_fraction": 0.101,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 52,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.284,
+    "blank_row_fraction": 0.07,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 53,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.552,
+    "blank_row_fraction": 0.132,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 54,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.396,
+    "blank_row_fraction": 0.092,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 55,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.41,
+    "blank_row_fraction": 0.119,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 56,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.366,
+    "blank_row_fraction": 0.088,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 57,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.306,
+    "blank_row_fraction": 0.086,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 58,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.0,
+    "blank_bottom_fraction": 0.127,
+    "blank_row_fraction": 0.025,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 59,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.075,
+    "blank_bottom_fraction": 0.276,
+    "blank_row_fraction": 0.079,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 60,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.388,
+    "blank_row_fraction": 0.096,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 61,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.216,
+    "blank_row_fraction": 0.056,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 62,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.313,
+    "blank_row_fraction": 0.091,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 63,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.388,
+    "blank_bottom_fraction": 0.537,
+    "blank_row_fraction": 0.2,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 64,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.097,
+    "blank_bottom_fraction": 0.433,
+    "blank_row_fraction": 0.11,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 65,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.254,
+    "blank_row_fraction": 0.064,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 66,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.09,
+    "blank_bottom_fraction": 0.343,
+    "blank_row_fraction": 0.093,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 67,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.187,
+    "blank_row_fraction": 0.065,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 68,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.455,
+    "blank_row_fraction": 0.122,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 69,
+    "sideways_candidate": true,
+    "blank_top_fraction": 0.948,
+    "blank_bottom_fraction": 0.918,
+    "blank_row_fraction": 0.404,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 70,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.134,
+    "blank_bottom_fraction": 0.336,
+    "blank_row_fraction": 0.126,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 71,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.246,
+    "blank_row_fraction": 0.068,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 72,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.142,
+    "blank_bottom_fraction": 0.209,
+    "blank_row_fraction": 0.091,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 73,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.321,
+    "blank_row_fraction": 0.083,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 74,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.142,
+    "blank_bottom_fraction": 0.321,
+    "blank_row_fraction": 0.095,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 75,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.41,
+    "blank_row_fraction": 0.12,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 76,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.06,
+    "blank_bottom_fraction": 0.269,
+    "blank_row_fraction": 0.148,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 77,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.328,
+    "blank_bottom_fraction": 0.425,
+    "blank_row_fraction": 0.181,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 78,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.037,
+    "blank_bottom_fraction": 0.134,
+    "blank_row_fraction": 0.034,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 79,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.306,
+    "blank_bottom_fraction": 0.239,
+    "blank_row_fraction": 0.157,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 80,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.172,
+    "blank_bottom_fraction": 0.478,
+    "blank_row_fraction": 0.154,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 81,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.064,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 82,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.373,
+    "blank_row_fraction": 0.089,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 83,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.046,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 84,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.269,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.086,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 85,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.187,
+    "blank_row_fraction": 0.058,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 86,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.276,
+    "blank_bottom_fraction": 0.351,
+    "blank_row_fraction": 0.197,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 87,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.209,
+    "blank_row_fraction": 0.058,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 88,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.336,
+    "blank_bottom_fraction": 0.201,
+    "blank_row_fraction": 0.209,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 89,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.284,
+    "blank_row_fraction": 0.076,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 90,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.104,
+    "blank_bottom_fraction": 0.396,
+    "blank_row_fraction": 0.154,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 91,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.284,
+    "blank_bottom_fraction": 0.575,
+    "blank_row_fraction": 0.223,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 92,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.194,
+    "blank_bottom_fraction": 0.321,
+    "blank_row_fraction": 0.142,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 93,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.209,
+    "blank_row_fraction": 0.058,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 94,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.134,
+    "blank_bottom_fraction": 0.306,
+    "blank_row_fraction": 0.108,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 95,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.269,
+    "blank_row_fraction": 0.067,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 96,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.455,
+    "blank_row_fraction": 0.104,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 97,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.336,
+    "blank_bottom_fraction": 0.187,
+    "blank_row_fraction": 0.177,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 98,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.075,
+    "blank_bottom_fraction": 0.313,
+    "blank_row_fraction": 0.088,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 99,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.209,
+    "blank_bottom_fraction": 0.343,
+    "blank_row_fraction": 0.169,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 100,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.41,
+    "blank_row_fraction": 0.095,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 101,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.269,
+    "blank_bottom_fraction": 0.373,
+    "blank_row_fraction": 0.168,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 102,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.015,
+    "blank_bottom_fraction": 0.194,
+    "blank_row_fraction": 0.067,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 103,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.321,
+    "blank_bottom_fraction": 0.336,
+    "blank_row_fraction": 0.157,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 104,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.632,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 105,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 106,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.5,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 107,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 108,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.269,
+    "blank_bottom_fraction": 0.112,
+    "blank_row_fraction": 0.088,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 109,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 110,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.622,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 111,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.635,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 112,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.461,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 113,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.571,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 114,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.598,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 115,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.567,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 116,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.61,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 117,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.586,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 118,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.639,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 119,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 120,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.598,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 121,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 122,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 123,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 124,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.479,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 125,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.461,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 126,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.626,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 127,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 128,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.515,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 129,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 130,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.632,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 131,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.46,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 132,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.543,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 133,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.571,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 134,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.614,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 135,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.586,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 136,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.463,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 137,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 138,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 139,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.469,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 140,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.531,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 141,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.629,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 142,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.571,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 143,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.632,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 144,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.639,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 145,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.473,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 146,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.629,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 147,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.469,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 148,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.626,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 149,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 150,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 151,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.582,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 152,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.635,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 153,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.582,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 154,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.635,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 155,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.586,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 156,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.623,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 157,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.66,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 158,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.599,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 159,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.616,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 160,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.628,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 161,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.481,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 162,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.493,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 163,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.056,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 164,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.564,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 165,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 166,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.602,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 167,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 168,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.09,
+    "blank_bottom_fraction": 0.276,
+    "blank_row_fraction": 0.076,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 169,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.487,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 170,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.636,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 171,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.461,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 172,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.623,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 173,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.512,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 174,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.466,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 175,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 176,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.518,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 177,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.491,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 178,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.638,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 179,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 180,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.602,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 181,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 182,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.534,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 183,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.595,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 184,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.472,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 185,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.632,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 186,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.527,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 187,
+    "sideways_candidate": true,
+    "blank_top_fraction": 0.978,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.415,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 188,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.607,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 189,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.634,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 190,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.598,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 191,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 192,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.593,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 193,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 194,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.613,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 195,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.604,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 196,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.602,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 197,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 198,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.592,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 199,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 200,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.631,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 201,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 202,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.613,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 203,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 204,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.622,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 205,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 206,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.602,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 207,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 208,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 209,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 210,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.623,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 211,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.46,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 212,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 213,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.644,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 214,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.662,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 215,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.007,
+    "blank_bottom_fraction": 0.112,
+    "blank_row_fraction": 0.039,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 216,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.046,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 217,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.634,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 218,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 219,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.595,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 220,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.573,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 221,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.576,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 222,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.648,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 223,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.611,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 224,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.485,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 225,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.589,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 226,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.464,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 227,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.472,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 228,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.602,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 229,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.622,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 230,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.586,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 231,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.478,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 232,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.616,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 233,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 234,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.642,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 235,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.636,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 236,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 237,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.461,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 238,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.585,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 239,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.568,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 240,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.592,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 241,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 242,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.665,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 243,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.596,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 244,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.628,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 245,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.547,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 246,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 247,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.657,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 248,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 249,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.648,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 250,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.626,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 251,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.562,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 252,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.619,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 253,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.617,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 254,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.638,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 255,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.617,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 256,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.66,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 257,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.634,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 258,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.68,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 259,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 260,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.464,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 261,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.464,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 262,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.555,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 263,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.497,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 264,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 265,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.534,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 266,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.562,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 267,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.631,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 268,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.583,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 269,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.642,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 270,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.596,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 271,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.461,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 272,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 273,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.654,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 274,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.461,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 275,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.617,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 276,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 277,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.634,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 278,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.552,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 279,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.62,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 280,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.488,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 281,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 282,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.654,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 283,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.629,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 284,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.473,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 285,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.631,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 286,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.616,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 287,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.467,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 288,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 289,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 290,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.463,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 291,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.46,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 292,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.641,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 293,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.634,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 294,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.472,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 295,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.472,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 296,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.478,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 297,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.463,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 298,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.644,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 299,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.046,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 300,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.03,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.025,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 301,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.813,
+    "blank_bottom_fraction": 0.784,
+    "blank_row_fraction": 0.399,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 302,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.037,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.042,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 303,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.015,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.028,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 304,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.073,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 305,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.046,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 306,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.067,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 307,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.269,
+    "blank_bottom_fraction": 0.172,
+    "blank_row_fraction": 0.135,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 308,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.224,
+    "blank_row_fraction": 0.067,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 309,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.0,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.019,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 310,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.0,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.059,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 311,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.0,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.031,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 312,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 313,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.476,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 314,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.614,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 315,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.675,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 316,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.482,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 317,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.66,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 318,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.499,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 319,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.503,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 320,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.494,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 321,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.463,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 322,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.625,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 323,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.601,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 324,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.487,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 325,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.582,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 326,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 327,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.463,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 328,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.564,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 329,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.626,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 330,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.493,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 331,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.659,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 332,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.501,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 333,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.481,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 334,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.993,
+    "blank_bottom_fraction": 0.739,
+    "blank_row_fraction": 0.412,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 335,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.481,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 336,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.475,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 337,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.491,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 338,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.611,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 339,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.629,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 340,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.629,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 341,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.645,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 342,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.662,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 343,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.648,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 344,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.625,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 345,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.484,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 346,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.622,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 347,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.496,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 348,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.647,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 349,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.568,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 350,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.628,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 351,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.65,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 352,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.619,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 353,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.493,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 354,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 355,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.656,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 356,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.644,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 357,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.47,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 358,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.601,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 359,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.616,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 360,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.487,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 361,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.629,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 362,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.617,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 363,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.62,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 364,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 365,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.494,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 366,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 367,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.639,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 368,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.644,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 369,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.567,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 370,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.476,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 371,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 372,
+    "sideways_candidate": true,
+    "blank_top_fraction": 0.918,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.439,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 373,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.075,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.034,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 374,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.659,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 375,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.632,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 376,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.494,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 377,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.642,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 378,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.635,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 379,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.472,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 380,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.472,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 381,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.636,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 382,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.472,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 383,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.49,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 384,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.653,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 385,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.642,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 386,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.629,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 387,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.628,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 388,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.497,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 389,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.625,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 390,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.629,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 391,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.622,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 392,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.49,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 393,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.636,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 394,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.097,
+    "blank_row_fraction": 0.033,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 395,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.65,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 396,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.616,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 397,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.645,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 398,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.642,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 399,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.534,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 400,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.636,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 401,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.494,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 402,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.62,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 403,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.638,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 404,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.613,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 405,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 406,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.596,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 407,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.607,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 408,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.634,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 409,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 410,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.46,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 411,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.638,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 412,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.466,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 413,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.46,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 414,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.639,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 415,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.657,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 416,
+    "sideways_candidate": false,
+    "blank_top_fraction": 0.067,
+    "blank_bottom_fraction": 0.164,
+    "blank_row_fraction": 0.046,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 417,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.47,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 418,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.662,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 419,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.617,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  },
+  {
+    "pdf_page": 420,
+    "sideways_candidate": true,
+    "blank_top_fraction": 1.0,
+    "blank_bottom_fraction": 0.948,
+    "blank_row_fraction": 0.458,
+    "method": "dark-pixel blank edge heuristic; requires visual check"
+  }
+]

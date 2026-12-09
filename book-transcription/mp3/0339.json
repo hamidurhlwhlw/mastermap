@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 339,
+  "text": "৯০৯ _ _ বাবা\n৩ of GIA: Www bdniyog.com\n» পৃ আলে 7 পড়ে !\ncE কেপড়ে? হামিদ = কর্তৃকারক\nef _ আতিক (ow + ০) = প্রবযা_\nfw AE পড়ে: কুড়ুকারকে প্রথমা fs\nবাগে না ছিস্ঞাসে | মায়ে না সন্ধাযে\n* কার : কে জিজ্যাসে? বাপে = ফর্তৃকারক\nবিজ্ক্তি: বাপে বাপ । এ ) = সপ্তমী\nকারক বিভক্তি ; TATA ASH [esl\n« ব্যায় রাজ্গায় লড়াই , BATE প্রাণান্তু। --- -কর্তৃকারক\nকারক : কারা TEE কারে? রাজারা - কর্তৃকারক\nisi: রাছ্ছায় (রাস + য় )    = সপ্তমী\nকায়ক-বিকক্তি : কর্তৃকারাকে সপ্ত বি\n» TIPE খান খেয়েছে |\nকারক : কে খেষেছেঃ PATE - কর্তকারক\nafl. ুষ্যুশিতে (সুলনুষ্দি +কে)- সওম.\n.       wens : EFAS AH বিন্ডক্তি\n» wo wow হয় নি।                                                 :\nHAAG! ; আমার যাওয়া তয় নি।\nFW: আমি যাইলি।\nকারক : কে যাইনি! আমি = wares\nমিক্ক্তি- um (আমা +3) = ™\nজরক-বিভঙ্জি: কডৃকারকে mH fests\n* 800 of ব্তিক্তয় area «\nTT a পড়ে, Te সড়ে।\ni                    SA রাজা এলো ।\n.        |          {WOT তাই খরে মাছ CWI WOW\n* fol : আমাকে যেতে হবে।\nCW Sum man wf\nnek : TIE তাবে ওক, TF জায় এক ৷\nদশে far করি ক ॥                                                  কী\namg Fa Im wo                                           কী\nপাগলে কিনা কলে                                                     Ro\nan রাখা তাল                কাদের তিতা: কক\n ART যাকে? যে দুটো কর্তা এবতে এক জাতী ot রাজা mi. PE =\noem qr এক ঘাটে WY              &\ntants,                                                  গস\n",
+  "engineConfidence": 53,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 538,
+      "confidence": 53
+    },
+    {
+      "rotation": 90,
+      "bnChars": 19,
+      "confidence": 34
+    },
+    {
+      "rotation": 270,
+      "bnChars": 26,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:22:06.029Z"
+}

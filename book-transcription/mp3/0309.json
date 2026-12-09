@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 309,
+  "text": "নস মম wen\n      ক্যাম তাত\naw              আমরা ৩বন এই পড়ন্কিলাম়।\nrefs অতীতে কাল 3 যে fo অতীতে ব্‌ পূর্বেই সংঘটিত wy দিয়েছে এবং wr পে\n’ freafey ঘটনা WE গেছে, তার THe পুবাথটিত whe কাল PNW বেঙ্গন.\nসে বার TIO A দেখেছিলায়।\nলান্জটি কি তুমি করেছিলে?\nবৃষ্টি ore TAM পূর্বেই আমরা বাড়ি পৌঁছেছিলায় ৷\n@ IRE ডবিষাৎ ঝাল J লে ক্রিয়া পরে বা rs mI সংঘটিত হবে, তার পালকে সাধারণ\nlie কাল বলে । ঘণা:\nআমলা মাঠে ফেলতে TR |\nFxg দৃষ্টি ভাদবে।\nচে কর TE TIA\nকে জানত জামার SRM এমন হবে।\nBu ভবিষৎ : যে কাল ste কালে BREE থাকবে কার তাললে ঘটান স্বিখাৎ বলে।\nযথা:                            WHT পড়াশুনা করিতে থালৰ ৷\n8 PRE ভবিষ্যৎ 3 যে দিত সম্ভবত TE fier, were SRG FERRE শাঘ pen\nTA A] ATA সরাঘটিত of em কাল হয়। যথা:\nWTR দেখালে গিয়ে $503\nপ {fog কালের samo             '\n Fem\nসাধ্যয়ণ বর্তমান     £ সে ডাত IW\n<7 RU বর্তমান $ সে Ee সকালে ভাত খায় '\nWET FEM       3 TF জাত খাচ্ছে।\nTE মর্তঘান 1 সে ভাত থেকেছে।\n) সনতীত্তাদ ¢\nসাঘরণ অতীত     $ সে জড় DR\nmatte mow AOR\nঘটান dy      : সে ars foes '                    ক্্ে\n        পুরগটিত wie; wr উপস্থিত হওয়াহ পূর্বেই সে তাত টা      '\nfore কাল 5                               কর\nসাধারণ sfc    £ পে ভাত ma                                  &\nVO ভবিছাৎ 4 সে আষ্ক VIS খাকবে।॥                               &\nপুলঘটিত তবিঘাৎ 3 সে ডাত সেয়ে wR                             &\nSo\nSl\n&\n",
+  "engineConfidence": 53,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 578,
+      "confidence": 53
+    },
+    {
+      "rotation": 90,
+      "bnChars": 24,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 23,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:16:38.338Z"
+}

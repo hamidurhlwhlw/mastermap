@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 468,
+  "text": "পাপ           wei                     Ser        ——a rea\nLer       lami www. blag ppm      Tee\nপাইকার     i)         i  EL I ea,\n Be শপ [ভুত -----.\nপালক      পালিত অ্কৃত  Te—_\nhain}          fam          ছি বি _ লতি _----\nba        L._ _ Hz=        Tm Te\nTe     eR         ah [একদা ---\n3         om             সুমা আনিয়া তত\nFAS ATT \"পার    . fl    PNA A\nবন্ধন       যত        i    fe _ |] ৬\n™     |=       বেত     Loewy TTT\nATT     খেবন্দোধন্ত          NH        Beam 7\n(mom | হী        | EEE চ জার\ndL       “বব          তু বুদ্ধিমান    “gm\nfam      7           ।  de ddr\nবিজেতা    বলিত _ wen  4 el\nfat       FTE            -     -—\nB® eww bo      [0 WER\n3          ER          ale       TT eae        _\n[So]     Basi ইঁ Ed        ver\n=      চান            ভয় | জা\n'মনীস্বা      নিরোধ            মিলন        বস ও\nয়াম __ A       i ্্প্য      a=\na       TE         মদ Ee\ni            TT            - nl\nমহৎ     ল ক্স চক ___-\nfar         “Tn            i মস           বর\n|                     | মর\nkil      | ain            TE    রা লালে\n70         Toy          )        Ered           gard\n3         | SET—\nFo     3           am      দে en\nকোণ     | ais TE | Fae    |\nল. -                 he\ni - 23     ্     mo lw\nwr       Fairer | El       dell | ডা\nCRE        )      লায়েক_   চু ae     i\nmow            LCI RC\n",
+  "engineConfidence": 37,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 183,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 31,
+      "confidence": 39
+    },
+    {
+      "rotation": 270,
+      "bnChars": 20,
+      "confidence": 45
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:43:35.629Z"
+}

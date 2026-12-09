@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 219,
+  "text": "দল                                                                            .\nEA RE কোনটেঃ (Roe may             রা\n+  et চলত TR TE :            যদ লচ্ন:oN TH fg ৫\nfers নীলিমা     ww. DAES\n৭. রাঙ্গা যায় গাল; আসে             ঘ. শীতে বস\nগা ER কাব্যমন্ত্র কোনটি?  নিব Fs 2k তাল oy        LE\nক. ক্ষণিকা                         খ. সান 13:35 কোমল গান্ধার\nগ. পাখির কাছে FO বাটে     ©. BFS Bei\n‘     ot আল মাহমুদের STR সমন? RS কের দ্যা? ga »                LL\nক ব্গতঘার্শেব OTF                 *. মেননালী কাবিন\n£2 (WUT             w. কাল্রে TF\nof, (হমল্যর্ত                    FT TN                    Bann\nIL       \"\nvi\n॥ ১৯৪৩ সারার ১২ (ERT TRIE CAN WLR কবেন।              -\n ১৯৭ সালের & ret INTE মাহা যান\n.                              |\nA 1\nBerm ৭ ঢিলে বোঠার Fie - উন্সওরের গণআন্দোলনের (TD dfs |\n. COTE) (TET STR ১৯৪৩ 44 TRA, ফকির ART\n____ _ বিদ্রোহ সুতি Sui উপাদান ইণন্যাসে নিখুতভবে SE হযেছে। _\nগর           * দুখে খাতে উৎপাত                        « BTR গুম\n* অ্বনা ঘরে yw                        + খোয়রি\n_1 + নিলির sm Svs            ee\n  _ | $সং্রুত্তির ভাঙ্গা সেতু\n,                                 রাসা                      ্\nDORR wy | pr, TET এবং OTE TCT Te war\nWn revo (Re) © াঘড়ারদ্জামন mn hg গৰীকুলাহ\nগামা (FTE) £ দৌলও BETTEদা! ফট\nTA (বলতে)? আবদুল AE\nSEAT (প্রবাদ) 4 TF                     &\n০,     SRT (REY) ; আলওল      ওজর\nLE      বিভিন্ন প্রতিযোগিতাগ্রণ্কে A ক্ষার SER     চা\nTF যাতে ma gl কার লেখা ? (এ তম বি?               কী\n₹ INTs ছলিয়াস য. শহীদুল A             SE\noo               LCR         IS\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 458,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 19,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:59:12.357Z"
+}

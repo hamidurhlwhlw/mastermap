@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 176,
+  "text": "ঢা ৮৯৭ সাতে ফিলাই্দহ FOR রা _             RV\n৬ fis পাঁবৈক্লেহ alo প্ররে Bure FA STOW            co 1চর ৭\n২ ১৯৬৪ সালের ১৩ SER ঢায              on        +\n| ap. বাংশা AE অবদান ০         a\nFREY      « TFA                  + TERA               SA A\n| 4 graf বনি জাদম\new; ০০০০০০০০০০০       IY\nwwe 5a সঅভিয়াল             + TEER\nFrome Sod es gE (সাং) এব Ee             র্           ]\nব্বিতিন্ন প্রতিযোগিতামূলক ATA প্রশ্নোত্তর\nক ফি গোলাম ম়েস্বিফা পরালোকণযন করেন- (RET হসগাতানে সকার Sg\nড.১১৮০ ABET ie SEAT ১৯৯২ ARNT ১০ মটর\nAha হট TEA je তবে 2 T ১১৭০ ARNE ১১ Wii       Ts\nক Gr এছের TG) 1 2% A GRE বারও\nIR TILE LIL         € তারা\nশষ rR sa       © (RIE বড়                 fo\n& 'বনিআদছ' STR TRAE. নে মলা ৫ সাল মি রদ ২৫৭ BRT NT EE Ua\nTrae aa       ২ ১8: rE Fee\nখ 10043        Vana            Pa\n—_— er —_\n* ১৬৯৮ FRR GROVE মায়ের (hr রা Lue]\nHTH FRA F724\n* কিনি ছিলেন একাধারে WOES, সাংবাদিক এএং বচন তবিদ ।               \"\n* তিনি Fag কনা খাত cre\n« ভিনি REE  জূলহযোগ ও WE ১1লসের সাথে যুক্ত Reed\n+ তিনি ১৯৫৪ মালের gow afew mad ছিলেন ।              andl\n« ১৯৭৯ FFE এষ OF Tyrme mes,\n[Se oer es |\nউপন্যাস ame                    py\nচা A ie A\n- __ __ * আমমাসী                                        জর\nপ্রবন্ধ   TI $ জামার দেখা Te I lai TTL “5\nতা               বছর (আত্মজীবনী)\n৷\n&\n&\n",
+  "engineConfidence": 43,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 396,
+      "confidence": 43
+    },
+    {
+      "rotation": 90,
+      "bnChars": 29,
+      "confidence": 37
+    },
+    {
+      "rotation": 270,
+      "bnChars": 34,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:49:18.117Z"
+}

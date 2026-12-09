@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 503,
+  "text": "পড় ০০ LL\n+ নিযের ফোন TRS শুদ্ধ স্যাম ee a Wr repre\na\nক. আপনি সণর্িবাবে AGT A আপনি পল্বাবে আমন্তিত\nগ. maf পরিবারবর্ণসহ artis ঘ. We আপনার পরিবারসহ wie উত্তর ক\n+ কোন বাক্যটি শুদ্ধ? 1/॥ ERT CRAY FRR চন ল্যান TN)\nকক. আব্বার কথাই TW       «WR কতা প্রমাণিত হলো\nগ. আমার কথা LAT হলো         ক্ষ জামার ক্ৰাই প্রমার্থীত হলো             Bom\n+ কোন TOM ওদ্ধ (Fw লব যন iw\nক্ষ. স্যালি pd ogre) শ্রষ্ঠতর খ. জানি মুখ অপেক্ষা পেষ্ট\nগ. স্ঞানি qe অপেক্ষা পেষ্ট       9, ant gd ger শ্রেষ্ট                  উত্তর ঘ\n+ oF মাফ্যাটি ifaw WR (বলে ea tw a 40 কিট Eo VR or)\n3 fom pd জপেক্ষা শ্রেষ্ঠতর খ. কিদ্যান a wre apie\nগ, বিদ্যান মুর্খ অপেক্ষা ভাল    স্ব far q¥ wre oth         sme\n$ cw ow Ter oN কল ব্য লাস Ea,\nফ. গদিত সুৰ কান\nXE wf (Te করলায়\nগ. এ খৌন্দর্য ছেড়ে ক্যথাও নড়িতে ইচ্ছা য় নয\nছ. নৌকা স্রোতে Staaten                                 [2 2)\n$ নিয়ের কোন ft তুম? re, wh চল dR ও!\nক. gre গতি WX ঘরে wn         1, সাবধান পূর্বক চলবে\nশ সে জ্বাগোগ্য ES কবেছ্ছে         w orf TEE হলাম\nA. IRATE নয়                                                         Lo 1]\n| কোন out a পটু rt ov me wes ফান en\n© wha | wpa          RE, সোল\nগ. a . পন্য              দ্য vb. Ferme                LL\nজিত্যাথ্িক_ ব্যতিক্রম a: owas *পা- Site, TEs OH ER গুড্ধরণ\nছলো-সন্ধ/লশ্গিত্ব, পন্য এয় wma. al\nজা\nও\n&\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 526,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 21,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 20,
+      "confidence": 36
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:46:15.278Z"
+}

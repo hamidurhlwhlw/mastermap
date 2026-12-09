@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 25,
+  "text": "TN ক্র\nলা STATE (ফন erie অলি                                 বর\n[] fp        PAHOA atti LT\nআনাস            ম. Wan\nনি    Town wrt: অবাঙালি: কবি কো? Mv we ul                Ys\nক গোনিন্দণস           T, =\no, 6d                       দ. কিদ্যাপ্যত                         Fo\n$ Tf কোনিন্ণ' মাত কে! (ART ও ae fae Sed fi sot\nnana            1, (wm\n«, নিদযাদাদ                         দর FEwm                               fo.\nNate; ITT 160 FETS Praifa tafe কোকিল' ছিদোৰে rs ছিলেন |\n$ নিদাপতি খেোখাব্ায আবি Re? Incr পেস রা কানন খু oor দকua em\nwR\nকক শরইতুপর            fife\nQUITE                      ww                           [on\n₹$ ret লিখেছেন- bine\nক. ব্রীন্দ্রন:ণ ঠাকুর            +. মাইকেল Ne দত            ০০\nপ. Sn [Rime       TTA            El TE\nTE we কী a aka       ——     3\n® goa fla ew ...frida de       |\n৬ Lama Af যোগফল সর ৬ Tonk vn 1\nTAT নন WT FL foil wer বণ va Su nn কুক পদ? ২০৭\n3, on           — Ts Reid    |\n9, ols                 ow af                  , Smt\n¢ বন্লবুনি'- তে কেনি স্কবি পাদাবশি রচনা করেন। Ow দলে ww অর 01১41\nক vey                   Em\nগ বিদ্যাগতি                o FT                SE:\n* কলে এর A আমর সময যে ore of TR Fo Rf md\nTw                       A. wif\nগ. বলবি                      wig                       LL\n& re fi: vagy Adon\nক. rm orm             « aw am\nne vy               Jn নাম                      '\nbooties কোল আমায় বচিত! em\nক WEE বালা             myo                    ut\nNFER                আ. anf\nNl\nKi\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 281,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 26,
+      "confidence": 46
+    },
+    {
+      "rotation": 270,
+      "bnChars": 10,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:17:31.235Z"
+}

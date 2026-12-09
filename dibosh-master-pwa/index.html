@@ -1,0 +1,5811 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#006a4e">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<meta name="description" content="বাংলাদেশ ও বিশ্বের গুরুত্বপূর্ণ দিবস — চাকরি/বিসিএস পরীক্ষার জন্য ছড়া দিয়ে মনে রাখার অ্যাপ। অফলাইনে কাজ করে।">
+<title>দিবস মাস্টার — চাকরি পরীক্ষার দিবস মনে রাখার অ্যাপ</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="দিবস মাস্টার">
+<style>
+:root{
+  --green:#006a4e; --green-l:#0d8f6b; --red:#f42a41; --gold:#f2b705;
+  --bg:#f4f6f5; --card:#ffffff; --ink:#12211c; --ink2:#5a6b65; --line:#e2e8e5;
+  --shadow:0 2px 10px rgba(16,44,36,.07); --shadow-lg:0 12px 34px rgba(16,44,36,.14);
+  --r:18px; --max:820px;
+}
+html[data-theme="dark"]{
+  --bg:#0c1512; --card:#13201b; --ink:#eaf3ef; --ink2:#8fa8a0; --line:#22332c;
+  --shadow:0 2px 10px rgba(0,0,0,.4); --shadow-lg:0 14px 40px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:'Noto Sans Bengali','Hind Siliguri','Kalpurush','SolaimanLipi',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:var(--bg); color:var(--ink); line-height:1.62;
+  padding-bottom:86px; font-size:15.5px;
+  transition:background .25s,color .25s;
+  overscroll-behavior-y:contain;
+}
+img{max-width:100%}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit;font-size:inherit}
+input{font-family:inherit}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:linear-gradient(135deg,var(--green) 0%,#014936 60%,#013627 100%);
+  color:#fff; padding:14px 16px 16px;
+  box-shadow:0 4px 20px rgba(0,60,44,.28);
+}
+.topbar .row{display:flex;align-items:center;gap:10px;max-width:var(--max);margin:0 auto}
+.logo{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:radial-gradient(circle at 34% 34%,var(--red) 0 28%,transparent 29%),#fff2;
+  border:2px solid rgba(255,255,255,.85); position:relative;
+}
+.logo::after{content:'';position:absolute;inset:0;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.title{font-weight:800;font-size:17.5px;letter-spacing:.2px;line-height:1.2}
+.title small{display:block;font-weight:500;font-size:11.5px;opacity:.78;letter-spacing:.3px}
+.iconbtn{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:rgba(255,255,255,.13);font-size:17px;transition:.18s;
+}
+.iconbtn:active{transform:scale(.93);background:rgba(255,255,255,.24)}
+.spacer{flex:1}
+
+/* ---------- search ---------- */
+.searchwrap{max-width:var(--max);margin:12px auto 0;position:relative}
+.searchwrap input{
+  width:100%;padding:12px 14px 12px 42px;border-radius:14px;border:0;
+  background:rgba(255,255,255,.16);color:#fff;font-size:14.5px;outline:none;
+}
+.searchwrap input::placeholder{color:rgba(255,255,255,.65)}
+.searchwrap .si{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.75;font-size:15px}
+
+/* ---------- layout ---------- */
+main{max-width:var(--max);margin:0 auto;padding:16px 14px 10px}
+.screen{display:none;animation:fade .28s ease}
+.screen.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+
+.card{background:var(--card);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);border:1px solid var(--line);margin-bottom:13px}
+h2.sec{font-size:15px;margin:22px 2px 11px;display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:800}
+h2.sec .bar{width:4px;height:16px;border-radius:3px;background:var(--red)}
+h2.sec .cnt{margin-left:auto;font-size:11.5px;color:var(--ink2);font-weight:600;background:var(--bg);padding:2px 9px;border-radius:20px}
+
+/* ---------- hero countdown ---------- */
+.hero{
+  border-radius:22px;padding:18px 18px 16px;color:#fff;position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#0d8f6b,#006a4e 55%,#02392b);
+  box-shadow:var(--shadow-lg);margin-bottom:14px;
+}
+.hero::before{content:'';position:absolute;right:-46px;top:-52px;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero::after{content:'';position:absolute;right:22px;bottom:-58px;width:110px;height:110px;border-radius:50%;background:rgba(244,42,65,.22)}
+.hero .lab{font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;opacity:.8;font-weight:700}
+.hero .dname{font-size:20px;font-weight:800;margin:6px 0 4px;line-height:1.35;position:relative;z-index:1}
+.hero .date{font-size:13px;opacity:.86}
+.hero .cd{display:flex;gap:8px;margin-top:14px;position:relative;z-index:1}
+.hero .cd div{background:rgba(255,255,255,.15);border-radius:12px;padding:7px 12px;text-align:center;min-width:56px;backdrop-filter:blur(4px)}
+.hero .cd b{display:block;font-size:19px;line-height:1.1}
+.hero .cd span{font-size:10px;opacity:.8;letter-spacing:.5px}
+
+/* ---------- today ---------- */
+.todaychip{display:inline-flex;align-items:center;gap:7px;background:rgba(244,42,65,.12);color:var(--red);font-size:12px;font-weight:800;padding:5px 12px;border-radius:20px;margin-bottom:8px}
+
+/* ---------- day card ---------- */
+.day{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:9px;
+  box-shadow:var(--shadow);overflow:hidden;transition:.2s;position:relative;
+}
+.day::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3.5px;background:var(--green)}
+.day[data-type="intl"]::before{background:#2b7fd4}
+.day[data-type="un"]::before{background:#7a5cd6}
+.day .hd{display:flex;align-items:flex-start;gap:11px;padding:12px 13px;cursor:pointer}
+.dnum{
+  flex:0 0 auto;min-width:42px;text-align:center;border-radius:11px;padding:5px 6px;
+  background:linear-gradient(150deg,rgba(0,106,78,.1),rgba(0,106,78,.04));
+  color:var(--green);font-weight:800;font-size:15px;line-height:1.15;border:1px solid rgba(0,106,78,.16);
+}
+html[data-theme="dark"] .dnum{background:rgba(13,143,107,.16);color:#4fd6a8;border-color:rgba(13,143,107,.35)}
+.dnum small{display:block;font-size:8.5px;font-weight:700;letter-spacing:.6px;opacity:.72}
+.dbody{flex:1;min-width:0}
+.dname{font-weight:700;font-size:14.6px;line-height:1.45}
+.dmeta{font-size:11.5px;color:var(--ink2);margin-top:2px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{font-size:10px;font-weight:700;padding:2px 7px;border-radius:6px;letter-spacing:.3px}
+.tag.nat{background:rgba(0,106,78,.12);color:var(--green)}
+.tag.int{background:rgba(43,127,212,.13);color:#2b7fd4}
+.tag.un{background:rgba(122,92,214,.14);color:#7a5cd6}
+.tag.star{background:rgba(244,42,65,.13);color:var(--red)}
+html[data-theme="dark"] .tag.nat{background:rgba(13,143,107,.2);color:#57d8ab}
+.day .more{padding:0 13px 13px;display:none;animation:fade .22s}
+.day.open .more{display:block}
+.day .more .block{margin-top:9px;font-size:13.4px;color:var(--ink2)}
+.day .more .block b{color:var(--ink);display:block;font-size:12px;letter-spacing:.4px;text-transform:uppercase;margin-bottom:3px;opacity:.72;font-weight:800}
+.altname{display:inline-block;background:var(--bg);border:1px dashed var(--line);border-radius:8px;padding:2px 9px;font-size:12.2px;margin:3px 4px 0 0;color:var(--ink)}
+.storybox{background:linear-gradient(135deg,rgba(242,183,5,.13),rgba(242,183,5,.05));border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:9px 12px;margin-top:9px;font-size:13.2px}
+.chev{flex:0 0 auto;color:var(--ink2);font-size:13px;transition:.25s;margin-top:6px}
+.day.open .chev{transform:rotate(180deg)}
+.learnbtn{
+  font-size:11.5px;font-weight:700;border-radius:9px;padding:5px 11px;margin-top:10px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink2);transition:.18s;
+}
+.learnbtn.on{background:var(--green);color:#fff;border-color:var(--green)}
+
+/* ---------- month chips ---------- */
+.chips{display:flex;gap:7px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;padding:7px 14px;border-radius:20px;font-size:13px;font-weight:700;
+  background:var(--card);border:1px solid var(--line);color:var(--ink2);transition:.18s;
+}
+.chip.on{background:var(--green);color:#fff;border-color:var(--green);box-shadow:0 4px 14px rgba(0,106,78,.3)}
+
+/* ---------- story / rhyme ---------- */
+.story-card{background:var(--card);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);border:1px solid var(--line);margin-bottom:12px;cursor:pointer}
+.story-card .top{display:flex;align-items:center;gap:11px}
+.story-card .em{font-size:25px;flex:0 0 auto;width:46px;height:46px;display:grid;place-items:center;background:var(--bg);border-radius:13px}
+.story-card h3{margin:0;font-size:14.6px;flex:1}
+.rhyme{
+  font-size:14.6px;line-height:2;white-space:pre-line;font-weight:600;color:var(--green);
+  margin:12px 0 0;padding:13px 15px;border-radius:13px;
+  background:linear-gradient(135deg,rgba(0,106,78,.075),rgba(0,106,78,.02));
+  border:1px dashed rgba(0,106,78,.28);
+}
+html[data-theme="dark"] .rhyme{color:#5fdcb4;background:rgba(13,143,107,.1);border-color:rgba(13,143,107,.35)}
+.detail{font-size:13.4px;color:var(--ink2);margin-top:11px;border-top:1px dashed var(--line);padding-top:11px;display:none}
+.story-card.open .detail{display:block}
+
+/* ---------- traps ---------- */
+.trap{background:var(--card);border-radius:15px;border:1px solid var(--line);margin-bottom:10px;box-shadow:var(--shadow);overflow:hidden}
+.trap .q{padding:13px 15px;font-weight:700;font-size:13.8px;display:flex;gap:9px;align-items:flex-start;cursor:pointer}
+.trap .q .ic{flex:0 0 auto;color:var(--red);font-weight:900}
+.trap .a{display:none;padding:0 15px 14px;font-size:13.3px;color:var(--ink2)}
+.trap.open .a{display:block}
+.memo{background:rgba(122,92,214,.1);border-radius:10px;padding:8px 12px;margin-top:9px;font-size:13px;color:#7a5cd6;font-weight:700}
+html[data-theme="dark"] .memo{color:#a893f0}
+
+/* ---------- quiz ---------- */
+.qbox{background:var(--card);border-radius:var(--r);padding:18px;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.progress{height:6px;border-radius:6px;background:var(--bg);overflow:hidden;margin-bottom:16px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--green-l));width:0;transition:width .35s;border-radius:6px}
+.qtext{font-size:15.5px;font-weight:700;line-height:1.6;margin-bottom:14px}
+.opt{
+  display:block;width:100%;text-align:left;padding:12px 14px;border-radius:12px;margin-bottom:8px;
+  border:1.5px solid var(--line);background:var(--bg);font-size:14px;transition:.16s;color:var(--ink);
+}
+.opt:active{transform:scale(.99)}
+.opt.right{background:rgba(0,106,78,.14);border-color:var(--green);font-weight:700;color:var(--green)}
+.opt.wrong{background:rgba(244,42,65,.12);border-color:var(--red);color:var(--red)}
+.opt:disabled{cursor:default}
+.expl{font-size:13px;color:var(--ink2);background:var(--bg);border-radius:11px;padding:11px 13px;margin-top:6px;display:none;border-left:3px solid var(--green)}
+.expl.show{display:block}
+.btn{
+  width:100%;padding:13px;border-radius:13px;background:var(--green);color:#fff;font-weight:800;
+  font-size:14.5px;margin-top:14px;box-shadow:0 6px 18px rgba(0,106,78,.28);transition:.18s;
+}
+.btn:active{transform:scale(.985)}
+.btn.ghost{background:var(--bg);color:var(--ink2);box-shadow:none;border:1px solid var(--line)}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:6px}
+.stat{background:var(--card);border-radius:15px;padding:13px 8px;text-align:center;border:1px solid var(--line);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:21px;color:var(--green);font-weight:800;line-height:1.2}
+.stat span{font-size:10.5px;color:var(--ink2);font-weight:600}
+
+/* ---------- bottom nav ---------- */
+nav{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  background:var(--card);border-top:1px solid var(--line);
+  display:flex;padding:7px 4px calc(7px + env(safe-area-inset-bottom));
+  box-shadow:0 -4px 22px rgba(0,0,0,.07);
+}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 0;color:var(--ink2);font-size:10.5px;font-weight:700;border-radius:11px;transition:.16s}
+nav button .ni{font-size:19px;line-height:1;filter:grayscale(1);opacity:.62;transition:.16s}
+nav button.on{color:var(--green)}
+nav button.on .ni{filter:none;opacity:1;transform:translateY(-1px)}
+
+/* ---------- misc ---------- */
+.empty{text-align:center;color:var(--ink2);padding:44px 20px;font-size:14px}
+.empty .big{font-size:38px;display:block;margin-bottom:8px;opacity:.55}
+.note{font-size:12.2px;color:var(--ink2);background:var(--bg);border-radius:12px;padding:11px 13px;margin-top:10px;border-left:3px solid var(--gold)}
+.src{font-size:12px;color:var(--ink2);padding:9px 2px;border-bottom:1px dashed var(--line)}
+.src a{color:var(--green);text-decoration:none;font-weight:600}
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);z-index:99;
+  background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:22px;font-size:13px;font-weight:700;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.inst{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,28px);z-index:98;opacity:0;pointer-events:none;
+  background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;
+  box-shadow:var(--shadow-lg);padding:13px 16px;width:min(340px,92vw);transition:.3s;
+}
+.inst.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.inst b{display:block;font-size:13.5px;margin-bottom:3px}
+.inst p{margin:0;font-size:12.3px;color:var(--ink2)}
+.inst .x{position:absolute;top:8px;right:11px;color:var(--ink2);font-size:15px}
+.fw{font-size:11.5px;text-align:center;color:var(--ink2);padding:16px 0 8px}
+.fw a{color:var(--green)}
+
+/* utilities */
+.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.starbtn{
+  display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:20px;
+  font-size:12.5px;font-weight:800;border:1px solid var(--line);background:var(--card);color:var(--ink2);transition:.18s
+}
+.starbtn.on{background:var(--red);color:#fff;border-color:var(--red);box-shadow:0 4px 14px rgba(244,42,65,.28)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--ink2);font-weight:700;margin:0 2px 10px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px;vertical-align:middle}
+.dangerbtn{width:100%;padding:11px;border-radius:12px;background:rgba(244,42,65,.1);color:var(--red);font-weight:800;font-size:13.5px;border:1px solid rgba(244,42,65,.28);margin-top:10px}
+
+/* ---------- exam evidence ---------- */
+.famtag{display:inline-block;font-size:11px;font-weight:800;padding:3px 9px;border-radius:7px;margin:0 5px 5px 0}
+.evday{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:11px;box-shadow:var(--shadow)}
+.evhd{display:flex;align-items:center;gap:11px}
+.evem{flex:0 0 auto;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:21px;background:var(--bg)}
+.evtitle{font-weight:800;font-size:14.4px;line-height:1.4}
+.evsub{font-size:11.5px;color:var(--ink2);font-weight:700;margin-top:1px}
+.evcount{flex:0 0 auto;text-align:center;background:rgba(244,42,65,.1);color:var(--red);border-radius:11px;padding:5px 10px;font-weight:800;font-size:16px;line-height:1.1}
+.evcount small{display:block;font-size:8.5px;font-weight:700;opacity:.8;letter-spacing:.3px}
+.evfams{margin-top:10px;display:flex;flex-wrap:wrap}
+.evqs{margin-top:6px}
+.evq{font-size:12.4px;color:var(--ink2);background:var(--bg);border-radius:8px;padding:6px 10px;margin-bottom:5px;line-height:1.5}
+.evrows{max-height:0;overflow:hidden;transition:max-height .32s ease;margin-top:0}
+.evday.open .evrows{max-height:2400px;margin-top:8px}
+.evrow{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:12.6px}
+.evrow:last-child{border-bottom:0}
+.evyr{flex:0 0 auto;font-weight:800;color:var(--green);font-size:11.5px;min-width:38px;background:rgba(0,106,78,.08);padding:2px 6px;border-radius:6px;text-align:center}
+html[data-theme="dark"] .evyr{color:#4fd6a8;background:rgba(13,143,107,.16)}
+.evname{flex:1;min-width:0;line-height:1.45}
+.evbadge{flex:0 0 auto;font-size:9.5px;font-weight:800;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.evtoggle{width:100%;margin-top:10px;padding:8px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--ink2);font-size:12.3px;font-weight:800}
+nav button{font-size:9.5px}
+.evsnip{background:rgba(244,42,65,.05);border-left:3px solid var(--red);border-radius:0 9px 9px 0;padding:8px 11px;margin-top:9px;font-size:12.6px;line-height:1.6}
+.evmrow{}
+.evmore{margin-left:6px;font-size:11.5px;font-weight:800;color:var(--red);text-decoration:underline;text-underline-offset:2px}
+
+/* ---------- unified evidence block in day card ---------- */
+.evblock{background:linear-gradient(135deg,rgba(244,42,65,.055),rgba(244,42,65,.015));border-left:3px solid var(--red);border-radius:0 11px 11px 0;padding:10px 12px;margin-top:10px}
+.evstars{font-size:14px;letter-spacing:1px;margin:3px 0 6px;font-weight:800}
+.evrange{font-size:11px;font-weight:800;color:var(--ink2);background:var(--bg);padding:2px 8px;border-radius:20px;letter-spacing:0;margin-left:5px}
+.evblock .evrow{border-bottom:1px dashed var(--line);font-size:12.3px}
+.evblock .evrow:last-of-type{border-bottom:0}
+/* top-10 rank badge on list */
+.rankbadge{position:absolute;top:10px;right:11px;font-size:9.5px;font-weight:900;background:var(--gold);color:#3a2c00;padding:2px 7px;border-radius:20px;letter-spacing:.3px}
+.day.ranked{padding-top:0}
+.msrow{display:flex;align-items:center;gap:9px;font-size:12.8px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.msrow:last-child{border-bottom:0}
+
+/* ---------- install / download UI ---------- */
+.install-top{position:relative}
+.install-top.ready{background:rgba(242,183,5,.9);color:#3a2c00;animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.09)}}
+.netbadge{display:none;max-width:var(--max);margin:9px auto -4px;font-size:11.5px;font-weight:800;
+  background:rgba(242,183,5,.18);color:#8a6400;padding:6px 13px;border-radius:20px;text-align:center}
+html[data-theme="dark"] .netbadge{background:rgba(242,183,5,.14);color:#f2c94c}
+body.offline .netbadge{display:block}
+.installsection .btn{margin-top:0}
+
+/* ================= first-run install overlay ================= */
+.ovl{position:fixed;inset:0;z-index:200;display:none;overflow-y:auto;
+  background:rgba(6,26,20,.72);backdrop-filter:blur(7px);padding:20px 14px 30px}
+.ovl.show{display:block;animation:ovlin .3s ease}
+@keyframes ovlin{from{opacity:0}to{opacity:1}}
+.ovlbox{max-width:440px;margin:0 auto;background:var(--card);border-radius:24px;padding:22px 18px 16px;
+  box-shadow:0 24px 70px rgba(0,0,0,.42);animation:ovlup .35s ease}
+@keyframes ovlup{from{transform:translateY(26px);opacity:0}to{transform:none;opacity:1}}
+.ovlicon{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;font-size:32px;
+  margin:0 auto 12px;background:linear-gradient(140deg,#0d8f6b,#006a4e);box-shadow:0 10px 24px rgba(0,106,78,.35)}
+.ovltitle{text-align:center;font-size:20px;margin:0;font-weight:800}
+.ovlsub{text-align:center;font-size:12.4px;color:var(--ink2);margin:5px 0 16px;line-height:1.6}
+.ovlcard{display:flex;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:15px;padding:12px 13px;margin-bottom:9px}
+.ovlcard.big{border-color:rgba(0,106,78,.36);background:linear-gradient(135deg,rgba(0,106,78,.09),rgba(0,106,78,.02))}
+.ovlnum{flex:0 0 auto;width:26px;height:26px;border-radius:9px;display:grid;place-items:center;
+  background:var(--green);color:#fff;font-weight:800;font-size:13px}
+.ovlcard b{font-size:13.6px;display:block;margin-bottom:3px}
+.ovlcard p{margin:0;font-size:12.3px;color:var(--ink2);line-height:1.72}
+.ovlhint{color:var(--green);font-weight:700}
+.ovlbtn{margin-top:8px;padding:8px 14px;border-radius:10px;background:var(--green);color:#fff;
+  font-size:12.5px;font-weight:800;box-shadow:0 4px 14px rgba(0,106,78,.28)}
+.ovlgo{width:100%;margin-top:12px;padding:14px;border-radius:14px;background:var(--green);color:#fff;
+  font-weight:800;font-size:15px;box-shadow:0 8px 22px rgba(0,106,78,.34)}
+.ovlgo:active{transform:scale(.985)}
+.ovlskip{text-align:center;font-size:11.5px;color:var(--ink2);padding:12px 0 4px;font-weight:700;cursor:pointer}
+.ovlcard code{background:rgba(0,0,0,.06);padding:1px 6px;border-radius:5px;font-size:11.5px}
+html[data-theme="dark"] .ovlcard code{background:rgba(255,255,255,.1)}
+@media(min-width:560px){ .ovlbox{padding:26px 24px 18px} }
+
+/* install card must never block the page */
+.inst{max-height:74vh;overflow-y:auto}
+.inst:not(.show){pointer-events:none}
+
+</style>
+  <link rel="icon" href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20192%20192%27%3E%3Crect%20width%3D%27192%27%20height%3D%27192%27%20rx%3D%2742%27%20fill%3D%27%23006a4e%27/%3E%3Ccircle%20cx%3D%2796%27%20cy%3D%2796%27%20r%3D%2744%27%20fill%3D%27%23f42a41%27/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="row">
+    <div class="logo" aria-hidden="true"></div>
+    <div class="title">দিবস মাস্টার<small>চাকরি পরীক্ষার দিবস — ছড়ায় মনে রাখুন</small></div>
+    <div class="spacer"></div>
+    <button class="iconbtn install-top" id="installTopBtn" aria-label="অ্যাপ ডাউনলোড করুন" title="অ্যাপ ইনস্টল করুন">⬇</button>
+    <button class="iconbtn" id="themeBtn" aria-label="থিম">🌙</button>
+  </div>
+  <div id="netBadge" class="netbadge">📴 অফলাইন মোড — সবকিছু কাজ করবে</div>
+  <div class="searchwrap">
+    <span class="si">🔍</span>
+    <input id="searchInput" type="search" placeholder="দিবস খুঁজুন — যেমন: ভাষা, এইডস, ২৬ মার্চ…" autocomplete="off">
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ TODAY ============ -->
+  <section class="screen active" id="screen-today">
+    <div class="row" style="margin:2px 2px 10px">
+      <span id="todayDate" style="font-size:12.5px;font-weight:800;color:var(--ink2)"></span>
+    </div>
+
+    <div id="heroBox"></div>
+
+    <div class="stats" style="margin:14px 0 4px">
+      <div class="stat"><b id="statTotal">০</b><span>মোট দিবস</span></div>
+      <div class="stat"><b id="statDone">০</b><span>মুখস্থ</span></div>
+      <div class="stat"><b id="statQuiz">০%</b><span>কুইজ স্কোর</span></div>
+    </div>
+    <div class="progress" style="margin:10px 2px 0"><i id="progressFill"></i></div>
+
+    <div id="monthHook"></div>
+
+    <h2 class="sec"><span class="bar"></span>পরবর্তী দিবসগুলো</h2>
+    <div id="upcoming"></div>
+
+    <h2 class="sec"><span class="bar"></span>কীভাবে মনে রাখবেন — ৩ ধাপ</h2>
+    <div class="card">
+      <div style="display:flex;gap:11px;margin-bottom:11px">
+        <div style="font-size:22px">1️⃣</div>
+        <div><b style="font-size:14px">ছড়ায় কাঠামো</b>
+          <div style="font-size:13px;color:var(--ink2)">“গল্প” ট্যাবে ১২ মাসের ১২টি ছড়া — পুরো বছরের মানচিত্র মাথায় বসে যাবে।</div></div>
+      </div>
+      <div style="display:flex;gap:11px;margin-bottom:11px">
+        <div style="font-size:22px">2️⃣</div>
+        <div><b style="font-size:14px">ফাঁদ আলাদা করুন</b>
+          <div style="font-size:13px;color:var(--ink2)">“ফাঁদ” ট্যাবে সাদৃশ্যপূর্ণ তারিখগুলো পাশাপাশি — ভুল হওয়ার আশঙ্কা কমে।</div></div>
+      </div>
+      <div style="display:flex;gap:11px">
+        <div style="font-size:22px">3️⃣</div>
+        <div><b style="font-size:14px">কুইজে যাচাই</b>
+          <div style="font-size:13px;color:var(--ink2)">প্রতিদিন ১০টি করে প্রশ্ন — স্কোর নিজে থেকেই সেভ থাকবে।</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIST ============ -->
+  <section class="screen" id="screen-list">
+    <div class="chips" id="monthChips"></div>
+    <div class="row" style="margin:-2px 0 10px">
+      <button class="starbtn" id="starFilter">★ শুধু অতি গুরুত্বপূর্ণ</button>
+      <button class="starbtn" id="sortByExam">📊 পরীক্ষায় বেশি আসা আগে</button>
+    </div>
+    <div id="monthSummary"></div>
+    <div style="display:flex;align-items:center;margin:0 2px 9px">
+      <div id="listTitle" style="font-weight:800;font-size:14.5px"></div>
+      <div class="spacer"></div>
+      <span style="font-size:11.5px;color:var(--ink2);font-weight:700;background:var(--card);padding:3px 10px;border-radius:20px;border:1px solid var(--line)"><span id="listCount">০</span> টি</span>
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--green)"></i>জাতীয়</span>
+      <span><i style="background:#2b7fd4"></i>আন্তর্জাতিক</span>
+      <span><i style="background:#7a5cd6"></i>জাতিসংঘ</span>
+    </div>
+    <div id="dayList"></div>
+    <div class="note">👆 যেকোনো দিবসে ট্যাপ করলে <b>“যে নামে পরীক্ষায় আসে”</b>, এক লাইনের তথ্য এবং মনে রাখার কৌশল খুলবে।</div>
+  </section>
+
+  <!-- ============ STORIES ============ -->
+  <section class="screen" id="screen-stories">
+    <div class="card" style="background:linear-gradient(135deg,rgba(0,106,78,.09),rgba(0,106,78,.02));border-left:4px solid var(--green)">
+      <b style="font-size:14.5px">🎭 গল্পে মনে রাখার পদ্ধতি</b>
+      <p style="margin:6px 0 0;font-size:13px;color:var(--ink2)">মানুষ খাঁটি তথ্য ভোলে, কিন্তু <b>ছন্দ ও গল্প</b> মনে রাখে। নিচের প্রতিটি মাসের ছড়া জোরে ৩ বার পড়ুন — এরপর ঐ মাসের তারিখগুলো প্রায় নিজে থেকেই মনে পড়বে। ছড়ায় ট্যাপ করলে সেই মাসের ব্যাখ্যা খুলবে।</p>
+    </div>
+    <h2 class="sec"><span class="bar"></span>১২ মাসের ১২টি ছড়া</h2>
+    <div id="storyList"></div>
+  </section>
+
+  <!-- ============ TRAPS ============ -->
+  <section class="screen" id="screen-traps">
+    <div class="card" style="background:linear-gradient(135deg,rgba(244,42,65,.09),rgba(244,42,65,.02));border-left:4px solid var(--red)">
+      <b style="font-size:14.5px">⚠️ পরীক্ষার সবচেয়ে বড় ফাঁদ</b>
+      <p style="margin:6px 0 0;font-size:13px;color:var(--ink2)">বেশিরভাগ ভুল হয় <b>একই রকম শোনা দুটি দিবস</b> গুলিয়ে ফেলার কারণে। নিচের জোড়াগুলো পাশাপাশি দেখে মনে রাখুন — প্রশ্ন আসলে আর বিভ্রান্ত হবেন না।</p>
+    </div>
+    <h2 class="sec"><span class="bar"></span>গুলিয়ে ফেলার জোড়া</h2>
+    <div id="trapList"></div>
+    <h2 class="sec"><span class="bar"></span>একই সংখ্যার দিবস</h2>
+    <div id="clusterList"></div>
+  </section>
+
+  <!-- ============ EXAM EVIDENCE ============ -->
+  <section class="screen" id="screen-exam">
+    <div class="card" style="background:linear-gradient(135deg,rgba(244,42,65,.09),rgba(244,42,65,.02));border-left:4px solid var(--red)">
+      <b style="font-size:14.5px">📊 কোন দিবস কোন পরীক্ষায় এসেছে</b>
+      <p style="margin:6px 0 0;font-size:13px;color:var(--ink2)">
+        প্রতিটি দিবসের নিচে <b>আসল প্রশ্নপত্রের প্রমাণ</b> — কোন দপ্তর/কমিশন/ব্যাংকের পরীক্ষায়, কোন সালে এসেছে।
+        সময়কাল <b>২০০০–২০২৬</b>। মোট যাচাইকৃত উপস্থিতি: <b id="evTotal">০</b>।
+      </p>
+    </div>
+
+    <div class="stats" style="margin:12px 0 6px">
+      <div class="stat"><b id="evDays">০</b><span>দিবসে প্রমাণ</span></div>
+      <div class="stat"><b id="evAppear">০</b><span>মোট উপস্থিতি</span></div>
+      <div class="stat"><b id="evQ">০</b><span>প্রশ্ন বিশ্লেষিত</span></div>
+    </div>
+
+    <div class="chips" id="famChips" style="margin-top:10px"></div>
+
+    <div class="row" style="margin-bottom:10px">
+      <button class="starbtn" id="evSortBtn">⇅ সংখ্যা অনুযায়ী সাজানো</button>
+      <span style="font-size:11.5px;color:var(--ink2);font-weight:600">বেশি আসা দিবস আগে</span>
+    </div>
+
+    <div id="evList"></div>
+    <div class="note">🔎 <b>ব্যাখ্যা:</b> একটি সারি = ওই নির্দিষ্ট পরীক্ষার একটি প্রশ্নপত্রে ওই দিবস নিয়ে প্রশ্ন ছিল। পরীক্ষার নামের পাশে সাল = পরীক্ষার বছর। কিছু পুরোনো প্রশ্নপত্রে সাল না থাকলে শুধু পরীক্ষার নাম দেওয়া হয়েছে।</div>
+    <div class="note" id="evSourceNote"></div>
+  </section>
+
+  <!-- ============ QUIZ ============ -->
+  <section class="screen" id="screen-quiz"></section>
+
+  <!-- ============ ABOUT / SOURCES (in traps footer) ============ -->
+  <section class="screen" id="screen-about">
+    <h2 class="sec"><span class="bar"></span>তথ্যসূত্র</h2>
+    <div class="card" id="sourceCard"><div id="sourceList"></div></div>
+    <h2 class="sec"><span class="bar"></span>📲 অ্যাপ ডাউনলোড / ইনস্টল</h2>
+    <div class="card">
+      <div id="installStateBox">
+        <div style="font-size:13.4px;color:var(--ink2)">এই অ্যাপটি <b>PWA</b> — একবার ইনস্টল করলে ফোনের হোম স্ক্রিনে আইকন তৈরি হবে এবং <b>ইন্টারনেট ছাড়াই</b> পুরোটা চলবে।</div>
+      </div>
+      <button class="btn" id="installBigBtn" style="margin-top:12px">⬇ এখনই ইনস্টল করুন</button>
+      <div class="note" style="margin-top:10px">
+        <b>Chrome (Android/ডেস্কটপ):</b> উপরের বাটন কাজ না করলে — ঠিকানা বারের ডানে <b>⊕ / ⬇ আইকন</b> চাপুন, অথবা ⋮ মেনু → <b>“Install app”</b> / <b>“Add to Home screen”</b>।<br><br>
+        <b>iPhone/iPad (Safari):</b> Share (⬆) → <b>“Add to Home Screen”</b>।<br><br>
+        <b>ফাইল চাইলে:</b> নিচের বাটনে সিঙ্গেল-ফাইল HTML ডাউনলোড করুন — যেকোনো ব্রাউজারে ডাবল-ক্লিকেই চলবে।
+      </div>
+      <a class="btn ghost" id="downloadHtmlBtn" href="dibosh-master.html" download="DiboshMaster.html" style="display:block;text-align:center;text-decoration:none;margin-top:9px">⬇ সিঙ্গেল-ফাইল HTML ডাউনলোড</a>
+    </div>
+
+    <h2 class="sec"><span class="bar"></span>যেভাবে ব্যবহার করবেন</h2>
+    <div class="card" style="font-size:13.4px;color:var(--ink2)">
+      <p style="margin-top:0">এই অ্যাপটি সম্পূর্ণ <b>অফলাইনে</b> কাজ করে — ইন্টারনেট ছাড়াও খুলবে। ফোনের হোম স্ক্রিনে যোগ করলে সাধারণ অ্যাপের মতোই ব্যবহার করা যাবে:</p>
+      <p style="margin-bottom:6px"><b style="color:var(--ink)">Android (Chrome):</b> ব্রাউজারের ⋮ মেনু → “Add to Home screen / Install app”</p>
+      <p style="margin-bottom:6px"><b style="color:var(--ink)">iPhone (Safari):</b> Share বাটন → “Add to Home Screen”</p>
+      <p style="margin-bottom:0"><b style="color:var(--ink)">ডেস্কটপ (Chrome/Edge):</b> অ্যাড্রেস বারের ডানে ⊕ আইকনে ক্লিক করুন।</p>
+    </div>
+    <div class="note">📌 কিছু দিবসের তারিখ ও নামে উৎসভেদে সামান্য পার্থক্য থাকে (যেমন শিশু দিবস, শিক্ষক দিবসের জাতীয়/আন্তর্জাতিক সংস্করণ)। পরীক্ষায় সবচেয়ে প্রচলিত রূপটি রাখা হয়েছে, এবং দ্বিতীয় নামগুলোও প্রশ্নের অপশন হিসেবে দেওয়া হয়েছে যাতে ভুল না হয়।</div>
+    <h2 class="sec"><span class="bar"></span>প্রগ্রেস রিসেট</h2>
+    <div class="card">
+      <div style="font-size:13px;color:var(--ink2)">আপনার মুখস্থ-চিহ্ন ও কুইজ স্কোর এই ডিভাইসেই সেভ থাকে। নতুন করে শুরু করতে চাইলে রিসেট করুন।</div>
+      <button class="dangerbtn" id="resetBtn">সব প্রগ্রেস মুছে ফেলুন</button>
+    </div>
+    <div class="fw">দিবস মাস্টার • অফলাইন PWA • তথ্য ২০২৬ সাল পর্যন্ত উৎস থেকে যাচাইকৃত</div>
+  </section>
+
+</main>
+
+<nav>
+  <button class="on" data-go="today"><span class="ni">🏠</span>আজ</button>
+  <button data-go="list"><span class="ni">📅</span>দিবস</button>
+  <button data-go="stories"><span class="ni">🎭</span>গল্প</button>
+  <button data-go="traps"><span class="ni">⚠️</span>ফাঁদ</button>
+  <button data-go="exam"><span class="ni">📊</span>পরীক্ষা</button>
+  <button data-go="quiz"><span class="ni">🎯</span>কুইজ</button>
+  <button data-go="about"><span class="ni">ℹ️</span>তথ্য</button>
+</nav>
+
+
+<!-- ============ FIRST-RUN / INSTALL OVERLAY ============ -->
+<div class="ovl" id="firstRun">
+  <div class="ovlbox">
+    <div class="ovlicon">🇧🇩</div>
+    <h2 class="ovltitle">দিবস মাস্টার</h2>
+    <p class="ovlsub">চাকরি পরীক্ষার ১৫৭টি দিবস · ৫৪৩টি পরীক্ষার প্রমাণ · ছড়ায় মুখস্থ</p>
+
+    <div class="ovlcard big" id="ovlHttp">
+      <div class="ovlnum">১</div>
+      <div>
+        <b>অ্যাপ হিসেবে ইনস্টল করুন (২ ক্লিক)</b>
+        <p>ঠিকানা বারের ডান পাশে <b style="color:var(--green)">⊕ / ⬇ ইনস্টল</b> আইকনে ক্লিক করুন → <b>Install</b>। অথবা Chrome-এর <b>⋮</b> → <b>Install page as app</b>।<br><span class="ovlhint">→ হোম স্ক্রিন/ডেস্কটপে আইকন তৈরি হবে, ইন্টারনেট ছাড়াই চলবে</span></p>
+        <button class="ovlbtn" onclick="doInstall()">⬇ এখনই ইনস্টল করুন</button>
+      </div>
+    </div>
+
+    <div class="ovlcard" id="ovlFile">
+      <div class="ovlnum">১</div>
+      <div>
+        <b>এখনই অ্যাপ বানান (২ ক্লিক)</b>
+        <p>Chrome-এর ডান দিকের <b>⋮</b> → <b>Cast, save and share</b> → <b>Create shortcut…</b> → <b style="color:var(--green)">Open as window</b> টিক দিন → Create।<br><span class="ovlhint">→ আলাদা উইন্ডোতে খুলবে, ইন্টারনেট ছাড়াই চলবে</span></p>
+      </div>
+    </div>
+
+    <div class="ovlcard">
+      <div class="ovlnum">২</div>
+      <div>
+        <b>কুইজ ও অগ্রগতি নিজের ফোনে থাকবে</b>
+        <p>আপনার মুখস্থ-চিহ্ন, বুকমার্ক ও কুইজ স্কোর শুধু আপনার ডিভাইসেই সেভ থাকে — কোথাও পাঠানো হয় না।</p>
+        <button class="ovlbtn" onclick="saveSelf()">⬇ ব্যাকআপ ফাইল সেভ করুন</button>
+      </div>
+    </div>
+
+    <div class="ovlcard">
+      <div class="ovlnum">৩</div>
+      <div>
+        <b>মোবাইলে (Android) ইনস্টল</b>
+        <p>Chrome ⋮ মেনু → <b>Install app</b> বা <b>Add to Home screen</b>। iPhone-এ Safari-র Share (⬆️) → <b>Add to Home Screen</b>।</p>
+      </div>
+    </div>
+
+    <button class="ovlgo" id="firstRunGo">বুঝেছি — অ্যাপ শুরু করি →</button>
+    <div class="ovlskip" id="firstRunSkip">আর দেখাবেন না</div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<div class="inst" id="installCard">
+  <button class="x" id="instClose" aria-label="বন্ধ">✕</button>
+  <b>📲 অ্যাপটি ডাউনলোড করুন</b>
+  <p id="instSub">হোম স্ক্রিনে যোগ করলে ইন্টারনেট ছাড়াও খুলবে — অ্যাপের মতো।</p>
+  <div style="display:flex;gap:8px;margin-top:10px">
+    <button class="btn" id="instYes" style="margin:0;padding:9px;font-size:13px">⬇ ইনস্টল করুন</button>
+    <button class="btn ghost" id="instNo" style="margin:0;padding:9px;font-size:13px">পরে</button>
+  </div>
+  <div id="instHelp" style="display:none;margin-top:11px;font-size:11.8px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:9px"></div>
+</div>
+
+<script>
+/* ============ পরীক্ষায় আসার প্রমাণ (Exam Evidence) ============
+   সূত্র: Satt Academy প্রশ্নব্যাংক — প্রতিটি প্রশ্নের সাথে কোন কোন পরীক্ষায়
+   (কোন দপ্তর/কমিশন/ব্যাংক, কোন সালে) এসেছে তা ট্যাগ করা আছে। এখান থেকে
+   ২০০০–২০২৬ সময়ের মধ্যে যাচাইযোগ্য উপস্থিতিগুলো নেওয়া হয়েছে।
+   মোট যাচাইকৃত উপস্থিতি = 543, জড়িত প্রশ্ন = 79
+   ============================================================ */
+const EXAM_EVIDENCE = [
+ {
+  "date": "২৬ মার্চ / ১৭ এপ্রিল",
+  "name": "স্বাধীনতা ঘোষণা ও মুজিবনগর সরকার",
+  "emoji": "🇧🇩",
+  "questions": [
+   "বাংলাদেশ গণপ্রজাতন্ত্রের ঘোষণা ছিল----",
+   "বাংলাদেশের মুক্তিযুদ্ধের সর্বাধিনায়ক কে ছিলেন?",
+   "২৬ মার্চ ১৯৭১ এর স্বাধীনতা ঘোষণা বঙ্গবন্ধু জারী করেন ----",
+   "মুক্তিযুদ্ধের প্রথম সশস্ত্র প্রতিবাদ কোথায় সংঘঠিত হয়?",
+   "গণপ্রজাতন্ত্রী বাংলাদেশের স্বাধীনতার ঘোষণাপত্র অস্থায়ী সরকারের কে পাঠ করেন?",
+   "স্বাধীন বাংলাদেশের পতাকা মুজিবনগরে ১৯৭১ সালের কোন তারিখ এ উত্তোলন করা হয়?",
+   "কোথায় বাংলাদেশের স্বাধীনতার ইশতেহার ঘোষণা করা হয়?",
+   "কত তারিখে বাংলাদেশের স্বাধীনতা ঘোষনা করা হয়-",
+   "In which year Bangladesh will celebrate of its independence as Golden Jubilee?",
+   "১৯৭১ সালে বাংলাদেশের মুজিবনগর সরকারের রাষ্ট্রপতি কে ছিলেন?",
+   "তৎ কালীন মেজন জিয়উর রহমান কোন বেতার কেন্দ্র থেকে বাংলাদেশের স্বাধীনতা ঘোষণা করেন?",
+   "বঙ্গবন্ধুর 'স্বাধীনতা ঘোষণা ' ২৬ মার্চ চট্টগ্রাম বেতার কেন্দ্র থেকে কে প্রথম প্রচার করেন?",
+   "১৯৭১ সনে বাংলাদেশের মুজিবনগর সরকারের রাষ্ট্রপতি কে ছিলেন?"
+  ],
+  "exams": [
+   {
+    "e": "BEZA – Sub-Assistant Engineer",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC – DGNM – Midwife",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BRTA – Assistant Director (Engg.)",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGDA – Office Assistant cum Computer Typist",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGDA – Office Sohayok",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BEC – Computer Typist",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BEC – Store Keeper",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPO – Postal Operator",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC – Biochemist",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BREB – Assistant Director (Finance)",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Cabinet Division Office Assistant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DCO – Office Sohayok",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DESCO – AE",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGFP FWV",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGHS – Medical Technician",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DOE – Office Assistant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Election Commission Office Assistant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MoD AD",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PKSF – Assistant Manager",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PMG Northern Region – Postal Operator",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Biman – Ground Service Assistant",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGDA – Office Assistant",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DSS Social Worker (Union)",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "FSCD Station Officer",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "IBBL Officer",
+    "y": 2022,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "MOFA – Personal Officer",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MOR ALM",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "RAJUK – AD",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Uttara Officer",
+    "y": 2022,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Various Ministries PO",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CAAB – Assistant Security Officer",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DG Food – ASI of Food",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DG Food – Office Assistant cum Computer Typist",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "JBC – Office Assistant cum Computer Typist",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NSI – Junior Field Officer",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BBS – Statistical Assistant",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BBS – Thana Statistician",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "16th NTRCA",
+    "y": 2019,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "BPATC – Various Posts",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DESCO – Junior Assistant Manager",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MOFA – Administrative Officer",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PKSF – Assistant Manager",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PMO – Watcher Constable",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2019,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "SESIP – Assistant Inspector",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "39th BCS Preli",
+    "y": 2018,
+    "f": "BCS"
+   },
+   {
+    "e": "BD Post Building Overseer",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DTE – Junior Instructor",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "EBEK Field Assistant",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PWD – SAE & Draftsman (Civil)",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2018,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Various Depts – Personal Officer (General)",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BBS Statistical Officer",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BJMC Officer",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BKB Officer",
+    "y": 2017,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "BR SAE",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DG Food – Work Assistant",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NU Section Officer",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "RAKUB Officer",
+    "y": 2017,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Various Ministries Assistant Programmer",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "12th NTRCA",
+    "y": 2016,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "36th BCS Preli",
+    "y": 2016,
+    "f": "BCS"
+   },
+   {
+    "e": "BDBL Officer (Cash)",
+    "y": 2016,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Law Ministry Sub-Registrar",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PWD Accounts Assistant",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "35th BCS Preli",
+    "y": 2015,
+    "f": "BCS"
+   },
+   {
+    "e": "ATEO",
+    "y": 2015,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGFP FWVT",
+    "y": 2015,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DPHE SAE (Civil)",
+    "y": 2015,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Pre-Primary Teacher",
+    "y": 2015,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Premier MTO",
+    "y": 2015,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "10th NTRCA College",
+    "y": 2014,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "11th NTRCA",
+    "y": 2014,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "CGDF Auditor",
+    "y": 2014,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DAE SAAO",
+    "y": 2014,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "OCAG Junior Auditor",
+    "y": 2014,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PKB Senior Officer",
+    "y": 2014,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "34th BCS Preli",
+    "y": 2013,
+    "f": "BCS"
+   },
+   {
+    "e": "9th NTRCA",
+    "y": 2013,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "BRDB AO",
+    "y": 2013,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DNC Assistant Director",
+    "y": 2013,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Pre-Primary Teacher",
+    "y": 2013,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "DG Food SI Food",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NBR ARO",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BCIC Assistant Manager",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DIP Assistant Director",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PWD SAE (Civil)",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2011,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Trust Asst. Officer",
+    "y": 2011,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Trust MTO",
+    "y": 2011,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "5th BJS Preli",
+    "y": 2010,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "NBR Various Posts",
+    "y": 2010,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2010,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "RHD SAE",
+    "y": 2010,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "29th BCS Preli",
+    "y": 2009,
+    "f": "BCS"
+   },
+   {
+    "e": "Primary Head Teacher",
+    "y": 2009,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "3rd BJS Preli",
+    "y": 2008,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "ACC ASI",
+    "y": 2004,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BB AD",
+    "y": 2004,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "BTCL Assistant Director/Accounts Officer",
+    "y": 2004,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DXP Assistant Inspector of Explosives",
+    "y": 2003,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MoHA Police Assistant/Chemical Examiner",
+    "y": 2002,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "22nd BCS Preli",
+    "y": 2001,
+    "f": "BCS"
+   },
+   {
+    "e": "10th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   },
+   {
+    "e": "14th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   },
+   {
+    "e": "DBBL",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "RAKUB",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "TBL",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "মুজিবনগর সরকারের কার্যাবলী",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 109,
+  "years": [
+   2001,
+   2024
+  ],
+  "fam": {
+   "BCS": 11,
+   "প্রাইমারি": 15,
+   "ব্যাংক": 33,
+   "মন্ত্রণালয়/অধিদপ্তর": 84,
+   "জুডিশিয়াল": 1,
+   "নিবন্ধন": 10
+  }
+ },
+ {
+  "date": "২১ ফেব্রুয়ারি",
+  "name": "আন্তর্জাতিক মাতৃভাষা দিবস ও শহীদ দিবস",
+  "emoji": "🕯️",
+  "questions": [
+   "আন্তর্জাতিক মাতৃভাষা দিবস কোন সালে ঘোষিত হয়?",
+   "কোনটি আন্তর্জাতিক মাতৃভাষা দিবস?",
+   "বাংলা ভাষাকে বাংলাদেশ ব্যতীত যে দেশের রাষ্ট্রভাষা করা হয়েছে?",
+   "জাতীয় শহীদ দিবসকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে জাতিসংঘের কোন অঙ্গ সংগঠন স্বীকৃতি প্রদান করে?",
+   "From which year has the International Mother Language Day been observed?",
+   "ইউনেস্কোর কততম সম্মেলনে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে ঘোষণা করা হয়?",
+   "আন্তর্জাতিক মাতৃভাষা দিবস উপলক্ষ্যে বাংলাদেশ কেন্দ্রীয় শহিদ মিনারের ছবি সম্বলিত ডাকটিকেট বিশ্বের কোন দেশ প্রকাশ করেছে?",
+   "ব্যবহারকারীর দিক থেকে বাংলা ভাষার অবস্থান কত?",
+   "আন্তজাতিক মাতৃভাষা দিবস কবে থেকে পালন হচ্ছে?",
+   "UNESCO কর্তৃক ২১ শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে ঘোষণা করা হয় কোন সালে?",
+   "সকল মাতৃভাষার বিবেচনায় বাংলা ভাষার অবস্থান কত?"
+  ],
+  "exams": [
+   {
+    "e": "BPSC MoCA Protocol Officer",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MinLand Office Assistant Cum Computer Typist",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Combined Bank Officer",
+    "y": 2025,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Grameen Officer",
+    "y": 2025,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "MES – Various Posts",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PGCB – Station Attendant",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC – MoFA – Superintendent",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CAAB – Security Operator",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CPGCBL Sub-Assistant Engineer",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "45th BCS Preli",
+    "y": 2023,
+    "f": "BCS"
+   },
+   {
+    "e": "BADC – Driver",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BMET – Office Assistant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC Junior Instructor",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BREB AD (Admin)",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Cabinet Division Office Assistant-cum-Computer Typist",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DCO – Office Sohayok",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NHA – Accounts Assistant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PGCB – Technical Attendant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PKSF – Assistant Manager",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "44th BCS Preli",
+    "y": 2022,
+    "f": "BCS"
+   },
+   {
+    "e": "BADC Assistant Engineer",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Combined Bank",
+    "y": 2022,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "FSCD Station Officer",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PMG Northern Circle UDA",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CAAB – UDA and Draftsman",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DNS Senior Staff Nurse",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DOF – Steno-Typist cum Computer Operator",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "RDA – Assistant Director",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "15th NTRCA",
+    "y": 2019,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "16th NTRCA",
+    "y": 2019,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "BPO – Postal Operator",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "IFIC Officer",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2019,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Primary Teacher (Phase 1)",
+    "y": 2019,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "BAEC – Office Assistant Cum-Computer Typist",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DNC Office Assistant",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "IFIC Asst. Officer",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC SAE (Civil)",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGNM Midwife",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "EBEK Upazila Coordinator",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PWD SAE (Civil) and DPHE Draftsman",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "13th NTRCA",
+    "y": 2016,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "13th NTRCA College",
+    "y": 2016,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "DGNM Senior Staff Nurse",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PTI Instructor",
+    "y": 2016,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Midland MTO",
+    "y": 2015,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Pre-Primary Teacher",
+    "y": 2015,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "OCAG Auditor",
+    "y": 2014,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PKB Senior Officer",
+    "y": 2014,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "BPDB Office Assistant",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BRDB AO",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NBR ARO",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Dhaka Bank MTO",
+    "y": 2011,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DoE Assistant Director",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "ICB Officer",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Mercantile PO",
+    "y": 2011,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Uttara Officer (Cash)",
+    "y": 2011,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "IBBL Officer",
+    "y": 2010,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DG Food ASFI/Assistant Operator",
+    "y": 2009,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DOE Assistant Director/Research Officer",
+    "y": 2007,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BRDB AO",
+    "y": 2006,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BRDB ARDO",
+    "y": 2006,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BB AD",
+    "y": 2004,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Karmasangsthan Asst. Officer",
+    "y": 2001,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "GK",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "IFIC",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "MDB",
+    "y": null,
+    "f": "ব্যাংক"
+   }
+  ],
+  "n": 67,
+  "years": [
+   2001,
+   2026
+  ],
+  "fam": {
+   "ব্যাংক": 37,
+   "মন্ত্রণালয়/অধিদপ্তর": 53,
+   "প্রাইমারি": 6,
+   "নিবন্ধন": 9,
+   "BCS": 3
+  }
+ },
+ {
+  "date": "৫ জুন",
+  "name": "বিশ্ব পরিবেশ দিবস",
+  "emoji": "🌳",
+  "questions": [
+   "আন্তর্জাতিক পরিবেশ দিবস পালিত হয় -----",
+   "জাতিসংঘের উদ্যোগে কবে থেকে বিশ্ব পরিবেশ দিবস পালিত হয়?",
+   "২০১৮ সালের বিশ্ব পরিবেশ দিবসের প্রতিপাদ্য বিষয় কোনটি?",
+   "কোন সালে প্রথম বিশ্ব পরিবেশ দিবস পালন শুরু হয়?",
+   "UNEP কর্তৃক ঘোষিত বিশ্ব পরিবেশ দিবস ২০২৩ এর প্রতিপাদ্য কোনটি?",
+   "What is the theme of World Environment Day 2026?",
+   "Which of the following is 'World Environment Day'?"
+  ],
+  "exams": [
+   {
+    "e": "BPSCS DGHS Social Welfare Officer",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MinLand Office Assistant Cum Computer Typist",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "47th BCS Preli",
+    "y": 2025,
+    "f": "BCS"
+   },
+   {
+    "e": "BAEC – Computer Typist",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DPDC – Complain Supervisor",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NBR – Office Assistant",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "APSCL Assistant Engineer",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC – MoFA – Superintendent",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BREB – Assistant Enforcement Coordinator",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BEC – Data Entry Operator",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BREB AD (Admin)",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BSCIC – Technical Officer",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DISA – Credit Officer",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MRA – Assistant Director",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Combined Bank Officer",
+    "y": 2022,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Directorate of Posts Various Post",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DG Food – Office Assistant cum Computer Typist",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DMLC – Junior Teacher",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NSI – Watch Constable & Field Staff",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Uttara Officer",
+    "y": 2021,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Biman – SIB/RC",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DOE – Computer Operator",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "16 তম শিক্ষক নিবন্ধন (কলেজ) প্রভাষক 30.08.2019",
+    "y": 2019,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "16th NTRCA",
+    "y": 2019,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "16th NTRCA College",
+    "y": 2019,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "MOFA – Personal Officer",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PTI – শিক্ষক",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2019,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "39th BCS Preli",
+    "y": 2018,
+    "f": "BCS"
+   },
+   {
+    "e": "DTE – Instructor (DTI)",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "TGTDCL – Assistant Manager (Accounts)",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "HED Assistant Engineer (Civil)",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "IBBL PO",
+    "y": 2017,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Various Ministries Assistant Programmer",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "12th NTRCA",
+    "y": 2016,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "13th NTRCA",
+    "y": 2016,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "DhakaBank TO",
+    "y": 2016,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "MoHFW Assistant Engineer",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MoPA Assistant Director",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Standard MTO",
+    "y": 2016,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DPHE SAE (Civil)",
+    "y": 2015,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "SESIP ATSEO",
+    "y": 2015,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "10th NTRCA",
+    "y": 2014,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "OCAG Auditor",
+    "y": 2014,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "9th NTRCA",
+    "y": 2013,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "SGFL – Assistant Manager",
+    "y": 2013,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "8th NTRCA College",
+    "y": 2012,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "MoFA Cypher Officer",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2012,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Primary Head Teacher",
+    "y": 2012,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Southeast PO",
+    "y": 2012,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "ICB Senior Officer",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Petrobangla – Assistant Manager",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2011,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Karmasangsthan Senior Officer",
+    "y": 2009,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "3rd BJS Preli",
+    "y": 2008,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2008,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "MoFDM – PIO",
+    "y": 2006,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "26th BCS Preli",
+    "y": 2004,
+    "f": "BCS"
+   },
+   {
+    "e": "FD Administrative Officer",
+    "y": 2004,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "11th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   },
+   {
+    "e": "Combined Banks Officer Cash",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "বাঘ দিবস",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 63,
+  "years": [
+   2004,
+   2026
+  ],
+  "fam": {
+   "BCS": 7,
+   "ব্যাংক": 35,
+   "মন্ত্রণালয়/অধিদপ্তর": 44,
+   "জুডিশিয়াল": 2,
+   "প্রাইমারি": 10,
+   "নিবন্ধন": 13
+  }
+ },
+ {
+  "date": "১৪ ডিসেম্বর",
+  "name": "শহীদ বুদ্ধিজীবী দিবস",
+  "emoji": "🎓",
+  "questions": [
+   "বাংলাদেশে শহীদ বুদ্ধিজীবী দিবস পালিত হয় -----",
+   "১৪ ডিসেম্বর ১৯৯৩ শহীদ বুদ্ধিজীবীদের স্মৃতিকে স্মরণীয় করে রাখার জন্য ঢাকার মোট কতগুলো সড়কের নামকরণ করা হয়?",
+   "কোন সাহিত্যিক ১৯৭১ সালের ১৪ ডিসেম্বর শহিদ হন?"
+  ],
+  "exams": [
+   {
+    "e": "DSS Field Supervisor",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CS Chattogram Store Keeper / Health Assistant",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PGB PLC – Security Guard",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC – Senior Staff Nurse",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NHA – Accounts Assistant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NSI – Field Staff",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "SBC Officer",
+    "y": 2023,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "BFD Various Posts",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGHS Compounder",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BSEC – Personal Officer",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DTE – Various Posts (Staff)",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NSI – Despatch Rider and Office Sohayak",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DSCC – Accounts Assistant",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPO – Mail Operator",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MOHFW – Office Assistant Cum Computer Operator",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MOHFW – Office Assistant Cum-Computer Typist",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BD Post Building Overseer",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DSS – Office Support Staff",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DTE – Instructor (DTI)",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DoF – Office Assistant Cum-Computer Typist",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "JU",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MES Storeman",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2018,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "SJIBL Senior Officer",
+    "y": 2018,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DGNM Midwife",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "36th BCS Preli",
+    "y": 2016,
+    "f": "BCS"
+   },
+   {
+    "e": "DSS Union Social Worker",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MoHFW Assistant Engineer",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PWD Accounts Assistant",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Ansar & VDP Various Posts",
+    "y": 2015,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "SESIP ATSEO",
+    "y": 2015,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "ATEO",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DPE Accounts Assistant",
+    "y": 2011,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2011,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2010,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Sonali Officer",
+    "y": 2010,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Primary Head Teacher",
+    "y": 2009,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "ATEO",
+    "y": 2004,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DIP Assistant Director",
+    "y": 2003,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "11th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   },
+   {
+    "e": "13th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   },
+   {
+    "e": "16th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   },
+   {
+    "e": "19th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   },
+   {
+    "e": "SB",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "SJIBL",
+    "y": null,
+    "f": "ব্যাংক"
+   }
+  ],
+  "n": 45,
+  "years": [
+   2003,
+   2026
+  ],
+  "fam": {
+   "BCS": 7,
+   "ব্যাংক": 9,
+   "মন্ত্রণালয়/অধিদপ্তর": 33,
+   "প্রাইমারি": 7
+  }
+ },
+ {
+  "date": "৮ মার্চ",
+  "name": "আন্তর্জাতিক নারী দিবস",
+  "emoji": "♀️",
+  "questions": [
+   "আন্তর্জাতিক নারী দিবস কোনটি?",
+   "What was the theme of 2020 International Women's Day?"
+  ],
+  "exams": [
+   {
+    "e": "BREB AGM",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC - MOFA – Personal Officer",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "EGCB – Assistant Engineer",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Kishoreganj PBS – Meter Reader/Messenger",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGFP MLSS / Security Guard",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "SFDF Field Organizer",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "17th NTRCA",
+    "y": 2022,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "BADC – Assistant Accounts Officer/ Assistant Audit Officer",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DSHE – Office Assistant Cum Computer Typist",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "HED – Draftsman",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PMG Northern Circle Postman",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CAAB – Procurement Officer / Inspector",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BBS – Thana Statistician",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BEZA – Assistant Manager",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MODMR – Auditor",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MOHFW – Office Assistant Cum Computer Operator",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MOHFW – Office Assistant Cum-Computer Typist",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "14th NTRCA",
+    "y": 2017,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "DGNM Senior Staff Nurse",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MoPA Personal Officer",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "OCAG Auditor",
+    "y": 2014,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CAG Junior Auditor",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DoE Assistant Director",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "ICB Officer",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MoF Office Assistant",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2011,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "MoLE Assistant Chief Inspector",
+    "y": 2009,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BMD Assistant Meteorologist",
+    "y": 2004,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGHS Health Assistant",
+    "y": 2004,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 29,
+  "years": [
+   2004,
+   2026
+  ],
+  "fam": {
+   "ব্যাংক": 4,
+   "মন্ত্রণালয়/অধিদপ্তর": 28,
+   "প্রাইমারি": 2,
+   "নিবন্ধন": 3
+  }
+ },
+ {
+  "date": "২৪ অক্টোবর",
+  "name": "জাতিসংঘ দিবস",
+  "emoji": "🇺🇳",
+  "questions": [
+   "জাতিসংঘ দিবস পালিত হয় -----"
+  ],
+  "exams": [
+   {
+    "e": "BR Assistant Station Master",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "WZPDCL Sub Assistant Engineer",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BCIC – AAO / AACO / ACO",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Grameen Officer",
+    "y": 2025,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Prisons – Jail Warder & Female Jail Warder",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "RAJUK – AD",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DNS Senior Staff Nurse",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DTE – Accountant",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NSI – Wireless Operator and Accountant cum-Cashier",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PPA – Various Posts",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "15th NTRCA",
+    "y": 2019,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "Agrani Officer (Cash)",
+    "y": 2015,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "11th NTRCA",
+    "y": 2014,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "Pre-Primary Teacher",
+    "y": 2013,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "ATEO",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BKB Data Entry Operator",
+    "y": 2010,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DGFP FWV (Trainee)",
+    "y": 2010,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "IBBL Officer",
+    "y": 2010,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DNS Assistant Director",
+    "y": 2009,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "3rd BJS Preli",
+    "y": 2008,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2007,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "BGDCL – Assistant Officer",
+    "y": 2006,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DIP Assistant Director",
+    "y": 2003,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PD Data Processing Operator",
+    "y": 2003,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "11th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   },
+   {
+    "e": "জাতিসংঘ দিবস",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 26,
+  "years": [
+   2003,
+   2026
+  ],
+  "fam": {
+   "BCS": 2,
+   "জুডিশিয়াল": 1,
+   "প্রাইমারি": 4,
+   "ব্যাংক": 12,
+   "মন্ত্রণালয়/অধিদপ্তর": 17,
+   "নিবন্ধন": 3
+  }
+ },
+ {
+  "date": "১০ ডিসেম্বর",
+  "name": "মানবাধিকার দিবস",
+  "emoji": "⚖️",
+  "questions": [
+   "মানবাধিকার দিবস কবে পালিত হয়?"
+  ],
+  "exams": [
+   {
+    "e": "Employees Welfare Board — Assistant Director",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Ministry of Law, Justice and Parliamentary Affairs – Assistant Secretary (Drafting)",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2026,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "BPSC – AD",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "LGED – Assistant Engineer / UAE",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BMET – Office Assistant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Cabinet Division Office Assistant-cum-Computer Typist",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Grameen Bank PO",
+    "y": 2023,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Supreme Court – Protocol Officer",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BR ASM",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGDA – Office Assistant",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "43rd BCS Preli",
+    "y": 2021,
+    "f": "BCS"
+   },
+   {
+    "e": "DOE – Computer Operator",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "16th NTRCA",
+    "y": 2019,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "ECS – Storekeeper",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Pubali Officer",
+    "y": 2019,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Uttara Asst. Officer",
+    "y": 2017,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Mercantile PO",
+    "y": 2015,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "11th NTRCA",
+    "y": 2014,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "11th NTRCA College",
+    "y": 2014,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "BRDB Officer",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "30th BCS Preli",
+    "y": 2010,
+    "f": "BCS"
+   },
+   {
+    "e": "6th NTRCA College",
+    "y": 2010,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "DG Food Food Inspector/Auditor",
+    "y": 2009,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "26th BCS Preli",
+    "y": 2004,
+    "f": "BCS"
+   }
+  ],
+  "n": 25,
+  "years": [
+   2004,
+   2026
+  ],
+  "fam": {
+   "ব্যাংক": 8,
+   "মন্ত্রণালয়/অধিদপ্তর": 14,
+   "BCS": 4,
+   "নিবন্ধন": 6,
+   "প্রাইমারি": 2
+  }
+ },
+ {
+  "date": "জাতীয় (সাধারণ)",
+  "name": "বাংলাদেশের জাতীয় দিবস (সাধারণ প্রশ্ন)",
+  "emoji": "🇧🇩",
+  "questions": [
+   "বাংলাদেশের জাতীয় দিবস কোনটি?"
+  ],
+  "exams": [
+   {
+    "e": "MinLand Office Assistant Cum Computer Typist",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PBS Feni Meter Reader",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "49th BCS Preli",
+    "y": 2025,
+    "f": "BCS"
+   },
+   {
+    "e": "BIMSR – Senior Staff Nurse",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BADC – Driver",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPDB – Security Guard",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BREB AD (Admin)",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DSHE Accounts Assistant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "GCPE – Lecturer",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BBS Statistical Officer",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NSI AD",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NSI Field Officer",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Prisons Jail Superintendent",
+    "y": 2013,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "33rd BCS Preli",
+    "y": 2012,
+    "f": "BCS"
+   },
+   {
+    "e": "DG Food ASI (Food)/Office Assistant",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Pubali Junior Officer",
+    "y": 2011,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Pubali Senior Officer",
+    "y": 2011,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "BKB Assistant Officer",
+    "y": 2007,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "BRDB AO",
+    "y": 2006,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BRDB ARDO",
+    "y": 2006,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "24th BCS Preli",
+    "y": 2003,
+    "f": "BCS"
+   },
+   {
+    "e": "Karmasangsthan Asst. Officer",
+    "y": 2001,
+    "f": "ব্যাংক"
+   }
+  ],
+  "n": 22,
+  "years": [
+   2001,
+   2026
+  ],
+  "fam": {
+   "BCS": 4,
+   "ব্যাংক": 8,
+   "মন্ত্রণালয়/অধিদপ্তর": 16
+  }
+ },
+ {
+  "date": "১৪ এপ্রিল",
+  "name": "পহেলা বৈশাখ / বাংলা নববর্ষ",
+  "emoji": "🎊",
+  "questions": [
+   "বাংলা নববর্ষ পহেলা বৈশাখ চালু করেছিলেন-",
+   "1st Baishak is generally celebrated on which English Calendar date?",
+   "What is the name of the biggest festival in the CHT to welcome the Bangla New Year?",
+   "The recently celebrated new Bengali year is ---",
+   "ঐতিহাসিক আবুল ফজল নববর্ষকে কী বলে উল্লেখ করেছেন?",
+   "The main theme of the Bengali New Year 1432 celebration-",
+   "বাংলা নববর্ষের শোভাযাত্রার বর্তমান (মে ২০২৬) নাম কী?"
+  ],
+  "exams": [
+   {
+    "e": "DG Food – Auditor",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DOE – Computer Operator",
+    "y": 2020,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Teacher (Phase 1)",
+    "y": 2019,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Pubali Officer (Cash)",
+    "y": 2017,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "BD POST, Metropolitan Circle Inspector",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MoPA Assistant Director",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Agrani Officer (Cash)",
+    "y": 2015,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DGFP FWVT",
+    "y": 2015,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Pre-Primary Teacher",
+    "y": 2013,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "BRDB URDO",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Head Teacher",
+    "y": 2012,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Rupali Officer",
+    "y": 2010,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Primary Head Teacher",
+    "y": 2009,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Standard Officer (Cash)",
+    "y": 2009,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Combined Bank Senior Officer (IT)",
+    "y": 2008,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "MoFDM – Project Implementation Officer",
+    "y": 2004,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BB AD",
+    "y": 2001,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "10th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   },
+   {
+    "e": "RB",
+    "y": null,
+    "f": "ব্যাংক"
+   }
+  ],
+  "n": 19,
+  "years": [
+   2001,
+   2022
+  ],
+  "fam": {
+   "BCS": 2,
+   "প্রাইমারি": 6,
+   "ব্যাংক": 19,
+   "মন্ত্রণালয়/অধিদপ্তর": 10
+  }
+ },
+ {
+  "date": "৮ সেপ্টেম্বর",
+  "name": "আন্তর্জাতিক সাক্ষরতা দিবস",
+  "emoji": "📖",
+  "questions": [
+   "'বিশ্ব সাক্ষরতা দিবস' কবে?"
+  ],
+  "exams": [
+   {
+    "e": "Combined Bank Officer",
+    "y": 2026,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "CS Cox’s Bazar Statistician",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Agrani Officer",
+    "y": 2022,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Combined Bank Asst Programmer",
+    "y": 2021,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DPDC – Switch Board Attendant",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2019,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "ATEO",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Janata Senior Officer",
+    "y": 2012,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "7th NTRCA College",
+    "y": 2011,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "Govt Secondary Teacher",
+    "y": 2008,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "JB",
+    "y": null,
+    "f": "ব্যাংক"
+   }
+  ],
+  "n": 11,
+  "years": [
+   2008,
+   2026
+  ],
+  "fam": {
+   "ব্যাংক": 10,
+   "প্রাইমারি": 4,
+   "নিবন্ধন": 2,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "১৭ মার্চ",
+  "name": "জাতীয় শিশু দিবস",
+  "emoji": "🌼",
+  "questions": [
+   "বাংলাদেশের জাতীয় শিশু দিবস কোন তারিখে পালিত হয়?"
+  ],
+  "exams": [
+   {
+    "e": "BREB – Assistant Enforcement Coordinator",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CS Cumilla – Health Assistant",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPO – Postman",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BREB – Meter Reader-cum-Messenger",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "GCPE – Lecturer",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MRA – Assistant Director",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Supreme Court – Protocol Officer",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DSHE – Office Assistant Cum Computer Typist",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BCC – Personal Assistant",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PWD SAE (Civil) and DPHE Draftsman",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "10th NTRCA College",
+    "y": 2014,
+    "f": "নিবন্ধন"
+   }
+  ],
+  "n": 11,
+  "years": [
+   2014,
+   2024
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 11,
+   "নিবন্ধন": 2
+  }
+ },
+ {
+  "date": "৭ এপ্রিল",
+  "name": "বিশ্ব স্বাস্থ্য দিবস",
+  "emoji": "🩺",
+  "questions": [
+   "বিশ্ব স্বাস্থ্য দিবস কোনটি?"
+  ],
+  "exams": [
+   {
+    "e": "BAC – Office Assistant Cum Computer Typist",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CS Cox’s Bazar Health Assistant",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "CS Feni – Health Assistant",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "SSD – Diploma Nurse",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGFP FWV",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MTB MTO",
+    "y": 2014,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Pre-Primary Teacher",
+    "y": 2014,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "MoF Office Assistant",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MTB",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "World Health Day",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 10,
+  "years": [
+   2011,
+   2025
+  ],
+  "fam": {
+   "ব্যাংক": 3,
+   "মন্ত্রণালয়/অধিদপ্তর": 8,
+   "প্রাইমারি": 2
+  }
+ },
+ {
+  "date": "২ এপ্রিল",
+  "name": "বিশ্ব অটিজম সচেতনতা দিবস",
+  "emoji": "🧩",
+  "questions": [
+   "অটিজম সচেতনতা দিবস পালন করা হয় কবে?"
+  ],
+  "exams": [
+   {
+    "e": "DSS Field Supervisor",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "18th NTRCA College",
+    "y": 2024,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2024,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Primary Teacher (Phase 1)",
+    "y": 2022,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "15th NTRCA",
+    "y": 2019,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "Combined Bank Asst Programmer",
+    "y": 2018,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "PSB Officer",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PSB",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "বিশ্ব অটিজম দিবস",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 9,
+  "years": [
+   2018,
+   2026
+  ],
+  "fam": {
+   "ব্যাংক": 4,
+   "মন্ত্রণালয়/অধিদপ্তর": 4,
+   "নিবন্ধন": 4,
+   "প্রাইমারি": 3
+  }
+ },
+ {
+  "date": "৪ নভেম্বর",
+  "name": "জাতীয় সংবিধান দিবস",
+  "emoji": "📜",
+  "questions": [
+   "গণপ্রজাতন্ত্রী বাংলাদেশে সংবিধান দিবস কত তারিখ?"
+  ],
+  "exams": [
+   {
+    "e": "18th NTRCA College",
+    "y": 2024,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "BPSC – Senior Staff Nurse",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC Senior Staff Nurse",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPO Upazila Postmaster",
+    "y": 2010,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Sonali Officer",
+    "y": 2010,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "GK",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "SB",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "সংবিধান, সবিধান সম্পর্কীয় তথ্য",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 8,
+  "years": [
+   2010,
+   2024
+  ],
+  "fam": {
+   "ব্যাংক": 4,
+   "মন্ত্রণালয়/অধিদপ্তর": 5,
+   "নিবন্ধন": 2
+  }
+ },
+ {
+  "date": "১৭ এপ্রিল",
+  "name": "মুজিবনগর দিবস",
+  "emoji": "🏛️",
+  "questions": [
+   "মুজিবনগর দিবস কোনটি?"
+  ],
+  "exams": [
+   {
+    "e": "DGFP Medical Technologist (Lab)",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NSI – Field Staff",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DSHE – Office Assistant Cum Computer Typist",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BR SAE",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Pubali Officer (Cash)",
+    "y": 2017,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "PWD Computer Operator",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Ansar & VDP Various Posts",
+    "y": 2015,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "মুজিবনগর সরকারের কার্যাবলী",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 8,
+  "years": [
+   2015,
+   2023
+  ],
+  "fam": {
+   "ব্যাংক": 3,
+   "মন্ত্রণালয়/অধিদপ্তর": 8
+  }
+ },
+ {
+  "date": "১১ জুলাই",
+  "name": "বিশ্ব জনসংখ্যা দিবস",
+  "emoji": "👥",
+  "questions": [
+   "বিশ্ব জনসংখ্যা দিবস কোনটি?"
+  ],
+  "exams": [
+   {
+    "e": "Combined Bank Officer",
+    "y": 2023,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DGFP FWV",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BKB IT",
+    "y": 2016,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DGFP SACMO",
+    "y": 2014,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "IBBL Officer",
+    "y": 2012,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "DGFP FPI/FWA",
+    "y": 2011,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 6,
+  "years": [
+   2011,
+   2023
+  ],
+  "fam": {
+   "ব্যাংক": 7,
+   "মন্ত্রণালয়/অধিদপ্তর": 4
+  }
+ },
+ {
+  "date": "১৬ ডিসেম্বর",
+  "name": "বিজয় দিবস",
+  "emoji": "🏆",
+  "questions": [
+   "On which date we observe the Victory Day of Bangladesh?"
+  ],
+  "exams": [
+   {
+    "e": "CAAB – Driver",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPSC – Senior Staff Nurse",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PMO – Watcher Constable",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "ECS – Upper Division Assistant",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BB AD",
+    "y": 2001,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Karmasangsthan Asst. Officer",
+    "y": 2001,
+    "f": "ব্যাংক"
+   }
+  ],
+  "n": 6,
+  "years": [
+   2001,
+   2024
+  ],
+  "fam": {
+   "ব্যাংক": 6,
+   "মন্ত্রণালয়/অধিদপ্তর": 4
+  }
+ },
+ {
+  "date": "৮ মে",
+  "name": "বিশ্ব রেড ক্রস ও রেড ক্রিসেন্ট দিবস",
+  "emoji": "➕",
+  "questions": [
+   "বিশ্ব রেডক্রস এবং রেড ক্রিসেন্ট দিবস---"
+  ],
+  "exams": [
+   {
+    "e": "PGB PLC Various Posts",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Uttara Asst. Officer",
+    "y": 2017,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Primary Education Officer",
+    "y": 2016,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Janata Senior Officer",
+    "y": 2015,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "JB",
+    "y": null,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "আন্তর্জাতিক রেড ক্রস",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 6,
+  "years": [
+   2015,
+   2025
+  ],
+  "fam": {
+   "ব্যাংক": 6,
+   "প্রাইমারি": 2,
+   "মন্ত্রণালয়/অধিদপ্তর": 2
+  }
+ },
+ {
+  "date": "৩১ মে",
+  "name": "বিশ্ব তামাকমুক্ত দিবস",
+  "emoji": "🚭",
+  "questions": [
+   "World ' No-Tobacco Day' is observed on-----"
+  ],
+  "exams": [
+   {
+    "e": "MoD AD",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Post Office Khulna – Postal Operator",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Combined Bank Officer",
+    "y": 2021,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "34th BCS Preli",
+    "y": 2013,
+    "f": "BCS"
+   },
+   {
+    "e": "17th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   }
+  ],
+  "n": 5,
+  "years": [
+   2013,
+   2023
+  ],
+  "fam": {
+   "BCS": 3,
+   "ব্যাংক": 3,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "১৫ আগস্ট",
+  "name": "জাতীয় শোক দিবস",
+  "emoji": "🖤",
+  "questions": [
+   "জাতীয় শোক দিবস -"
+  ],
+  "exams": [
+   {
+    "e": "BEZA – Accounts Assistant / Work Assistant / Office Assistant",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BEZA – Steno / UDA",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DLS Office Assistant",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "PWD SAE (Civil) and DPHE Draftsman",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MoI Assistant Director",
+    "y": 2001,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 5,
+  "years": [
+   2001,
+   2024
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 6
+  }
+ },
+ {
+  "date": "২০ জুন",
+  "name": "বিশ্ব শরণার্থী দিবস",
+  "emoji": "🏕️",
+  "questions": [
+   "World Refugee Day is celebrated on -"
+  ],
+  "exams": [
+   {
+    "e": "RPCL – SAE (Electrical)",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "RPCL – SAE (Mechanical)",
+    "y": 2025,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "46th BCS Preli",
+    "y": 2024,
+    "f": "BCS"
+   },
+   {
+    "e": "SPCBL – Assistant Manager",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "শরণার্থী",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 5,
+  "years": [
+   2021,
+   2025
+  ],
+  "fam": {
+   "ব্যাংক": 2,
+   "মন্ত্রণালয়/অধিদপ্তর": 5,
+   "BCS": 2
+  }
+ },
+ {
+  "date": "১ ডিসেম্বর",
+  "name": "বিশ্ব এইডস দিবস",
+  "emoji": "🎗️",
+  "questions": [
+   "বিশ্ব এইডস দিবস কবে?"
+  ],
+  "exams": [
+   {
+    "e": "DGHS – NMEP Technician",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "12th NTRCA",
+    "y": 2015,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "Govt Secondary Teacher",
+    "y": 2009,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "BPSC Assistant Secretary",
+    "y": 2005,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 4,
+  "years": [
+   2005,
+   2023
+  ],
+  "fam": {
+   "ব্যাংক": 2,
+   "প্রাইমারি": 2,
+   "নিবন্ধন": 2,
+   "মন্ত্রণালয়/অধিদপ্তর": 2
+  }
+ },
+ {
+  "date": "২২ মার্চ",
+  "name": "বিশ্ব পানি দিবস",
+  "emoji": "💧",
+  "questions": [
+   "বিশ্ব পানি দিবস---"
+  ],
+  "exams": [
+   {
+    "e": "বিটিভি উপ-সহকারী প্রকৌশলী",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "NSI – Junior Field Officer",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "10th NTRCA College",
+    "y": 2014,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "বিশ্ব পানি দিবস (World Water Day)",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 4,
+  "years": [
+   2014,
+   2023
+  ],
+  "fam": {
+   "নিবন্ধন": 2,
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 4
+  }
+ },
+ {
+  "date": "২২ এপ্রিল",
+  "name": "বিশ্ব ধরিত্রী দিবস",
+  "emoji": "🌍",
+  "questions": [
+   "নিম্নলিখিত কোনটি International Mother Earth Day?"
+  ],
+  "exams": [
+   {
+    "e": "SBC Officer",
+    "y": 2019,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "BADC AAO",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "36th BCS Preli",
+    "y": 2016,
+    "f": "BCS"
+   },
+   {
+    "e": "Earth Day",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 4,
+  "years": [
+   2016,
+   2019
+  ],
+  "fam": {
+   "BCS": 2,
+   "ব্যাংক": 3,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "১ ডিসেম্বর",
+  "name": "মুক্তিযোদ্ধা দিবস",
+  "emoji": "🎖️",
+  "questions": [
+   "কোন দিনটিকে “মুক্তিযোদ্ধা দিবস” ঘোষণা করা হয়েছে?"
+  ],
+  "exams": [
+   {
+    "e": "CS Pabna – Health Assistant",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DESCO SSA",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "MoD AD",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "Pre-Primary Teacher",
+    "y": 2015,
+    "f": "প্রাইমারি"
+   }
+  ],
+  "n": 4,
+  "years": [
+   2015,
+   2024
+  ],
+  "fam": {
+   "প্রাইমারি": 3,
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "৫ অক্টোবর (১ম সোমবার)",
+  "name": "বিশ্ব বসতি / হ্যাবিট্যাট দিবস",
+  "emoji": "🏘️",
+  "questions": [
+   "প্রতি বছর অক্টোবর মাসের কোন দিনে 'বিশ্ব বসতি দিবস' পালিত হয়?",
+   "প্রতি বছর অক্টোবর মাসের কোন দিন বিশ্ব প্রতিবেশ দিবস (World Habitat Day) পালিত হয়ে থাকে?"
+  ],
+  "exams": [
+   {
+    "e": "BKB Senior Officer",
+    "y": 2015,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "ACC Assistant Director",
+    "y": 2013,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "ACC Officer",
+    "y": 2013,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "14th BCS Preli",
+    "y": null,
+    "f": "BCS"
+   }
+  ],
+  "n": 4,
+  "years": [
+   2013,
+   2015
+  ],
+  "fam": {
+   "ব্যাংক": 4,
+   "BCS": 2,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "৯ অক্টোবর",
+  "name": "বিশ্ব ডাক দিবস",
+  "emoji": "✉️",
+  "questions": [
+   "বিশ্বডাক দিবস কোন তারিখে পালন করা হয়?"
+  ],
+  "exams": [
+   {
+    "e": "PMG Chattogram Postman",
+    "y": 2026,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BPO - MC – Mail Operator",
+    "y": 2023,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "BD POST Postal Operator",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 3,
+  "years": [
+   2016,
+   2026
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 4
+  }
+ },
+ {
+  "date": "১৪ এপ্রিল",
+  "name": "জাতীয় কৃষি দিবস",
+  "emoji": "🌾",
+  "questions": [
+   "বাংলাদেশে 'কৃষি দিবস' পালিত হয় কোন তারিখে?"
+  ],
+  "exams": [
+   {
+    "e": "DESCO – Junior Assistant Manager",
+    "y": 2019,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "6th NTRCA",
+    "y": 2010,
+    "f": "নিবন্ধন"
+   },
+   {
+    "e": "DSS Social Service Officer",
+    "y": 2010,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 3,
+  "years": [
+   2010,
+   2019
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 4,
+   "নিবন্ধন": 2
+  }
+ },
+ {
+  "date": "৩০ নভেম্বর",
+  "name": "জাতীয় আয়কর দিবস",
+  "emoji": "🧾",
+  "questions": [
+   "বাংলাদেশে 'জাতীয় আয়কর দিবস' কোন তারিখে পালন করা হয়?"
+  ],
+  "exams": [
+   {
+    "e": "CPGCBL Sub-Assistant Engineer",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "SBC Officer",
+    "y": 2024,
+    "f": "ব্যাংক"
+   },
+   {
+    "e": "Law Ministry Sub-Registrar",
+    "y": 2016,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 3,
+  "years": [
+   2016,
+   2024
+  ],
+  "fam": {
+   "ব্যাংক": 4,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "মে (২য় রবিবার)",
+  "name": "বিশ্ব মা দিবস",
+  "emoji": "💐",
+  "questions": [
+   "'বিশ্ব মা দিবস' কোনটি?"
+  ],
+  "exams": [
+   {
+    "e": "Govt Secondary Teacher",
+    "y": 2019,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "Primary Assistant Teacher",
+    "y": 2019,
+    "f": "প্রাইমারি"
+   },
+   {
+    "e": "বিশ্ব মা দিবস-International mother day",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 3,
+  "years": [
+   2019,
+   2019
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "প্রাইমারি": 4,
+   "মন্ত্রণালয়/অধিদপ্তর": 1
+  }
+ },
+ {
+  "date": "২৯ মে",
+  "name": "আন্তর্জাতিক শান্তিরক্ষী দিবস",
+  "emoji": "🕊️",
+  "questions": [
+   "জাতিসংঘ আন্তর্জাতিক শান্তিরক্ষী দিবস কবে?"
+  ],
+  "exams": [
+   {
+    "e": "BR Pointsman",
+    "y": 2022,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "আন্তর্জাতিক শান্তিরক্ষী দিবস",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 2,
+  "years": [
+   2022,
+   2022
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "১৭ মে",
+  "name": "বিশ্ব টেলিযোগাযোগ দিবস",
+  "emoji": "📡",
+  "questions": [
+   "বিশ্ব টেলিকমিউনিকেশন দিবস কবে পালিত হয়?"
+  ],
+  "exams": [
+   {
+    "e": "BTRC – Sub-Assistant Director",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "বিশ্ব টেলিকমিউনিকেশন দিবস",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 2,
+  "years": [
+   2021,
+   2021
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "৩১ জুলাই",
+  "name": "বিশ্ব বাঘ দিবস",
+  "emoji": "🐅",
+  "questions": [
+   "বিশ্বব্যাপী ‘বাঘ দিবস' পালিত হয়-"
+  ],
+  "exams": [
+   {
+    "e": "JBC – Office Assistant cum Computer Typist",
+    "y": 2021,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "বাঘ দিবস",
+    "y": null,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 2,
+  "years": [
+   2021,
+   2021
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "৩ নভেম্বর",
+  "name": "জেল হত্যা দিবস",
+  "emoji": "⛓️",
+  "questions": [
+   "জেল হত্যা দিবস কবে?"
+  ],
+  "exams": [
+   {
+    "e": "DGNM Senior Staff Nurse",
+    "y": 2018,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DG Food SI Food",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 2,
+  "years": [
+   2012,
+   2018
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 3
+  }
+ },
+ {
+  "date": "১১ অক্টোবর",
+  "name": "আন্তর্জাতিক কন্যা শিশু দিবস",
+  "emoji": "👧",
+  "questions": [
+   "জাতীয় কন্যাশিশু দিবস বাংলাদেশে কবে পালন করা হয়?"
+  ],
+  "exams": [
+   {
+    "e": "47th BCS Preli (Chandramallika, English)",
+    "y": 2025,
+    "f": "BCS"
+   },
+   {
+    "e": "DOL Labour Officer/PFWO",
+    "y": 2003,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 2,
+  "years": [
+   2003,
+   2025
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 2,
+   "BCS": 2
+  }
+ },
+ {
+  "date": "২৮ মে",
+  "name": "নিরাপদ মাতৃত্ব দিবস",
+  "emoji": "🤱",
+  "questions": [
+   "নিরাপদ মাতৃত্ব দিবস কবে?",
+   "আন্তর্জাতিক মাতৃত্ব দিবস কোনটি?"
+  ],
+  "exams": [
+   {
+    "e": "BPSC – DGNM – Midwife",
+    "y": 2024,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   },
+   {
+    "e": "DGNM Midwife",
+    "y": 2017,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 2,
+  "years": [
+   2017,
+   2024
+  ],
+  "fam": {
+   "ব্যাংক": 2,
+   "মন্ত্রণালয়/অধিদপ্তর": 4
+  }
+ },
+ {
+  "date": "৫ অক্টোবর",
+  "name": "বিশ্ব শিক্ষক দিবস",
+  "emoji": "👨‍🏫",
+  "questions": [
+   "জাতীয় শিক্ষক দিবস হলো-"
+  ],
+  "exams": [
+   {
+    "e": "14th NTRCA",
+    "y": 2017,
+    "f": "নিবন্ধন"
+   }
+  ],
+  "n": 1,
+  "years": [
+   2017,
+   2017
+  ],
+  "fam": {
+   "নিবন্ধন": 2,
+   "মন্ত্রণালয়/অধিদপ্তর": 1
+  }
+ },
+ {
+  "date": "২৫ ফেব্রুয়ারি",
+  "name": "পিলখানা হত্যাদিবস",
+  "emoji": "🪖",
+  "questions": [
+   "পিলখানা হত্যাদিবস কবে?"
+  ],
+  "exams": [
+   {
+    "e": "MoLJPA Sub-Registrar",
+    "y": 2012,
+    "f": "মন্ত্রণালয়/অধিদপ্তর"
+   }
+  ],
+  "n": 1,
+  "years": [
+   2012,
+   2012
+  ],
+  "fam": {
+   "ব্যাংক": 1,
+   "মন্ত্রণালয়/অধিদপ্তর": 2
+  }
+ },
+ {
+  "date": "২০ জানুয়ারি",
+  "name": "শহীদ আসাদ দিবস",
+  "emoji": "🔥",
+  "questions": [
+   "”শহীদ আসাদ দিবস” পালিত হয় কবে?"
+  ],
+  "exams": [
+   {
+    "e": "Pre-Primary Teacher",
+    "y": 2014,
+    "f": "প্রাইমারি"
+   }
+  ],
+  "n": 1,
+  "years": [
+   2014,
+   2014
+  ],
+  "fam": {
+   "প্রাইমারি": 3
+  }
+ },
+ {
+  "date": "১৮ জানুয়ারি",
+  "name": "বিশ্ব প্রাণী দিবস",
+  "emoji": "🐾",
+  "questions": [
+   "বিশ্ব প্রাণী দিবস হচ্ছে -----"
+  ],
+  "exams": [
+   {
+    "e": "35th BCS Preli",
+    "y": 2015,
+    "f": "BCS"
+   }
+  ],
+  "n": 1,
+  "years": [
+   2015,
+   2015
+  ],
+  "fam": {
+   "BCS": 2,
+   "মন্ত্রণালয়/অধিদপ্তর": 1
+  }
+ }
+];
+
+const EXAM_META = {
+  sourceNote: 'প্রতিটি সারি = একটি নির্দিষ্ট পরীক্ষার প্রশ্নপত্রে ওই দিবস সম্পর্কিত প্রশ্ন পাওয়া গেছে (তারিখসহ)। একই পরীক্ষা একাধিক প্রশ্ন করলে গণনায় আলাদা ধরলে সংখ্যা বাড়ে, তাই শুধু ভিন্ন ভিন্ন পরীক্ষা-প্রশ্নপত্র গণনা করা হয়েছে।',
+  range: [2000,2026],
+  totalAppearances: 543,
+  totalQuestions: 79,
+  daysWithEvidence: 40,
+};
+
+const FAMILY_LABEL = {
+  'BCS':'বিসিএস (BPSC)','প্রাইমারি':'প্রাথমিক শিক্ষক/DPE','নিবন্ধন':'শিক্ষক নিবন্ধন (NTRCA)',
+  'ব্যাংক':'ব্যাংক ও আর্থিক প্রতিষ্ঠান','জুডিশিয়াল':'জুডিশিয়াল (BJS)',
+  'মন্ত্রণালয়/অধিদপ্তর':'মন্ত্রণালয় ও অধিদপ্তর','অন্যান্য':'অন্যান্য'
+};
+const FAMILY_COLOR = {
+  'BCS':'#f42a41','প্রাইমারি':'#006a4e','নিবন্ধন':'#7a5cd6',
+  'ব্যাংক':'#2b7fd4','জুডিশিয়াল':'#b45309','মন্ত্রণালয়/অধিদপ্তর':'#0d8f6b','অন্যান্য':'#5a6b65'
+};
+
+</script>
+<script>
+/* ============================================================
+   দিবস মাস্টার — Data file
+   Sources cross-checked: Cabinet Division list, bidyaghor.org,
+   gksolves.com, swapno.in, learninghomebd.com, BCS previous questions
+   ============================================================ */
+
+const MONTHS = [
+  { id: 1, bn: 'জানুয়ারি', en: 'January', hook: 'নতুন বছর — থামুন, নেতা, আর বইমেলা' },
+  { id: 2, bn: 'ফেব্রুয়ারি', en: 'February', hook: 'ভাষা-মাস — একুশের মাস' },
+  { id: 3, bn: 'মার্চ', en: 'March', hook: 'মুক্তি-মাস — ২৬ তারিখে স্বাধীনতা' },
+  { id: 4, bn: 'এপ্রিল', en: 'April', hook: 'নববর্ষ-মাস — ১৪ তারিখে বৈশাখ' },
+  { id: 5, bn: 'মে', en: 'May', hook: 'শ্রম-মাস — ১ তারিখে মে দিবস' },
+  { id: 6, bn: 'জুন', en: 'June', hook: 'পরিবেশ-মাস — ৫ তারিখে পরিবেশ' },
+  { id: 7, bn: 'জুলাই', en: 'July', hook: 'জনসংখ্যা-মাস — ১১ তারিখে জনসংখ্যা' },
+  { id: 8, bn: 'আগস্ট', en: 'August', hook: 'শোক-মাস — ১৫ তারিখে শোক দিবস' },
+  { id: 9, bn: 'সেপ্টেম্বর', en: 'September', hook: 'শিক্ষা-মাস — ৮ তারিখে সাক্ষরতা' },
+  { id: 10, bn: 'অক্টোবর', en: 'October', hook: 'খাদ্য-মাস — ১৬ তারিখে খাদ্য দিবস' },
+  { id: 11, bn: 'নভেম্বর', en: 'November', hook: 'শিশু-মাস — ২০ তারিখে শিশু দিবস' },
+  { id: 12, bn: 'ডিসেম্বর', en: 'December', hook: 'জয়-মাস — ১৬ তারিখে বিজয় দিবস' }
+];
+
+/* ------------------------------------------------------------------
+   type: national | intl | un
+   imp : 3 = অতি গুরুত্বপূর্ণ (প্রায় প্রতি পরীক্ষায়), 2 = গুরুত্বপূর্ণ, 1 = জানা ভালো
+   d   : day of month | dstr: special (e.g. প্রথম শুক্রবার)
+   alt : অন্য যে নামে পরীক্ষায় আসে (most important field!)
+   fact: এক লাইনের এন্ট্রি-ট্রিক
+   story: মনে রাখার গল্প/ছন্দ
+   ------------------------------------------------------------------ */
+
+const DAYS = [
+
+/* ==================== জানুয়ারি ==================== */
+{ m:1, d:1, bn:'বিশ্ব পরিবার দিবস (গ্লোবাল ফ্যামিলি ডে)', en:'Global Family Day', type:'intl', imp:1,
+  alt:['World Day of Peace'],
+  fact:'জাতিসংঘ ঘোষিত “শান্তির বিশ্ব পরিবার” — বছরের প্রথম দিন।',
+  story:'বছরের ১ম দিন = পরিবার একসাথে।' },
+
+{ m:1, d:4, bn:'বিশ্ব ব্রেইল দিবস', en:'World Braille Day', type:'intl', imp:1,
+  alt:[], fact:'লুই ব্রেইলের জন্মদিন (১৮০৯) — দৃষ্টিপ্রতিবন্ধীদের লিখনপদ্ধতির জনক।',
+  story:'ব্রেইল = ৪ তারিখ, লুই ব্রেইল জন্ম ১৮০৯।' },
+
+{ m:1, d:9, bn:'প্রবাসী বাংলাদেশি দিবস', en:'Probashi Bangladeshi Day', type:'national', imp:1,
+  alt:['বাংলাদেশ প্রবাসী দিবস'], fact:'প্রবাসে কর্মরত বাংলাদেশিদের সম্মানে পালিত হয়।',
+  story:'৯ তারিখ — প্রবাসীরা দূরে থেকেও বাংলাদেশ।' },
+
+{ m:1, d:10, bn:'বঙ্গবন্ধুর স্বদেশ প্রত্যাবর্তন দিবস', en:'Homecoming Day of Bangabandhu', type:'national', imp:3,
+  alt:['জাতির পিতার স্বদেশ প্রত্যাবর্তন দিবস'],
+  fact:'১৯৭২ সালের ১০ জানুয়ারি পাকিস্তানের কারাগার থেকে মুক্তি পেয়ে বঙ্গবন্ধু লন্ডন হয়ে ঢাকায় ফিরেন।',
+  story:'“১০ তারিখে ফিরলেন” — ১৯৭২ সালের ১০ তারিখ = দেশে ফেরার দিন।' },
+
+{ m:1, d:15, bn:'জাতীয় সড়ক নিরাপত্তা দিবস', en:'National Road Safety Day', type:'national', imp:1,
+  alt:['জাতীয় নিরাপদ সড়ক দিবস (অনেক গাইডে ২২ অক্টোবর)'], fact:'সড়ক দুর্ঘটনা রোধে সচেতনতা।',
+  story:'১৫ তারিখ = সড়কে সাবধানে।' },
+
+{ m:1, d:19, bn:'জাতীয় শিক্ষক দিবস', en:'National Teachers Day', type:'national', imp:2,
+  alt:['শিক্ষক দিবস'], fact:'বাংলাদেশে জাতীয় শিক্ষক দিবস ১৯ জানুয়ারি (বিশ্ব শিক্ষক দিবস ৫ অক্টোবর)।',
+  story:'১৯ তারিখ = শিক্ষক; আর ৫ অক্টোবর = বিশ্ব।' },
+
+{ m:1, d:20, bn:'শহীদ আসাদ দিবস', en:'Shaheed Asad Day', type:'national', imp:2,
+  alt:[], fact:'১৯৬৯ সালের ২০ জানুয়ারি ছাত্রনেতা আমানুল্লাহ আসাদুজ্জামান (আসাদ) পুলিশের গুলিতে শহীদ হন।',
+  story:'আসাদ = ২০ জানুয়ারি, ৬৯-এর গণঅভ্যুত্থানের সূচনা।' },
+
+{ m:1, d:24, bn:'ঐতিহাসিক গণঅভ্যুত্থান দিবস', en:'Mass Upsurge Day', type:'national', imp:3,
+  alt:['গণঅভ্যুত্থান দিবস (১৯৬৯)'], fact:'১৯৬৯ সালের ২৪ জানুয়ারি আয়ুব খানের পতন ত্বরান্বিত করে গণঅভ্যুত্থান।',
+  story:'“আসাদ شهীদ ২০ → ৪ দিন পরে ২৪ গণঅভ্যুত্থান”।' },
+
+{ m:1, d:25, bn:'কম্পিউটারে বাংলা প্রবর্তন দিবস', en:'Bangla on Computer Day', type:'national', imp:1,
+  alt:['কম্পিউটারে বাংলা প্রচলন দিবস'], fact:'১৯৯২ সালে বিজয় (Bijoy) ফন্টসহ কম্পিউটারে বাংলা লেখার সূচনা।',
+  story:'২৫ জানুয়ারি = কম্পিউটারে বাংলা।' },
+
+{ m:1, d:27, bn:'সলঙ্গা দিবস', en:'Salanga Day', type:'national', imp:1,
+  alt:[], fact:'১৯৭১ সালের ২৭ জানুয়ারি সিরাজগঞ্জের সলঙ্গায় পাকিস্তানি বাহিনীর হত্যাকাণ্ড।',
+  story:'সলঙ্গা = ২৭ জানুয়ারি।' },
+
+{ m:1, d:28, bn:'বিশ্ব তথ্য সুরক্ষা দিবস', en:'Data Privacy Day', type:'intl', imp:1,
+  alt:['ডেটা প্রাইভেসি ডে'], fact:'ব্যক্তিগত তথ্যের গোপনীয়তা সচেতনতা।',
+  story:'২৮ = তথ্য সুরক্ষা।' },
+
+{ m:1, d:30, bn:'বিশ্ব কুষ্ঠ নিবারণ দিবস', en:'World Leprosy Day', type:'intl', imp:1,
+  alt:['বিশ্ব কুষ্ঠ দিবস'], fact:'জানুয়ারির শেষ রবিবার পালিত হয় (বেশিরভাগ বছর ৩০ জানুয়ারির কাছাকাছি)।',
+  story:'কুষ্ঠ = জানুয়ারির শেষে।' },
+
+/* ==================== ফেব্রুয়ারি ==================== */
+{ m:2, d:1, bn:'জাতীয় উপকূলরক্ষী দিবস', en:'Coast Guard Day', type:'national', imp:1,
+  alt:[], fact:'বাংলাদেশ কোস্ট গার্ডের প্রতিষ্ঠার স্মরণে।',
+  story:'১ ফেব্রুয়ারি = উপকূলরক্ষী।' },
+
+{ m:2, d:2, bn:'বিশ্ব জলাভূমি দিবস', en:'World Wetlands Day', type:'intl', imp:2,
+  alt:['বিশ্ব জলাভূমি সংরক্ষণ দিবস'], fact:'১৯৭১ সালের ২ ফেব্রুয়ারি রামসার কনভেনশন স্বাক্ষরিত হয়।',
+  story:'রামসার চুক্তি = ২ ফেব্রুয়ারি = জলাভূমি।' },
+
+{ m:2, d:4, bn:'বিশ্ব ক্যান্সার দিবস', en:'World Cancer Day', type:'intl', imp:2,
+  alt:[], fact:'ক্যান্সার সচেতনতা ও প্রতিরোধ।',
+  story:'৪ = ক্যান্সার; আর ৭ নভেম্বর = জাতীয় ক্যান্সার সচেতনতা দিবস।' },
+
+{ m:2, d:6, bn:'জাতীয় পাট দিবস', en:'National Jute Day', type:'national', imp:1,
+  alt:[], fact:'সোনালি আঁশ পাটের প্রচারে।',
+  story:'৬ ফেব্রুয়ারি = সবুজ-সোনালি পাট।' },
+
+{ m:2, d:11, bn:'বিশ্ব রোগী/পীড়িত দিবস', en:'World Day of the Sick', type:'intl', imp:1,
+  alt:['বিশ্ব পীড়িত দিবস'], fact:'আরোগ্যলাভকারীদের সেবা ও স্বাস্থ্য সচেতনতা।',
+  story:'১১ = পীড়িত।' },
+
+{ m:2, d:13, bn:'বিশ্ব রেডিও দিবস', en:'World Radio Day', type:'intl', imp:1,
+  alt:[], fact:'বেতার সম্প্রচারের গুরুত্ব।',
+  story:'রেডিও = ১৩ ফেব্রুয়ারি।' },
+
+{ m:2, d:14, bn:'পহেলা ফাল্গুন / বসন্ত বরণ / ভ্যালেন্টাইন দিবস', en:'Pahela Falgun / Valentine\u2019s Day', type:'national', imp:2,
+  alt:['ভালোবাসা দিবস','বসন্ত উৎসব','পহেলা ফাল্গুন'], fact:'বাংলা ১১ মাস ফাল্গুনের ১ম দিন = বসন্তের আগমন; একই দিনে ভ্যালেন্টাইন দিবস।',
+  story:'১৪ ফেব্রুয়ারি = ভালোবাসা + ফুল (ফাল্গুন)।' },
+
+{ m:2, d:15, bn:'সুন্দরবন দিবস', en:'Sundarbans Day', type:'national', imp:1,
+  alt:[], fact:'বিশ্বের বৃহত্তম ম্যানগ্রোভ বন সুন্দরবন রক্ষায় সচেতনতা।',
+  story:'১৫ = সুন্দরবন।' },
+
+{ m:2, d:20, bn:'বিশ্ব সামাজিক ন্যায়বিচার দিবস', en:'World Day of Social Justice', type:'un', imp:2,
+  alt:['বিশ্ব সামাজিক অরধিকার/ন্যায়বিচার দিবস'], fact:'জাতিসংঘ — দারিদ্র্য ও বৈষম্য দূরীকরণ।',
+  story:'২০ = সামাজিক ন্যায়বিচার।' },
+
+{ m:2, d:21, bn:'শহীদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস', en:'Shaheed Day & International Mother Language Day', type:'national', imp:3,
+  alt:['মহান শহীদ দিবস','মাতৃভাষা দিবস','জীবন হানাহানি দিবস'],
+  fact:'১৯৫২ সালের ২১ ফেব্রুয়ারি ঢাকার কেন্দ্রীয় কারাগারের সামনে ভাষার দাবির বিক্ষোভে রফিক, সালাম, বরকত, জব্বার ও শফিউর শহীদ হন। ১৯৯৯ সালের ১৭ নভেম্বর ইউনেস্কো দিনটিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে; ২০০০ থেকে বিশ্বজুড়ে পালিত।',
+  story:'একুশের মাথায় “একুশ”: ২১ সংখ্যাটা নতুন করে পড়ো — “২-১ = বাংলা ও স্তম্ভ”। শহীদের সংখ্যা ৫ (রফিক, সালাম, বরকত, জব্বার, শফিউর)।' },
+
+{ m:2, d:22, bn:'বিশ্ব চিন্তা দিবস', en:'Thinking Day', type:'intl', imp:1,
+  alt:['সাগরেদ চিন্তা দিবস'], fact:'ওয়ার্ল্ড অ্যাসোসিয়েশন অব গার্ল গাইডস অ্যান্ড গার্ল স্কাউটস কর্তৃক পালিত।',
+  story:'২২ = চিন্তা।' },
+
+{ m:2, d:25, bn:'জাতীয় স্থানীয় সরকার দিবস', en:'National Local Government Day', type:'national', imp:1,
+  alt:[], fact:'দেশের স্থানীয় সরকার প্রতিষ্ঠানসমূহের সেবা তুলে ধরতে।',
+  story:'২৫ = স্থানীয় সরকার।' },
+
+{ m:2, d:27, bn:'জাতীয় পরিসংখ্যান দিবস', en:'National Statistics Day', type:'national', imp:1,
+  alt:[], fact:'বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS) উদ্যাপিত।',
+  story:'২৭ ফেব্রুয়ারি = পরিসংখ্যান।' },
+
+{ m:2, d:28, bn:'জাতীয় বিজ্ঞান দিবস', en:'National Science Day', type:'national', imp:2,
+  alt:['বিজ্ঞান ও প্রযুক্তি দিবস'], fact:'বিজ্ঞান ও প্রযুুক্তি সচেতনতা; ২৮ ফেব্রুয়ারি (অধিবর্ষে ২৯)।',
+  story:'ফেব্রুয়ারির শেষ দিন = বিজ্ঞান।' },
+
+/* ==================== মার্চ ==================== */
+{ m:3, d:1, bn:'বিশ্ব নাগরিক সুরক্ষা দিবস (জাতীয় পতাকা দিবস)', en:'World Civil Defence Day', type:'intl', imp:1,
+  alt:['জাতীয় পতাকা দিবস','বিশ্ব সিভিল ডিফেন্স দিবস'], fact:'১ মার্চ বিশ্ব নাগরিক সুরক্ষা দিবস; বাংলাদেশের জাতীয় পতাকা দিবস ২ মার্চ (কিছু সূত্রে ২৩ মার্চ পতাকা দিবস), আর জাতীয় পতাকা দিবস পালিত হয় ২ মার্চ।',
+  story:'১ মার্চ = নাগরিক সুরক্ষা; ২ মার্চ = জাতীয় পতাকা দিবস; ২৩ মার্চ = পতাকা উত্তোলন দিবস।' },
+
+{ m:3, d:3, bn:'বিশ্ব বন্যপ্রাণী দিবস', en:'World Wildlife Day', type:'un', imp:2,
+  alt:['বিশ্ব বন্যপ্রাণী ও উদ্ভিদ দিবস','যুক্তরাষ্ট্রের সমাজকর্মী পর্যবেক্ষণ'], fact:'১৯৭৩ সালে CITES (ওয়াশিংটন কনভেনশন) স্বাক্ষরের স্মরণে।',
+  story:'৩ = বন্যপ্রাণী; ৩ জুন নয়! (৩ জুন = সাইকেল দিবস)।' },
+
+{ m:3, d:8, bn:'আন্তর্জাতিক নারী দিবস', en:'International Women\u2019s Day', type:'un', imp:3,
+  alt:['আন্তর্জাতিক মহিলা দিবস'], fact:'১৮৫৭ সালের ৮ মার্চ নিউইয়র্কে নারী শ্রমিকদের শ্রম আন্দোলনের স্মরণে; জাতিসংঘ ১৯৭৫ থেকে পালন।',
+  story:'৮ = নারীরা (Illusion: ৮-এর উপরের ও নিচের বৃত্ত নারীর প্রতীক ♀)।' },
+
+{ m:3, d:14, bn:'বিশ্ব পাই (π) দিবস', en:'Pi Day', type:'intl', imp:1,
+  alt:[], fact:'π ≈ ৩.১৪ বিধায় ৩/১৪; অ্যালবার্ট আইনস্টাইনেরও জন্মদিন।',
+  story:'৩.১৪ → ৩/১৪! আর আইনস্টাইনও ১৪ মার্চ জন্ম।' },
+
+{ m:3, d:15, bn:'বিশ্ব ক্রেতা অধিকার দিবস', en:'World Consumer Rights Day', type:'un', imp:2,
+  alt:['বিশ্ব ভোক্তা অধিকার দিবস'], fact:'১৯৬২ সালের ১৫ মার্চ প্রেসিডেন্ট কেনেডি মার্কিন কংগ্রেসে ভোক্তা অধికারের ৪ দফা ঘোষণা করেন।',
+  story:'কেনেডি ১৫ মার্চ → ৪ দফা ভোক্তা অধিকার।' },
+
+{ m:3, d:17, bn:'জাতীয় শিশু দিবস', en:'National Children\u2019s Day', type:'national', imp:3,
+  alt:['জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্মদিন (১৭ মার্চ ১৯২০)'],
+  fact:'বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্মদিন (১৭ মার্চ ১৯২০, টুঙ্গিপাড়া) উপলক্ষে জাতীয় শিশু দিবস।',
+  story:'“১৭০৩ HE” — বঙ্গবন্ধুর জন্ম ১৭ মার্চ, আর সেই দিনই শিশু দিবস।' },
+
+{ m:3, d:20, bn:'আন্তর্জাতিক সন্তুষ্টি/বিশ্ব শিক্ষায় আনন্দ দিবস', en:'International Day of Happiness', type:'un', imp:1,
+  alt:['আন্তর্জাতিক সুখ বা আনন্দ দিবস'], fact:'জাতিসংঘ — সুখকে উন্নয়নের সূচক হিসেবে বিবেচনা।',
+  story:'২০ মার্চ = সুখ।' },
+
+{ m:3, d:21, bn:'বিশ্ব অরণ্য দিবস', en:'International Day of Forests', type:'un', imp:2,
+  alt:['আন্তর্জাতিক বন দিবস','বিশ্ব কবিতা দিবস'], fact:'২১ মার্চ = বন ও কবিতা — একই দিনে দুটি দিবস।',
+  story:'২১ = একদিকে বন, অন্যদিকে কবিতা (“বনে কবিতা”)' },
+
+{ m:3, d:22, bn:'বিশ্ব পানি দিবস', en:'World Water Day', type:'un', imp:3,
+  alt:['বিশ্ব জল দিবস'], fact:'১৯৯২ রিও ডি জেনিরো “পানি ও পরিবেশ” সম্মেলনের সুপারিশে ১৯৯৩ থেকে পালিত।',
+  story:'২২ = দুই-দুই বোতল পানি! Water = ২২।' },
+
+{ m:3, d:23, bn:'বিশ্ব আবহাওয়া দিবস', en:'World Meteorological Day', type:'intl', imp:2,
+  alt:['বিশ্ব আবহাওয়াবিজ্ঞান দিবস'], fact:'১৯৫০ সালের ২৩ মার্চ WMO প্রতিষ্ঠার স্মরণে।',
+  story:'২৩ = মেঘের দিন (আবহাওয়া)।' },
+
+{ m:3, d:24, bn:'বিশ্ব যক্ষ্মা দিবস', en:'World Tuberculosis Day', type:'un', imp:3,
+  alt:['বিশ্ব টিবি দিবস'], fact:'১৮৮২ সালের ২৪ মার্চ ড. রবার্ট কচ যক্ষ্মার জীবাণু (মাইকোব্যাক্টেরিয়াম টিউবারকুলোসিস) আবিষ্কার করেন।',
+  story:'কচ ১৮৮২ → ২৪ মার্চ → পাঁচ-মাস আগে? “কচ = ক ২৪”।' },
+
+{ m:3, d:25, bn:'গণহত্যা দিবস (কালরাত্রি)', en:'Genocide Day (Black Night)', type:'national', imp:3,
+  alt:['কালরাত্রি','২৫ মার্চ গণহত্যা দিবস'], fact:'১৯৭১ সালের ২৫ মার্চ রাতে পাকিস্তানি বাহিনীর অপারেশন সার্চলাইট; সংসদ ১১ মার্চ ২০১৭ “গণহত্যা দিবস” ঘোষণা করে।',
+  story:'২৫ বাইটে “কালরাত্রি” — ২৬ একদিন পরে স্বাধীনতা।' },
+
+{ m:3, d:26, bn:'স্বাধীনতা ও জাতীয় দিবস', en:'Independence Day', type:'national', imp:3,
+  alt:['স্বাধীনতা দিবস'], fact:'১৯৭১ সালের ২৬ মার্চ (তৎকালীন) গোপন বেতার কেন্দ্র থেকে স্বাধীনতা ঘোষণা; বঙ্গবন্ধুর ঘোষণা ২৬ মার্চ প্রথম প্রহরে (ইশতেহার)।',
+  story:'২৫ → ২৬: রাত শেষ, ভোর = স্বাধীনতা। “২৬ = মুক্তি-ছাব্বিশ”।' },
+
+{ m:3, d:27, bn:'মহান স্বাধীনতা যুদ্ধের ঘোষণা দিবস (মেজর জিয়ার ঘোষণা)', en:'Declaration of Independence Day (Kalurghat)', type:'national', imp:2,
+  alt:['চট্টগ্রাম কালুরঘাট বেতার কেন্দ্র থেকে ঘোষণা'], fact:'২৭ মার্চ ১৯৭১ মেজর জিয়াউর রহমান কালুরঘাট বেতার থেকে বঙ্গবন্ধুর পক্ষে স্বাধীনতার ঘোষণা পাঠ করেন।',
+  story:'২৬ ঘোষণা, ২৭ বেতারে পাঠানো = “পরদিনই ঘোষণার প্রতিধ্বনি”।' },
+
+{ m:3, d:31, bn:'জাতীয় দুর্যোগ প্রস্তুতি দিবস', en:'National Disaster Preparedness Day', type:'national', imp:1,
+  alt:[], fact:'দুর্যোগ মোকাবিলায় সচেতনতা।',
+  story:'মার্চের শেষ দিন = দুর্যোগ প্রস্তুতি।' },
+
+/* ==================== এপ্রিল ==================== */
+{ m:4, d:2, bn:'বিশ্ব অটিজম সচেতনতা দিবস', en:'World Autism Awareness Day', type:'un', imp:2,
+  alt:[], fact:'২০০৭ সালে জাতিসংঘ সাধারণ পরিষদ ঘোষিত।',
+  story:'২/৪ = ২ এপ্রিল; অটিজমের প্রতীকের সাদা রঙ মনে রেখো।' },
+
+{ m:4, d:4, bn:'আন্তর্জাতিক মাইন সচেতনতা দিবস', en:'International Day for Mine Awareness', type:'un', imp:1,
+  alt:['আন্তর্জাতিক খনি সচেতনতা দিবস'], fact:'স্থলমাইন ও যুদ্ধের বিস্ফোরক সম্পর্কে সচেতনতা।',
+  story:'৪ = মাইন।' },
+
+{ m:4, d:5, bn:'জাতীয় সমুদ্র দিবস', en:'National Maritime Day', type:'national', imp:1,
+  alt:['জাতীয় সামুদ্রিক দিবস'], fact:'বাংলাদেশের বিস্তৃত সমুদ্রসীমা ও সমুদ্র অর্থনীতির গুরুত্ব।',
+  story:'৫ = সমুদ্র (৫ জুন নয়!)।' },
+
+{ m:4, d:6, bn:'উন্নয়ন ও শান্তির জন্য আন্তর্জাতিক ক্রীড়া দিবস', en:'International Day of Sport for Development and Peace', type:'un', imp:1,
+  alt:['আন্তর্জাতিক ক্রীড়া দিবস'], fact:'১৮৯৬ সালের ৬ এপ্রিল প্রথম আধুনিক অলিম্পিক (এথেন্স) শুরু হয়েছিল।',
+  story:'৬ এপ্রিল ১৮৯৬ = ১ম অলিম্পিক → ক্রীড়া দিবস।' },
+
+{ m:4, d:7, bn:'বিশ্ব স্বাস্থ্য দিবস', en:'World Health Day', type:'un', imp:3,
+  alt:[], fact:'১৯৪৮ সালের ৭ এপ্রিল বিশ্ব স্বাস্থ্য সংস্থা (WHO) প্রতিষ্ঠা — সেই স্মরণে দিবস।',
+  story:'WHO জন্ম ৭.৪.১৯৪৮ → ৭ এপ্রিল = স্বাস্থ্য।' },
+
+{ m:4, d:14, bn:'পহেলা বৈশাখ — বাংলা নববর্ষ', en:'Pohela Boishakh / Bengali New Year', type:'national', imp:3,
+  alt:['বাংলা নববর্ষ','পহেলা বৈশাখ'], fact:'বাংলা বছরের ১ম দিন; মোঘল সম্রাট আকবর প্রবর্তিত (ফসলি সন)।',
+  story:'১৪ এপ্রিল = ১৪ তারিখে নতুন বাংলা সাল (এখন ১৪৩২)।' },
+
+{ m:4, d:17, bn:'মুজিবনগর দিবস', en:'Mujibnagar Day', type:'national', imp:3,
+  alt:['ঐতিহাসিক মুজিবনগর দিবস','প্রবাসী সরকার গঠন দিবস'],
+  fact:'১৯৭১ সালের ১৭ এপ্রিল মেহেরপুরের বৈদ্যনাথতলা (ভবেরপাড়া) গ্রামে বাংলাদেশের প্রথম অস্থায়ী (প্রবাসী) সরকার গঠিত ও শপথ গ্রহণ করে।',
+  story:'“১৭ এপ্রিল = প্রবাসী সরকারের জন্ম”; প্রথম রাষ্ট্রপতি বঙ্গবন্ধু (অনুপস্থিত), উপ-রাষ্ট্রপতি সৈয়দ নজরুল ইসলাম, প্রধানমন্ত্রী তাজউদ্দীন আহমেদ।' },
+
+{ m:4, d:18, bn:'বিশ্ব ঐতিহ্য দিবস', en:'World Heritage Day', type:'intl', imp:2,
+  alt:['বিশ্ব ধার্য্য/ঐতিহ্য ও প্রত্নতত্ত্ব দিবস'], fact:'ICOMOS — সাংস্কৃতিক ঐতিহ্য সংরক্ষণ সচেতনতা।',
+  story:'১৮ = ঐতিহ্য; আর ২৩ এপ্রিল = বই ও কপিরাইট।' },
+
+{ m:4, d:21, bn:'জাতীয় সিভিল সার্ভিস দিবস', en:'National Civil Service Day', type:'national', imp:1,
+  alt:['বিশ্ব সৃজনশীলতা ও উদ্ভাবন দিবস'], fact:'১৯৭৩ সালে প্রথম জাতীয় সচিব সম্মেলন; ২১ এপ্রিল পালিত।',
+  story:'২১ এপ্রিল = সিভিল সার্ভিস।' },
+
+{ m:4, d:22, bn:'বিশ্ব ধরিত্রী দিবস', en:'Earth Day', type:'intl', imp:2,
+  alt:['বিশ্ব পৃথিবী/পৃথিবী দিবস'], fact:'১৯৭০ সালে প্রথম পালিত; ২০০৯-এ জাতিসংঘ আন্তর্জাতিক স্বীকৃতি দেয়।',
+  story:'২২ = ধরিত্রী; আর ২২ মার্চ পানি — “২২ দিনে পানি ও মাটি”।' },
+
+{ m:4, d:23, bn:'বিশ্ব বই ও কপিরাইট দিবস', en:'World Book and Copyright Day', type:'un', imp:3,
+  alt:['বিশ্ব গ্রন্থ ও গ্রন্থস্বত্ব দিবস','বিশ্ব পুস্তক দিবস'], fact:'উইলিয়াম শেক্সপিয়র ও সের্ভান্তেসের মৃত্যুদিবস (২৩ এপ্রিল ১৬১৬) — ইউনেস্কো ১৯৯৫ সালে ঘোষণা করে।',
+  story:'২৩ = বই; রবীন্দ্রনাথও ২৩ মে (জয়ন্তী) — কেবল বইয়ের দিন ২৩ এপ্রিল।' },
+
+{ m:4, d:25, bn:'বিশ্ব ম্যালেরিয়া দিবস', en:'World Malaria Day', type:'un', imp:2,
+  alt:['বিশ্ব ম্যালেরিয়া সচেতনতা দিবস'], fact:'আফ্রিকা ম্যালেরিয়া দিবস (২০০১)-র স্মরণে ২০০৭ থেকে জাতিসংঘ দিবস।',
+  story:'২৫ = ম্যালেরিয়া (মশার জাল মনে রেখো)।' },
+
+{ m:4, d:26, bn:'বিশ্ব মেধাস্বত্ব দিবস', en:'World Intellectual Property Day', type:'un', imp:2,
+  alt:['বিশ্ব মেধা সম্পদ দিবস','বিশ্ব বৌদ্ধিক সম্পত্তি দিবস'], fact:'WIPO (বিশ্ব মেধাস্বত্ত্ব সংস্থা) প্রতিষ্ঠার স্মরণে।',
+  story:'২৬ = মেধা; আর ২৩ = বই-কপিরাইট (দুটোই বুদ্ধিবৃত্তিক সম্পত্তি)।' },
+
+{ m:4, d:28, bn:'বিশ্ব পেশাগত স্বাস্থ্য ও নিরাপত্তা দিবস', en:'World Day for Safety and Health at Work', type:'un', imp:1,
+  alt:['জাতীয় পেশাগত স্বাস্থ্য ও সেফটি দিবস'], fact:'শ্রমিকদের কর্মক্ষেত্রে নিরাপত্তা; শ্রমিক স্মৃতি দিবসের সাথে সম্পর্কিত।',
+  story:'২৮ = কর্মক্ষেত্রে নিরাপত্তা।' },
+
+{ m:4, d:29, bn:'আন্তর্জাতিক নৃত্য দিবস', en:'International Dance Day', type:'intl', imp:1,
+  alt:['বিশ্ব নৃত্য দিবস'], fact:'ব্যালেরি নৃত্যশিল্পী জঁ-জর্জ নোভার জন্মদিন (১৭২৭)।',
+  story:'২৯ = নৃত্যের তাল।' },
+
+/* ==================== মে ==================== */
+{ m:5, d:1, bn:'মহান মে দিবস / আন্তর্জাতিক শ্রমিক দিবস', en:'International Workers\u2019 Day / May Day', type:'national', imp:3,
+  alt:['শ্রমিক দিবস','মে দিবস'], fact:'১৮৮৬ সালে শিকাগোর হে মার্কেট হত্যাকাণ্ড ও ৮ ঘণ্টা কাজের দাবির আন্দোলনের স্মরণে; ১৮৮৯ সালে দ্বিতীয় ইন্টারন্যাশনাল ঘোষিত।',
+  story:'১ মে = ১ম দিন = শ্রমিকের দিন; বিশ্বের প্রায় সব দেশে একই তারিখ।' },
+
+{ m:5, d:3, bn:'বিশ্ব সংবাদপত্র স্বাধীনতা দিবস', en:'World Press Freedom Day', type:'un', imp:3,
+  alt:['বিশ্ব মুক্ত গণমাধ্যম দিবস','বিশ্ব সাংবাদিকতা দিবস'], fact:'১৯৯১ সালে উইন্ডহোক ঘোষণাপত্রের (নামিবিয়া) স্মরণে ইউনেস্কো ঘোষিত; ১৯৯৩ থেকে পালিত।',
+  story:'৩ মে = ৩টি পত্রিকা = সংবাদপত্র; গণমাধ্যমের দাবিদাওয়া।' },
+
+{ m:5, d:4, bn:'বিশ্ব অগ্নি নির্বাপণ/আগুন সচেতনতা দিবস', en:'International Firefighters\u2019 Day', type:'intl', imp:1,
+  alt:['বিশ্ব অগ্নিনির্বাপক দিবস','আন্তর্জাতিক ফায়ারফাইটার্স ডে'], fact:'অগ্নিনির্বাপক কর্মীদের সম্মানে; হঠাৎ “বিশ্ব বাণিজ্য দিবস”ও বলা হয় (আলাদা)।',
+  story:'৪ মে = আগুন নেভানো (ফায়ার) দিন।' },
+
+{ m:5, d:5, bn:'বিশ্ব এনজিও দিবস', en:'World NGO Day', type:'intl', imp:1,
+  alt:['বিশ্ব বেসরকারি সংস্থা দিবস'], fact:'এনজিওদের মানবিক কাজের স্বীকৃতি।',
+  story:'৫ = এনজিও।' },
+
+{ m:5, d:7, bn:'বিশ্ব হাঁপানি দিবস', en:'World Asthma Day', type:'intl', imp:1,
+  alt:['বিশ্ব অ্যাজমা দিবস'], fact:'মে মাসের প্রথম মঙ্গলবার পালিত (সাধারণত ৭ মে)।',
+  story:'মে-র প্রথম মঙ্গলবার = হাঁপানি।' },
+
+{ m:5, d:8, bn:'বিশ্ব রেড ক্রস/রেড ক্রিসেন্ট দিবস', en:'World Red Cross and Red Crescent Day', type:'intl', imp:2,
+  alt:['বিশ্ব রেডক্রস দিবস'], fact:'রেড ক্রসের প্রতিষ্ঠাতা হেনরি ডুনান্টের জন্মদিন (১৮২৮)।',
+  story:'৮ মে = হেনরি ডুনান্ট = রেড ক্রস; তিনিই প্রথম নোবেল শান্তি পুরস্কার (১৯০১)।' },
+
+{ m:5, d:12, bn:'আন্তর্জাতিক নার্স দিবস', en:'International Nurses Day', type:'intl', imp:2,
+  alt:['আন্তর্জাতিক নার্সিং দিবস'], fact:'ফ্লোরেন্স নাইটিঙ্গেলের জন্মদিন (১৮২০)।',
+  story:'১২ মে = নাইটিঙ্গেল (“লেডি উইথ দ্য ল্যাম্প”)।' },
+
+{ m:5, d:15, bn:'আন্তর্জাতিক পরিবার দিবস', en:'International Day of Families', type:'un', imp:2,
+  alt:['বিশ্ব পরিবার দিবস'], fact:'জাতিসংঘ ১৯৯৩ ঘোষিত।',
+  story:'১৫ = পরিবার।' },
+
+{ m:5, d:17, bn:'বিশ্ব টেলিযোগাযোগ ও তথ্য সমাজ দিবস', en:'World Telecommunication and Information Society Day', type:'un', imp:3,
+  alt:['বিশ্ব দূরসংযোগ দিবস','বিশ্ব টেলিকমিউনিকেশন দিবস','বিশ্ব উচ্চ রক্তচাপ দিবস'],
+  fact:'১৮৬৫ সালের ১৭ মে আন্তর্জাতিক টেলিগ্রাফ ইউনিয়ন (ITU) প্রতিষ্ঠা — সেই স্মরণে।',
+  story:'১৭ মে = ITU-র জন্ম; মে মাসেই ১৭ = “টেলিফোনের তার”।' },
+
+{ m:5, d:18, bn:'আন্তর্জাতিক জাদুঘর দিবস', en:'International Museum Day', type:'intl', imp:2,
+  alt:['বিশ্ব জাদুঘর দিবস'], fact:'ICOM কর্তৃক ১৯৭৭ থেকে পালিত।',
+  story:'১৮ = জাদুঘর।' },
+
+{ m:5, d:21, bn:'সাংস্কৃতিক বৈচিত্র্য দিবস', en:'World Day for Cultural Diversity for Dialogue and Development', type:'un', imp:2,
+  alt:['সাংস্কৃতিক বৈচিত্র্য: সংলাপ ও উন্নয়নের জন্য বিশ্ব দিবস'], fact:'জাতিসংঘ — সাংস্কৃতিক বৈচিত্র্য ও সংলাপ।',
+  story:'২১ = সংস্কৃতি (আর ২১ ফেব্রুয়ারি = মাতৃভাষা)।' },
+
+{ m:5, d:22, bn:'আন্তর্জাতিক জীববৈচিত্র্য দিবস', en:'International Day for Biological Diversity', type:'un', imp:3,
+  alt:['বিশ্ব জীববৈচিত্র্য দিবস','আন্তর্জাতিক প্রকৃতি দিবস'], fact:'১৯৯২ সালে নৈরবি/biODIVERSITY কনভেনশন গৃহীত; ২০০০ থেকে ২২ মে পালিত।',
+  story:'২২ = জীববৈচিত্র্য; ২২ মার্চ পানি, ২২ এপ্রিল ধরিত্রী → “২২-এর তিনটি প্রকৃতি দিবস”।' },
+
+{ m:5, d:29, bn:'আন্তর্জাতিক জাতিসংঘ শান্তিরক্ষী দিবস', en:'International Day of UN Peacekeepers', type:'un', imp:3,
+  alt:['বিশ্ব শান্তিরক্ষী দিবস','শান্তিরক্ষা দিবস'], fact:'১৯৪৮ সালের ২৯ মে প্রথম জাতিসংঘ শান্তিরক্ষা মিশন (UNTSO) গঠিত হয়।',
+  story:'২৯ মে = UN শান্তিরক্ষা (নীল হেলমেট)।' },
+
+{ m:5, d:31, bn:'বিশ্ব তামাকমুক্ত দিবস', en:'World No Tobacco Day', type:'un', imp:3,
+  alt:['বিশ্ব ধূমপান বর্জন দিবস','বিশ্ব তামাক নিয়ন্ত্রণ দিবস'], fact:'WHO ১৯৮৭ সালে ঘোষণা; ১৯৮৮ থেকে ৩১ মে পালিত।',
+  story:'মে মাসের শেষ দিন = তামাক ছাড়ার প্রতিজ্ঞা।' },
+
+/* ==================== জুন ==================== */
+{ m:6, d:1, bn:'বিশ্ব দুগ্ধ দিবস / আন্তর্জাতিক শিশু দিবস', en:'World Milk Day / International Children\u2019s Day', type:'un', imp:2,
+  alt:['বিশ্ব দুধ দিবস','আন্তর্জাতিক শিশু দিবস (১ জুন)'], fact:'FAO ২০০১ থেকে ১ জুন বিশ্ব দুগ্ধ দিবস; সমাজতান্ত্রিক দেশে ১ জুন শিশু দিবস।',
+  story:'১ জুন = দুধ ও শিশু (বাংলাদেশে অবশ্য ২০ নভেম্বর ও ১৭ মার্চ শিশু দিবস)।' },
+
+{ m:6, d:5, bn:'বিশ্ব পরিবেশ দিবস', en:'World Environment Day', type:'un', imp:3,
+  alt:['বিশ্ব পরিবেশ সংরক্ষণ দিবস'], fact:'১৯৭২ সালের স্টকহোম সম্মেলনের সিদ্ধান্তে ১৯৭৩ থেকে ৫ জুন পালিত; প্রথম আয়োজক দেশ বাংলাদেশসহ ১১৩ দেশ।',
+  story:'৫ জুন = পরিবেশ (৫ = “পাঁচ আঙুলে গাছ লাগাও”)।' },
+
+{ m:6, d:7, bn:'ঐতিহাসিক ছয় দফা দিবস', en:'Six Point Day', type:'national', imp:3,
+  alt:['৬ দফা দিবস','আমাদের বাঁচার দাবি ৬ দফা দিবস'],
+  fact:'১৯৬৬ সালের ৭ জুন বঙ্গবন্ধুর নেতৃত্বে ৬ দফার পক্ষে হরতালে ১১ জন শহীদ হন (স্মৃতি: মনু মিয়া, শফিক, শামসুল হক প্রমুখ)।',
+  story:'৬ দফা = ৬ নম্বর মাস (জুন) → ৭ তারিখ। ছয় দফা, জুন মাস — “ছয়” মনে রাখো।' },
+
+{ m:6, d:12, bn:'বিশ্ব শিশুশ্রম প্রতিরোধ দিবস', en:'World Day Against Child Labour', type:'un', imp:2,
+  alt:['বিশ্ব শিশুশ্রম নিরোধ দিবস'], fact:'ILO ২০০২ থেকে পালন করে।',
+  story:'১২ = শিশুশ্রম; শ্রমিক দিবস ১ মে, শিশুশ্রম ১২ জুন।' },
+
+{ m:6, d:14, bn:'বিশ্ব রক্তদাতা দিবস', en:'World Blood Donor Day', type:'un', imp:2,
+  alt:['বিশ্ব রক্ত দান দিবস'], fact:'কার্ল ল্যান্ডস্টেইনারের জন্মদিন (১৮৬৮) — ABO রক্তের গ্রুপ আবিষ্কারক, নোবেল (১৯৩০)।',
+  story:'১৪ জুন = ল্যান্ডস্টেইনার জন্ম = রক্তের গ্রুপ = রক্তদান।' },
+
+{ m:6, d:15, bn:'বিশ্ব প্রবীণ নির্যাতন সচেতনতা দিবস', en:'World Elder Abuse Awareness Day', type:'un', imp:1,
+  alt:['বিশ্ব বৃদ্ধ নির্যাতন প্রতিরোধ দিবস'], fact:'জাতিসংঘ — প্রবীণদের প্রতি সহিংসতা বন্ধে সচেতনতা।',
+  story:'১৫ = বয়স্ক (১৫-এর ওপরে বয়স!)।' },
+
+{ m:6, d:16, bn:'আন্তর্জাতিক গৃহশ্রমিক দিবস', en:'International Domestic Workers Day', type:'intl', imp:1,
+  alt:['আন্তর্জাতিক গৃহকর্মী দিবস'], fact:'২০১১ সালে ILO কনভেনশন-১৮৯ (গৃহকর্মীদের অধিকার) গৃহীত।',
+  story:'১৬ = গৃহশ্রমিক।' },
+
+{ m:6, d:17, bn:'বিশ্ব মরুময়তা ও খরা প্রতিরোধ দিবস', en:'World Day to Combat Desertification and Drought', type:'un', imp:2,
+  alt:['বিশ্ব মরুময়তা দিবস','মরুভূমিকরণ ও খরা প্রতিরোধ দিবস'], fact:'১৯৯৪ সালে UNCCD কনভেনশন গৃহীত।',
+  story:'১৭ = মরুভূমি।' },
+
+{ m:6, d:20, bn:'বিশ্ব শরণার্থী দিবস', en:'World Refugee Day', type:'un', imp:3,
+  alt:['আন্তর্জাতিক উদ্বাস্তু দিবস','বিশ্ব উদ্বাস্তু দিবস'], fact:'১৯৫১ সালের শরণার্থী কনভেনশনের ৫০ বছর পূর্তিতে ২০০১ থেকে পালিত।',
+  story:'২০ = শরণার্থী (২০ জুন = উদ্বাস্তুর জন্য: “২০-এ ঠাঁই”)।' },
+
+{ m:6, d:21, bn:'বিশ্ব সঙ্গীত দিবস / আন্তর্জাতিক যোগ দিবস', en:'World Music Day / International Yoga Day', type:'un', imp:2,
+  alt:['আন্তর্জাতিক যোগ দিবস','বিশ্ব সংগীত দিবস'], fact:'যোগ দিবস ২০১৪ সালে ভারতের প্রস্তাবজাতিসংঘ ঘোষিত; একই দিন বিশ্ব সঙ্গীত দিবস।',
+  story:'২১ জুন = música ও যোগ (বছরের দীর্ঘতম দিন)।' },
+
+{ m:6, d:23, bn:'আন্তর্জাতিক অলিম্পিক দিবস / জাতিসংঘ জনসেবা দিবস', en:'International Olympic Day / UN Public Service Day', type:'un', imp:2,
+  alt:['আন্তর্জাতিক অলিম্পিক দিবস','জাতিসংঘ লোকসেবা দিবস','আন্তর্জাতিক বিধবা দিবস'], fact:'১৮৯৪ সালের ২৩ জুন IOC প্রতিষ্ঠার স্মরণে; একই দিন আন্তর্জাতিক বিধবা দিবসও।',
+  story:'২৩ জুন = IOC (অলিম্পিক); আর ৬ এপ্রিল = ১ম অলিম্পিক শুরু।' },
+
+{ m:6, d:26, bn:'আন্তর্জাতিক মাদক বিরোধী দিবস', en:'International Day Against Drug Abuse and Illicit Trafficking', type:'un', imp:3,
+  alt:['মাদকদ্রব্যের অপব্যবহার ও অবৈধ পাচারবিরোধী আন্তর্জাতিক দিবস','বিশ্ব মাদকবিরোধী দিবস'], fact:'১৯৮৭ সালে জাতিসংঘ ঘোষিত।',
+  story:'২৬ জুন = মাদকমুক্তি; “না” বলার দিন।' },
+
+/* ==================== জুলাই ==================== */
+{ m:7, d:1, bn:'বিশ্ব ডাক্তার/চিকিৎসক দিবস (ভারত)', en:'National Doctors\u2019 Day (India)', type:'intl', imp:1,
+  alt:['ডাক্তার দিবস'], fact:'ভারতের ডা. বিধান চন্দ্র রায়ের জন্ম (১৮৮২) ও মৃত্যু (১৯৬২) একই দিনে।',
+  story:'১ জুলাই = ডাক্তার দিবস (ভারত)।' },
+
+{ m:7, d:11, bn:'বিশ্ব জনসংখ্যা দিবস', en:'World Population Day', type:'un', imp:3,
+  alt:['বিশ্ব জনসংখ্যা সচেতনতা দিবস'], fact:'১৯৮৭ সালের ১১ জুলাই বিশ্বের জনসংখ্যা ৫০০ কোটিতে পৌঁছায় — সেই স্মরণে ১৯৮৯ সালে দিবসটি ঘোষিত হয়।',
+  story:'১১.৭.১৯৮৭ = ৫০০ কোটি → ১১ জুলাই = জনসংখ্যা।' },
+
+{ m:7, d:18, bn:'নেলসন ম্যান্ডেলা আন্তর্জাতিক দিবস', en:'Nelson Mandela International Day', type:'un', imp:2,
+  alt:['ম্যান্ডেলা দিবস'], fact:'ম্যান্ডেলার জন্মদিন (১৯১৮); জাতিসংঘ ২০০৯ ঘোষিত।',
+  story:'১৮ জুলাই = ম্যান্ডেলা = দক্ষিণ আফ্রিকা (বর্ণবাদ)।' },
+
+{ m:7, d:24, bn:'জাতীয় ক্রীড়া দিবস', en:'National Sports Day', type:'national', imp:1,
+  alt:[], fact:'বাংলাদেশে জাতীয় ক্রীড়া দিবস পালিত হয় ২৪ জুলাই (কিছু সূত্রে ২৯ আগস্টও উল্লেখ থাকে)।',
+  story:'২৪ জুলাই = ক্রীড়া; ৬ এপ্রিল = আন্তর্জাতিক ক্রীড়া দিবস।' },
+
+{ m:7, d:26, bn:'আন্তর্জাতিক ম্যানগ্রোভ দিবস', en:'International Day for the Conservation of the Mangrove Ecosystem', type:'un', imp:1,
+  alt:['ম্যানগ্রোভ সংরক্ষণ দিবস'], fact:'ইউনেস্কো — ম্যানগ্রোভ বাস্তুসংস্থান সংরক্ষণ।',
+  story:'২৬ = ম্যানগ্রোভ; আর ১৫ ফেব্রুয়ারি = সুন্দরবন দিবস।' },
+
+{ m:7, d:28, bn:'বিশ্ব হেপাটাইটিস দিবস', en:'World Hepatitis Day', type:'un', imp:3,
+  alt:['বিশ্ব যকৃত প্রদাহ দিবস'], fact:'নোবেলজয়ী ড. বারুচ স্যামুয়েল ব্লামবার্গের জন্মদিন (১৯২৫) — হেপাটাইটিস-বি আবিষ্কারক।',
+  story:'২৮ জুলাই = ব্লামবার্গ = হেপাটাইটিস (২৮ = “যকৃত”)।' },
+
+{ m:7, d:30, bn:'বিশ্ব মানব পাচার প্রতিরোধ দিবস', en:'World Day Against Trafficking in Persons', type:'un', imp:2,
+  alt:['বিশ্ব মানবপাচার বিরোধী দিবস'], fact:'জাতিসংঘ ২০১৩ ঘোষিত।',
+  story:'৩০ = মানব পাচার।' },
+
+/* ==================== আগস্ট ==================== */
+{ m:8, d:1, bn:'বিশ্ব স্তন্যপান সপ্তাহ', en:'World Breastfeeding Week (1–7 August)', type:'intl', imp:1,
+  alt:['বিশ্ব স্তন্যপান করানোর সপ্তাহ'], fact:'WHO ও ইউনিসেফ — ১–৭ আগস্ট পালিত।',
+  story:'আগস্টের ১ম সপ্তাহ = মায়ের দুধ।' },
+
+{ m:8, d:6, bn:'হিরোশিমা দিবস', en:'Hiroshima Day', type:'intl', imp:2,
+  alt:['বিশ্ব পরমাণু বোমা নিষিদ্ধ/বিরোধী দিবস (৬ ও ৯ আগস্ট)'], fact:'১৯৪৫ সালের ৬ আগস্ট হিরোশিমায় পারমাণবিক বোমা; ৯ আগস্ট নাগাসাকি।',
+  story:'৬ ও ৯ আগস্ট = দুটি শহর, দুটি বোমা (“হি-না”)।' },
+
+{ m:8, d:9, bn:'বিশ্ব আদিবাসী দিবস', en:'International Day of the World\u2019s Indigenous Peoples', type:'un', imp:2,
+  alt:['আন্তর্জাতিক আদিবাসী দিবস'], fact:'জাতিসংঘ ১৯৯৪ ঘোষিত।',
+  story:'৯ আগস্ট = নাগাসাকি ও আদিবাসী — “৯ = দ্বিতীয় বোমা”।' },
+
+{ m:8, d:12, bn:'আন্তর্জাতিক যুব দিবস', en:'International Youth Day', type:'un', imp:3,
+  alt:['বিশ্ব যুব দিবস'], fact:'জাতিসংঘ ১৯৯৯ ঘোষিত।',
+  story:'১২ আগস্ট = যুব (১২ = “১২ মাসে যুব)।' },
+
+{ m:8, d:15, bn:'জাতীয় শোক দিবস', en:'National Mourning Day', type:'national', imp:3,
+  alt:['শোক দিবস','১৫ আগস্টের শোকাবহ দিবস'], fact:'১৯৭৫ সালের ১৫ আগস্ট ধানমন্ডি ৩২ নম্বরের বাসভবনে সপরিবারে বঙ্গবন্ধু শেখ মুজিবুর রহমান নিহত হন।',
+  story:'১৫ আগস্ট = শোক; ১৭ আগস্ট নয়। (“১৫ = জাতির পিতা হারানোর দিন”)' },
+
+{ m:8, d:19, bn:'বিশ্ব মানবিক দিবস / বিশ্ব আলোকচিত্র দিবস', en:'World Humanitarian Day / World Photography Day', type:'un', imp:2,
+  alt:['বিশ্ব মানবহিতৈষী দিবস','বিশ্ব ফটোগ্রাফি দিবস'], fact:'২০০৩ সালের ১৯ আগস্ট বাগদাদে জাতিসংঘ দপ্তরে বোমা হামলায় ২২ জন কর্মী নিহত হন — মানবিক সহায়তাকর্মীদের স্মরণে দিবসটি পালিত।',
+  story:'১৯ আগস্ট = মানবিক ও ক্যামেরা।' },
+
+{ m:8, d:20, bn:'বিশ্ব মশা দিবস', en:'World Mosquito Day', type:'intl', imp:1,
+  alt:[], fact:'১৮৯৭ সালের ২০ আগস্ট রোনাল্ড রস ম্যালেরিয়ার জীবাণু মশাবাহিত বলে আবিষ্কার করেন।',
+  story:'২০ আগস্ট = মশা; আর ২৫ এপ্রিল = ম্যালেরিয়া।' },
+
+{ m:8, d:21, bn:'বিশ্ব সন্ত্রাসবাদ প্রতিরোধ ও স্মরণ দিবস', en:'International Day of Remembrance of Victims of Terrorism', type:'un', imp:1,
+  alt:['সন্ত্রাসবাদের শিকারদের স্মরণ দিবস','জাতীয় সশস্ত্র বাহিনী দিবস'], fact:'জাতিসংঘ ঘোষিত; বাংলাদেশে ২১ নভেম্বর সশস্ত্র বাহিনী দিবস — গুলিয়ে ফেলো না!',
+  story:'সন্ত্রাস = ২১ আগস্ট; সশস্ত্র বাহিনী = ২১ নভেম্বর।' },
+
+{ m:8, d:26, bn:'বিশ্ব নারী সমতা দিবস', en:'Women\u2019s Equality Day', type:'intl', imp:1,
+  alt:['মহিলা সমতা দিবস'], fact:'মার্কিন যুক্তরাষ্ট্রে নারীর ভোটাধিকার (১৯২০) স্মরণে; জাতিসংঘও পালন করে।',
+  story:'২৬ আগস্ট = নারী ভোটাধিকার ১৯২০।' },
+
+{ m:8, d:29, bn:'পারমাণবিক পরীক্ষা বিরোধী আন্তর্জাতিক দিবস', en:'International Day Against Nuclear Tests', type:'un', imp:2,
+  alt:['পারমাণবিক পরীক্ষা নিরোধ দিবস'], fact:'১৯৯১ সালের ২৯ আগস্ট সেমিপালাটিনস্কে (কাজাকিস্তান) সর্বশেষ পরমাণু পরীক্ষা।',
+  story:'২৯ আগস্ট = পরমাণু পরীক্ষা বন্ধ।' },
+
+{ m:8, d:30, bn:'বলপূর্বক গুমের শিকারদের আন্তর্জাতিক দিবস', en:'International Day of the Victims of Enforced Disappearances', type:'un', imp:2,
+  alt:['আন্তর্জাতিক গুম দিবস','ফরসিbly disappeared দিবস'], fact:'জাতিসংঘ ২০১০ ঘোষিত।',
+  story:'৩০ আগস্ট = গুম।' },
+
+/* ==================== সেপ্টেম্বর ==================== */
+{ m:9, d:5, bn:'আন্তর্জাতিক দাতব্য দিবস', en:'International Day of Charity', type:'un', imp:1,
+  alt:['আন্তর্জাতিক মানবতাবাদী/পরোপকার দিবস'], fact:'মাদার তেরেসার মৃত্যুদিন (৫ সেপ্টেম্বর ১৯৯৭) স্মরণে জাতিসংঘ ঘোষিত।',
+  story:'৫ সেপ্টেম্বর = মাদার তেরেসা = দান।' },
+
+{ m:9, d:8, bn:'আন্তর্জাতিক সাক্ষরতা দিবস', en:'International Literacy Day', type:'un', imp:3,
+  alt:['বিশ্ব সাক্ষরতা দিবস','আন্তর্জাতিক শিক্ষা দিবস'], fact:'১৯৭৫ সালের ৮ সেপ্টেম্বর থেকে ইউনেস্কো পালন করে (১৯৬৫ ঘোষণা)।',
+  story:'৮ সেপ্টেম্বর = সাক্ষরতা; “৮ = চশমা পরে পড়ুন”।' },
+
+{ m:9, d:10, bn:'বিশ্ব আত্মহত্যা প্রতিরোধ দিবস', en:'World Suicide Prevention Day', type:'intl', imp:1,
+  alt:['আন্তর্জাতিক আত্মহত্যা প্রতিরোধ দিবস'], fact:'WHO ও IASP যৌথভাবে পালন করে।',
+  story:'১০ = জীবন রক্ষা।' },
+
+{ m:9, d:15, bn:'আন্তর্জাতিক গণতন্ত্র দিবস', en:'International Day of Democracy', type:'un', imp:2,
+  alt:['বিশ্ব গণতন্ত্র দিবস'], fact:'জাতিসংঘ ২০০৭ ঘোষিত।',
+  story:'১৫ = গণতন্ত্র।' },
+
+{ m:9, d:16, bn:'আন্তর্জাতিক ওজোন দিবস', en:'International Day for the Preservation of the Ozone Layer', type:'un', imp:3,
+  alt:['ওজোন স্তর রক্ষা দিবস','বিশ্ব ওজোন দিবস'], fact:'১৯৮৭ সালের ১৬ সেপ্টেম্বর মন্ট্রিল প্রোটোকল স্বাক্ষরিত হয়।',
+  story:'১৬ সেপ্টেম্বর = মন্ট্রিল প্রোটোকল = ওজোন (“ও” মনে করো)।' },
+
+{ m:9, d:21, bn:'আন্তর্জাতিক শান্তি দিবস', en:'International Day of Peace', type:'un', imp:3,
+  alt:['বিশ্ব শান্তি দিবস'], fact:'জাতিসংঘ সাধারণ পরিষদ ১৯৮১ ঘোষিত; ১৯৮২ থেকে পালিত; ২০০১ থেকে ২১ সেপ্টেম্বর।',
+  story:'২১ সেপ্টেম্বর = শান্তি; “২১ = উদিত সূর্য (শান্তির প্রতীক)”।' },
+
+{ m:9, d:25, bn:'বিশ্ব ফার্মাসিস্ট দিবস', en:'World Pharmacists Day', type:'intl', imp:1,
+  alt:['বিশ্ব ঔষধ প্রস্তুতকারক/ফার্মাসিস্ট দিবস'], fact:'FIP প্রতিষ্ঠার (১৯১২) স্মরণে।',
+  story:'২৫ = ফার্মেসি।' },
+
+{ m:9, d:27, bn:'বিশ্ব পর্যটন দিবস', en:'World Tourism Day', type:'un', imp:3,
+  alt:['বিশ্ব পর্যটন/about দিবস','আন্তর্জাতিক পর্যটন দিবস'], fact:'১৯৭০ সালের ২৭ সেপ্টেম্বর UNWTO (WTО) সংবিধি গৃহীত।',
+  story:'২৭ সেপ্টেম্বর = পর্যটন (ভ্রমণ-সেপ্টেম্বর)।' },
+
+{ m:9, d:28, bn:'বিশ্ব জলাতঙ্ক দিবস', en:'World Rabies Day', type:'intl', imp:1,
+  alt:['বিশ্ব র্যাবিস দিবস'], fact:'লুই পাস্তুরের মৃত্যুদিন (১৮৯৫) — জলাতঙ্কের টিকার আবিষ্কারক।',
+  story:'২৮ = পাস্তুর = জলাতঙ্ক।' },
+
+/* ==================== অক্টোবর ==================== */
+{ m:10, d:1, bn:'বিশ্ব বৃদ্ধ/প্রবীণ দিবস', en:'International Day of Older Persons', type:'un', imp:2,
+  alt:['আন্তর্জাতিক প্রবীণ দিবস','বিশ্ব বয়স্ক দিবস'], fact:'জাতিসংঘ ১৯৯০ ঘোষিত।',
+  story:'১ অক্টোবর = প্রবীণ; আর ১ নভেম্বর = যুব → “বয়সের ক্রম”।' },
+
+{ m:10, d:2, bn:'আন্তর্জাতিক অহিংসা দিবস / জাতীয় পথশিশু দিবস', en:'International Day of Non-Violence / Street Children Day', type:'un', imp:2,
+  alt:['আহিংসা দিবস','বিশ্ব অহিংস দিবস'], fact:'মহাত্মা গান্ধীর জন্মদিন (১৮৬৯) — জাতিসংঘ ২০০৭ ঘোষিত।',
+  story:'২ অক্টোবর = গান্ধী = অহিংসা।' },
+
+{ m:10, d:4, bn:'বিশ্ব পশু কল্যাণ দিবস', en:'World Animal Day', type:'intl', imp:1,
+  alt:['বিশ্ব পশু দিবস'], fact:'ফ্রান্সিস অফ অ্যাসিসির ভোজদিনে (১৮২২ থেকে)।',
+  story:'৪ = পশু; আর ৪ অক্টোবর = পশু অধিকার।' },
+
+{ m:10, d:5, bn:'বিশ্ব শিক্ষক দিবস', en:'World Teachers\u2019 Day', type:'un', imp:3,
+  alt:['আন্তর্জাতিক শিক্ষক দিবস'], fact:'১৯৬৬ সালের ৫ অক্টোবর ইউনেস্কো/ILO শিক্ষকদের মর্যাদা সংক্রান্ত সুপারিশ গৃহীত।',
+  story:'৫ অক্টোবর = বিশ্ব শিক্ষক; ১৯ জানুয়ারি = বাংলাদেশের জাতীয় শিক্ষক দিবস।' },
+
+{ m:10, d:9, bn:'বিশ্ব ডাক দিবস', en:'World Post Day', type:'un', imp:2,
+  alt:['আন্তর্জাতিক ডাক দিবস','বিশ্ব ডাক দিবস ও সপ্তাহ'], fact:'১৮৭৪ সালের ৯ অক্টোবর বিশ্ব ডাক ইউনিয়ন (UPU) প্রতিষ্ঠা।',
+  story:'৯ অক্টোবর = চিঠি-ডাক; “৯ = খামের কোণ”।' },
+
+{ m:10, d:10, bn:'বিশ্ব মানসিক স্বাস্থ্য দিবস', en:'World Mental Health Day', type:'intl', imp:3,
+  alt:['বিশ্ব মানসিক সাস্থ্য দিবস'], fact:'WHO ১৯৯২ থেকে পালন করে।',
+  story:'১০.১০ = “দুই দুই = মানসিক ভারসাম্য”।' },
+
+{ m:10, d:11, bn:'আন্তর্জাতিক কন্যা শিশু দিবস', en:'International Day of the Girl Child', type:'un', imp:3,
+  alt:['আন্তর্জাতিক কন্যাশিশু দিবস','বিশ্ব কন্যা দিবস'], fact:'জাতিসংঘ ২০১১ ঘোষিত; ২০১২ থেকে ১১ অক্টোবর।',
+  story:'১১ = কন্যা; “১১ = দুই কন্যা পাশাপাশি”।' },
+
+{ m:10, d:13, bn:'আন্তর্জাতিক দুর্যোগ প্রশমন দিবস', en:'International Day for Disaster Reduction', type:'un', imp:3,
+  alt:['আন্তর্জাতিক দুর্যোগ হ্রাস/প্রশমন দিবস','বিশ্ব দুর্যোগ প্রশমন দিবস'], fact:'জাতিসংঘ সাধারণ পরিষদ ১৯৮৯ ঘোষিত।',
+  story:'১৩ = দুর্যোগ; আর ৩১ মার্চ = বাংলাদেশের জাতীয় দুর্যোগ প্রস্তুতি।' },
+
+{ m:10, d:15, bn:'বিশ্ব সাদাছড়ি নিরাপত্তা দিবস', en:'World White Cane Safety Day', type:'intl', imp:1,
+  alt:['সাদা ছড়ির দিবস'], fact:'USA ১৯৬৪ — দৃষ্টিপ্রতিবন্ধীদের নিরাপত্তা; ২য় অর্ধে পালিত।',
+  story:'১৫ = সাদাছড়ি।' },
+
+{ m:10, d:16, bn:'বিশ্ব খাদ্য দিবস', en:'World Food Day', type:'un', imp:3,
+  alt:['বিশ্ব খাদ্য দিবস','ওয়ার্ল্ড ফুড ডে'], fact:'১৯৪৫ সালের ১৬ অক্টোবর FAO প্রতিষ্ঠিত হয় — তাই ১৬ অক্টোবর বিশ্ব খাদ্য দিবস (১৯৮১ সাল থেকে পালিত)।',
+  story:'১৬ অক্টোবর = FAO = খাদ্য; “১৬ = পেট ভরানোর দিন”।' },
+
+{ m:10, d:17, bn:'আন্তর্জাতিক দারিদ্র্য বিমোচন দিবস', en:'International Day for the Eradication of Poverty', type:'un', imp:3,
+  alt:['আন্তর্জাতিক দারিদ্র্য দূরীকরণ দিবস','বিশ্ব দারিদ্র্য দিবস'], fact:'১৯৮৭ সালের ১৭ অক্টোবর প্যারিসে দারিদ্র্যবিরোধী সমাবেশের স্মরণে জাতিসংঘ ১৯৯২ ঘোষণা।',
+  story:'১৭ অক্টোবর = দারিদ্র্য; “এক দিন পরেই পেট ভরে খাই” (খাদ্য ১৬ → দরিদ্র ১৭)।' },
+
+{ m:10, d:18, bn:'শেখ রাসেল দিবস', en:'Sheikh Russel Day', type:'national', imp:2,
+  alt:['শেখ রাসেল দিবস (১৮ অক্টোবর)'], fact:'শেখ রাসেলের জন্মদিন ১৮ অক্টোবর ১৯৬৪ — ১৯৭৫ সালের ১৫ আগস্ট মাত্র ১১ বছর বয়সে শহীদ হন।',
+  story:'১৮ অক্টোবর = রাসেলের জন্ম; ১৫ আগস্ট = তাঁর শাহাদাত → “ছোট্ট রাসেল”।' },
+
+{ m:10, d:22, bn:'জাতীয় নিরাপদ সড়ক দিবস', en:'National Road Safety Day', type:'national', imp:3,
+  alt:['জাতীয় সড়ক নিরাপত্তা দিবস'], fact:'বাংলাদেশে ২২ অক্টোবর জাতীয় নিরাপদ সড়ক দিবস পালিত।',
+  story:'২২ অক্টোবর = সড়ক নিরাপত্তা; আর ২২ মার্চ = পানি → “২২ = দুই দুই, সাবধানে চালাও”।' },
+
+{ m:10, d:24, bn:'বিশ্ব উন্নয়ন তথ্য দিবস', en:'World Development Information Day / UN Day', type:'un', imp:3,
+  alt:['বিশ্ব তথ্য দিবস','জাতিসংঘ দিবস অংশ'],
+  fact:'১৯৪৫ সালের ২৪ অক্টোবর জাতিসংঘ সনদ কার্যকর হয় → ২৪ অক্টোবর “জাতিসংঘ দিবস”; একই দিন বিশ্ব উন্নয়ন তথ্য দিবস।',
+  story:'২৪ অক্টোবর = জাতিসংঘ দিবস = UN-এর জন্মদিন (১৯৪৫)।' },
+
+{ m:10, d:31, bn:'বিশ্ব সঞ্চয় দিবস', en:'World Savings Day', type:'intl', imp:1,
+  alt:['বিশ্ব সঞ্চয়/সঞ্চয়ী দিবস'], fact:'১৯২৪ সালে ইতালির মিলানে প্রথম আন্তর্জাতিক সঞ্চয় কংগ্রেস।',
+  story:'৩১ অক্টোবর = শেষ দিনে সঞ্চয়।' },
+
+/* ==================== নভেম্বর ==================== */
+{ m:11, d:1, bn:'বিশ্ব ভেগান দিবস / জাতীয় যুব দিবস', en:'World Vegan Day / National Youth Day (BD)', type:'intl', imp:2,
+  alt:['বৈশ্বিক নিরামিষ দিবস'], fact:'১৯৯৪ সালে ভেগান সোসাইটি (যুক্তরাজ্য) ঘোষিত।',
+  story:'১ নভেম্বর = যুব ও ভেগান; আর ১২ আগস্ট = আন্তর্জাতিক যুব দিবস।' },
+
+{ m:11, d:3, bn:'ঐতিহাসিক জেল হত্যা দিবস', en:'Jail Killing Day', type:'national', imp:3,
+  alt:['জেল হত্যা দিবস (১৯৭৫)'],
+  fact:'১৯৭৫ সালের ৩ নভেম্বর ঢাকা কেন্দ্রীয় কারাগারে জাতীয় চার নেতা — সৈয়দ নজরুল ইসলাম, তাজউদ্দীন আহমেদ, ক্যাপ্টেন মনসুর আলী, এ.এইচ.এম. কামারুজ্জামান — নিহত হন।',
+  story:'“চার নেতা + ৩ নভেম্বর” → “চার-তিন” মনে রাখো: ৪ জন নেতা, ৩ তারিখ।' },
+
+{ m:11, d:4, bn:'জাতীয় সংবিধান দিবস', en:'National Constitution Day', type:'national', imp:3,
+  alt:['জাতীয় সংবিধান দিবস','সংবিধান দিবস'], fact:'১৯৭২ সালের ৪ নভেম্বর গণপরিষদে বাংলাদেশের সংবিধান গৃহীত; ১৬ ডিসেম্বর কার্যকর।',
+  story:'৪ নভেম্বর গৃহীত, ১৬ ডিসেম্বর কার্যকর → “গৃহীত আগে, কার্যকর পরে”।' },
+
+{ m:11, d:5, bn:'জাতীয় গণতন্ত্র দিবস / বিশ্ব সুনামি সচেতনতা দিবস', en:'World Tsunami Awareness Day', type:'un', imp:1,
+  alt:['বিশ্ব সুনামি সচেতনতা দিবস'], fact:'UN ২০১৫ ঘোষিত (জাপানের প্রস্তাব)।',
+  story:'৫ নভেম্বর = সুনামি।' },
+
+{ m:11, d:7, bn:'জাতীয় ক্যান্সার সচেতনতা দিবস', en:'National Cancer Awareness Day (BD)', type:'national', imp:2,
+  alt:['জাতীয় ক্যান্সার দিবস'], fact:'ক্যান্সার সচেতনতায় বাংলাদেশে ৭ নভেম্বর পালিত।',
+  story:'৭ নভেম্বর = জাতীয়; ৪ ফেব্রুয়ারি = বিশ্ব।' },
+
+{ m:11, d:9, bn:'বিশ্ব নাগরিক সুরক্ষা দিবস (বিপ্লব ও সংহতি দিবস)', en:'National Revolution and Solidarity Day', type:'national', imp:2,
+  alt:['জাতীয় বিপ্লব ও সংহতি দিবস (৭ নভেম্বর)'], fact:'১৯৭৫ সালের ৭ নভেম্বর সিপাহি-জনতার অভ্যুত্থানের স্মরণে জাতীয় বিপ্লব ও সংহতি দিবস পালিত।',
+  story:'৭ নভেম্বর = সিপাহি-জনতার অভ্যুত্থান = বিপ্লব ও সংহতি দিবস।' },
+
+{ m:11, d:14, bn:'বিশ্ব ডায়াবেটিস দিবস / জাতীয় শিশু দিবস (বাংলাদেশ)', en:'World Diabetes Day', type:'un', imp:3,
+  alt:['বিশ্ব মধুমেহ দিবস','জাতীয় শিশু দিবস (১৪ নভেম্বর)'], fact:'স্যার ফ্রেডরিক বেন্টিংয়ের জন্মদিন (১৮৯১) — ইনসুলিন আবিষ্কারক; বাংলাদেশে ১৪ নভেম্বরও শিশু দিবস হিসেবে পালিত।',
+  story:'১৪ নভেম্বর = ইনসুলিন = ডায়াবেটিস; আর ১৭ মার্চ = বঙ্গবন্ধুর জন্ম = শিশু দিবস।' },
+
+{ m:11, d:17, bn:'আন্তর্জাতিক ছাত্র দিবস', en:'International Students\u2019 Day', type:'intl', imp:2,
+  alt:['বিশ্ব ছাত্র দিবস','আন্তর্জাতিক শিক্ষার্থী দিবস'], fact:'১৯৩৯ সালের ১৭ নভেম্বর নাৎসি বাহিনী প্রাগে চেক ছাত্রদের হত্যা করে; ১৯৪১ সাল থেকে দিবসটি পালিত।',
+  story:'১৭ নভেম্বর = প্রাগের ছাত্র আন্দোলন; ১৭ মার্চ = বঙ্গবন্ধুর জন্ম → “১৭ তারিখে দুটি জিনিস”।' },
+
+{ m:11, d:19, bn:'বিশ্ব টয়লেট দিবস / আন্তর্জাতিক পুরুষ দিবস', en:'World Toilet Day / International Men\u2019s Day', type:'un', imp:2,
+  alt:['বিশ্ব শৌচাগার দিবস','বিশ্ব পুরুষ দিবস'], fact:'জাতিসংঘ ২০১৩ সালে বিশ্ব টয়লেট দিবস ঘোষণা করে; একই দিন আন্তর্জাতিক পুরুষ দিবসও পালিত।',
+  story:'১৯ = টয়লেট ও পুরুষ → “১৯ = স্যানিটেশন”।' },
+
+{ m:11, d:20, bn:'বিশ্ব শিশু দিবস', en:'World Children\u2019s Day', type:'un', imp:3,
+  alt:['বিশ্ব শিশু দিবস','বিশ্ব শিশু অধিকার দিবস','বিশ্ব এনজিও দিবস (২৭ ফেব্রুয়ারি) নয়'],
+  fact:'১৯৫৯ সালের ২০ নভেম্বর জাতিসংঘ শিশু অধিকার সনদ (Declaration of the Rights of the Child) গৃহীত; ১৯৮৯-তে শিশু অধিকার সনদ।',
+  story:'২০ নভেম্বর = বিশ্ব শিশু (UN); ১৭ মার্চ = জাতীয় শিশু দিবস (বাংলাদেশ)।' },
+
+{ m:11, d:21, bn:'বিশ্ব টেলিভিশন দিবস / সশস্ত্র বাহিনী দিবস (বাংলাদেশ)', en:'World Television Day / Armed Forces Day', type:'un', imp:3,
+  alt:['বিশ্ব দূরদর্শন দিবস','জাতীয় সশস্ত্র বাহিনী দিবস'], fact:'জাতিসংঘ ১৯৯৬ সালে ২১ নভেম্বর বিশ্ব টেলিভিশন দিবস ঘোষণা; বাংলাদেশে ২১ নভেম্বর সশস্ত্র বাহিনী দিবস (মুক্তিযুদ্ধে ত্রিমুখী বাহিনীর সম্মিলিত আক্রমণের স্মরণ)।',
+  story:'২১ নভেম্বর = টিভি ও সেনাবাহিনী → “২১ = দুই একসাথে”।' },
+
+{ m:11, d:25, bn:'আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস', en:'International Day for the Elimination of Violence against Women', type:'un', imp:3,
+  alt:['বিশ্ব নারী নির্যাতন প্রতিরোধ দিবস','নারীর প্রতি সহিংসতা বিলোপ দিবস'], fact:'১৯৬০ সালের ২৫ নভেম্বর ডোমিনিকান প্রজাতন্ত্রে মিরাবাল বোনদের (৩ বোন) হত্যার স্মরণে জাতিসংঘ ১৯৯৯ ঘোষণা।',
+  story:'২৫ নভেম্বর = মিরাবাল বোনেরা (৩ জন); “২৫ = নারী নির্যাতন বন্ধ”।' },
+
+{ m:11, d:26, bn:'জাতীয় আইন দিবস', en:'National Law Day', type:'national', imp:1,
+  alt:['বিশ্ব সংবিধান দিবস (২৬ নভেম্বর, ভারত)'], fact:'বাংলাদেশে ২৬ নভেম্বর জাতীয় আইন দিবস পালিত।',
+  story:'২৬ নভেম্বর = আইন দিবস; ভারতে একই দিন সংবিধান দিবস (সংবিধান গৃহীত ১৯৪৯)।' },
+
+{ m:11, d:29, bn:'ফিলিস্তিনি জনগণের সাথে আন্তর্জাতিক সংহতি দিবস', en:'International Day of Solidarity with the Palestinian People', type:'un', imp:2,
+  alt:['ফিলিস্তিন সংহতি দিবস'], fact:'১৯৪৭ সালের ২৯ নভেম্বর ফিলিস্তিন বিভাজন প্রস্তাব (১৮১) গৃহীত — জাতিসংঘ ১৯৭৭ ঘোষণা।',
+  story:'২৯ নভেম্বর = ফিলিস্তিন সংহতি।' },
+
+/* ==================== ডিসেম্বর ==================== */
+{ m:12, d:1, bn:'বিশ্ব এইডস দিবস', en:'World AIDS Day', type:'un', imp:3,
+  alt:['বিশ্ব এইডস সচেতনতা দিবস','মুক্তিযোদ্ধা দিবস (১ ডিসেম্বর)'], fact:'WHO ১৯৮৮ সালে ১ ডিসেম্বর ঘোষণা; বাংলাদেশে ১ ডিসেম্বর “মুক্তিযোদ্ধা দিবস”ও পালিত।',
+  story:'১ ডিসেম্বর = এইডস + মুক্তিযোদ্ধা; “লাল রিবন”।' },
+
+{ m:12, d:2, bn:'বিশ্ব দাসপ্রথা বিলোপ দিবস', en:'International Day for the Abolition of Slavery', type:'un', imp:2,
+  alt:['বিশ্ব দাসত্ব প্রথা বিলোপ দিবস'], fact:'১৯৪৯ সালের ২ ডিসেম্বর দাসপ্রথা বিলোপ কনভেনশন গৃহীত।',
+  story:'২ ডিসেম্বর = দাসপ্রথা বিলোপ।' },
+
+{ m:12, d:3, bn:'আন্তর্জাতিক প্রতিবন্ধী দিবস', en:'International Day of Persons with Disabilities', type:'un', imp:3,
+  alt:['বিশ্ব প্রতিবন্ধী দিবস','আন্তর্জাতিক প্রতিবন্ধী ব্যক্তিদের দিবস'], fact:'জাতিসংঘ ১৯৯২ ঘোষিত; বাংলাদেশে “জাতীয় প্রতিবন্ধী দিবস”ও ৩ ডিসেম্বর।',
+  story:'৩ ডিসেম্বর = প্রতিবন্ধী; “৩-১২ = ৩ ডিসে”।' },
+
+{ m:12, d:4, bn:'জাতীয় নৌবাহিনী দিবস', en:'National Navy Day', type:'national', imp:1,
+  alt:['বাংলাদেশ নৌবাহিনী দিবস'], fact:'মুক্তিযুদ্ধকালীন ১৯৭১ সালে অপারেশন জ্যাকপট (৪ ডিসেম্বর) স্মরণে।',
+  story:'৪ ডিসেম্বর = অপারেশন জ্যাকপট = নৌবাহিনী।' },
+
+{ m:12, d:5, bn:'আন্তর্জাতিক স্বেচ্ছাসেবক দিবস', en:'International Volunteer Day', type:'un', imp:2,
+  alt:['আন্তর্জাতিক স্বেচ্ছাসেবী দিবস','বিশ্ব স্বেচ্ছাসেবক দিবস'], fact:'জাতিসংঘ ১৯৮৫ ঘোষিত।',
+  story:'৫ ডিসেম্বর = স্বেচ্ছাসেবক।' },
+
+{ m:12, d:6, bn:'মৈত্রী দিবস', en:'Maitri Dibosh (Bangladesh–India Friendship Day)', type:'national', imp:2,
+  alt:['বাংলাদেশ-ভারত মৈত্রী দিবস'], fact:'ভারত ১৯৭১ সালের ৬ ডিসেম্বর বাংলাদেশকে স্বীকৃতি দেয় — সেই স্মরণে ৬ ডিসেম্বর মৈত্রী দিবস পালিত।',
+  story:'৬ ডিসেম্বর = মৈত্রী (ভারতের স্বীকৃতি)।' },
+
+{ m:12, d:7, bn:'সশস্ত্র বাহিনী পতাকা দিবস / আন্তর্জাতিক বেসামরিক বিমান চলাচল দিবস', en:'Armed Forces Flag Day / International Civil Aviation Day', type:'intl', imp:2,
+  alt:['আন্তর্জাতিক বেসামরিক বিমান দিবস'], fact:'১৯৪৪ সালের ৭ ডিসেম্বর শিকাগো কনভেনশনে ICAO গঠিত।',
+  story:'৭ ডিসেম্বর = বিমান চলাচল (ICAO)।' },
+
+{ m:12, d:9, bn:'আন্তর্জাতিক দুর্নীতি প্রতিরোধ দিবস', en:'International Anti-Corruption Day', type:'un', imp:3,
+  alt:['বিশ্ব দুর্নীতি বিরোধী দিবস'], fact:'দুর্নীতিবিরোধী জাতিসংঘ সনদ ২০০৩ সালে গৃহীত হয় এবং ২০০৫ সালের ৯ ডিসেম্বর কার্যকর হয় — তাই ৯ ডিসেম্বর দিবসটি পালিত।',
+  story:'৯ ডিসেম্বর = দুর্নীতি; “দু-নীতি” মনে রাখো।' },
+
+{ m:12, d:10, bn:'মানবাধিকার দিবস', en:'Human Rights Day', type:'un', imp:3,
+  alt:['বিশ্ব মানবাধিকার দিবস'], fact:'১৯৪৮ সালের ১০ ডিসেম্বর জাতিসংঘ সাধারণ পরিষদে মানবাধিকার সনদ গৃহীত।',
+  story:'১০ ডিসেম্বর = ১৯৪৮ সালের মানবাধিকার সনদ; “১০ = দশটি অধিকার”।' },
+
+{ m:12, d:11, bn:'আন্তর্জাতিক পর্বত দিবস', en:'International Mountain Day', type:'un', imp:1,
+  alt:['আন্তর্জাতিক পাহাড় দিবস'], fact:'জাতিসংঘ ২০০৩ ঘোষিত।',
+  story:'১১ ডিসেম্বর = পাহাড়।' },
+
+{ m:12, d:14, bn:'শহীদ বুদ্ধিজীবী দিবস', en:'Martyred Intellectuals Day', type:'national', imp:3,
+  alt:['শহীদ বুদ্ধিজীবী দিবস (১৪ ডিসেম্বর)'], fact:'১৯৭১ সালের ১৪ ডিসেম্বর বিজয়ের মাত্র দু’দিন আগে পাকিস্তানি বাহিনী ও তাদের দোসররা দেশের শ্রেষ্ঠ বুদ্ধিজীবীদের হত্যা করে (রায়েরবাজার/মিরপুর)।',
+  story:'১৪ ডিসেম্বর = বুদ্ধিজীবী; “১৪ → ১৬-এর আগে” (বিজয়ের আগেই বুদ্ধিজীবী শহীদ)।' },
+
+{ m:12, d:16, bn:'বিজয় দিবস', en:'Victory Day', type:'national', imp:3,
+  alt:['বিজয় দিবস (১৬ ডিসেম্বর)'], fact:'১৯৭১ সালের ১৬ ডিসেম্বর পাকিস্তানি বাহিনী আত্মসমর্পণ করে; ঢাকার রেসকোর্স ময়দানে (সোহরাওয়ার্দী উদ্যান) লে. জেনারেল নিয়াজি মিত্রবাহিনীর কাছে আত্মসমর্পণ করেন।',
+  story:'১৬ ডিসেম্বর = “১৬ = জয়ের দিন” (১৪ বুদ্ধিজীবী → ১৬ বিজয়)।' },
+
+{ m:12, d:18, bn:'আন্তর্জাতিক অভিবাসী দিবস', en:'International Migrants Day', type:'un', imp:3,
+  alt:['আন্তর্জাতিক অভিবাসন দিবস','আন্তর্জাতিক অভিবাসী দিবস'], fact:'১৯৯০ সালের ১৮ ডিসেম্বর অভিবাসী শ্রমিকদের অধিকার সনদ গৃহীত — জাতিসংঘ ২০০০ ঘোষণা।',
+  story:'১৮ ডিসেম্বর = অভিবাসী; “১৮ = প্রবাসী ভাই”।' },
+
+{ m:12, d:19, bn:'বাংলা ব্লগ দিবস', en:'Bangla Blog Day', type:'national', imp:1,
+  alt:[], fact:'বাংলাদেশে ব্লগিংয়ের সূচনাকে স্মরণ।',
+  story:'১৯ ডিসেম্বর = ব্লগ।' },
+
+{ m:12, d:20, bn:'আন্তর্জাতিক মানবিক সংহতি দিবস', en:'International Human Solidarity Day', type:'un', imp:2,
+  alt:['বিশ্ব মানব সংহতি দিবস'], fact:'জাতিসংঘ ২০০৫ ঘোষিত।',
+  story:'২০ ডিসেম্বর = মানবিক সংহতি; ৭ নভেম্বর = বাংলাদেশের বিপ্লব ও সংহতি দিবস।' },
+
+{ m:12, d:21, bn:'বিশ্ব পাহাড়/মেডিটেশন দিবস', en:'World Meditation Day', type:'un', imp:1,
+  alt:['বিশ্ব মেডিটেশন দিবস'], fact:'জাতিসংঘ ২০২৪ সালে প্রথম “বিশ্ব মেডিটেশন দিবস” ঘোষণা করে।',
+  story:'২১ ডিসেম্বর = মেডিটেশন (নতুন দিবস)।' },
+
+{ m:12, d:22, bn:'জাতীয় গণিত দিবস', en:'National Mathematics Day', type:'national', imp:2,
+  alt:['জাতীয় গণিত দিবস'], fact:'ভারতের গণিতবিদ শ্রীনিবাস রামানুজনের জন্মদিন (১৮৮৭) উপলক্ষে দিবসটি পালিত।',
+  story:'২২ ডিসেম্বর = রামানুজন = গণিত।' },
+
+{ m:12, d:25, bn:'বড়দিন (ক্রিসমাস)', en:'Christmas Day', type:'national', imp:2,
+  alt:['ক্রিসমাস','যিশুখ্রিষ্টের জন্মদিন'], fact:'যিশু খ্রিষ্টের জন্মদিন; বাংলাদেশে সরকারি ছুটি।',
+  story:'২৫ ডিসেম্বর = ক্রিসমাস।' },
+
+{ m:12, d:31, bn:'বিশ্ব শান্তি ও সংহতি রাত / বর্ষবরণ', en:'New Year\u2019s Eve', type:'intl', imp:1,
+  alt:['বর্ষবরণ'], fact:'নতুন বছরকে বরণের সন্ধ্যা।',
+  story:'৩১ ডিসেম্বর = বছর শেষ।' }
+];
+
+/* ----------------------------------------------------------------
+   মনে রাখার ছড়া / স্টোরি-প্যাক (মাস-ভিত্তিক)
+   ---------------------------------------------------------------- */
+const STORIES = [
+  {
+    month: 1, title: 'জানুয়ারি — “ফিরে আসা ও ফুঁসে ওঠা”', emoji: '🌅',
+    rhyme: 'দশে ফিরলেন বঙ্গবন্ধু, বিশে শহীদ আসাদ,\nচব্বিশে গণঅভ্যুত্থান — জানুয়ারি করে বাদ।',
+    detail: 'জানুয়ারির গল্প: বছরের শুরুতেই দুটো “প্রত্যাবর্তন” — একদিকে বঙ্গবন্ধু দেশে ফিরলেন (১০), অন্যদিকে ছাত্ররা রাস্তায় ফিরে এলো (আসাদ শহীদ ২০ → গণঅভ্যুত্থান ২৪)। মনে রাখো: “১০-২০-২৪ — একটার পর একটা বাড়তে থাকে।”'
+  },
+  {
+    month: 2, title: 'ফেব্রুয়ারি — “ভাষার মাস”', emoji: '🕯️',
+    rhyme: 'একুশে শহীদের রক্তে বাংলা পেল অধিকার,\nফেব্রুয়ারি মাস তাই আমাদের প্রাণের আর।',
+    detail: 'পুরো মাসটা “একুশ” ঘিরে আবর্তিত। ২১ তারিখকে ঘিরে রাখো — তার আগে ১৪ ফাল্গুন/ভালোবাসা, পরে ২২ চিন্তা দিবস। মাঝখানটা = ভাষা।'
+  },
+  {
+    month: 3, title: 'মার্চ — “মুক্তি ও রক্তের মাস”', emoji: '🔥',
+    rhyme: 'পঁচিশে কালরাত্রি, ছাব্বিশে স্বাধীনতা,\nসাতাশে ঘোষণা গেল, এ এক অসম্ভবতা।\nতার আগে পঁচিশে পতাকা, সতেরোয় শিশুর হাসি,\nমার্চ মাসে মুক্তির গল্প — এ আমাদের দাসী।',
+    detail: 'মার্চের শেষ সপ্তাহটাই সবচেয়ে বেশি আসে: ২৫ (গণহত্যা) → ২৬ (স্বাধীনতা) → ২৭ (কালুরঘাট ঘোষণা)। শুরুতে ৭ (৭ মার্চের ভাষণ!) — এটা ভুলো না: ৭ মার্চ ভাষণ, ১৭ মার্চ জন্মদিন।'
+  },
+  {
+    month: 4, title: 'এপ্রিল — “নববর্ষ ও নতুন সরকার”', emoji: '🌱',
+    rhyme: 'চৌদ্দে বৈশাখ, সতেরোয় সরকার,\nএপ্রিলের ছন্দ খুব কারণ।',
+    detail: 'এপ্রিলের দুটি বড় সংখ্যা — ১৪ এপ্রিল (পহেলা বৈশাখ) এবং ১৭ এপ্রিল মুজিবনগর। আর ৭ এপ্রিল বিশ্ব স্বাস্থ্য দিবস। এই মাসে একগুচ্ছ আন্তর্জাতিক “–দিন” (২২ ধরিত্রী, ২৩ বই, ২৫ ম্যালেরিয়া)।'
+  },
+  {
+    month: 5, title: 'মে — “মে দিবস ও মে-মাসের নর্ম”', emoji: '👷',
+    rhyme: 'প্রথম মে শ্রমিকের দিন, তিন মে পত্রিকার স্বাধীনতা,\nএকত্রিশে তামাক ছাড়ো — এই মে মাসের প্রথম কথা।',
+    detail: 'মে মাসের উচ্চ-ফ্রিকোয়েন্সি: ১ (মে দিবস), ৩ (সংবাদপত্র), ১৭ (টেলিযোগাযোগ/ITU), ৩১ (তামাক)। মনে রাখো — পুরো মাস জুড়ে “শ্রম, স্বাধীনতা, সেবা, স্বাস্থ্য”।'
+  },
+  {
+    month: 6, title: 'জুন — “ছয় দফা ও পরিবেশের মাস”', emoji: '🌍',
+    rhyme: 'পাঁচে পরিবেশ, সাতে ছয় দফা,\nছয়-দফার ছয় = ছয় নম্বর মাস, এ যেন আলফা।',
+    detail: 'জুনের দুটি ক্লু: “৬” (ছয় দফা, ৬ নম্বর মাস) এবং “পরিবেশ” (৫ জুন)। ২৬ জুন মাদকবিরোধী, ২০ জুন শরণার্থী — শেষের দিকে আন্তর্জাতিক দিবসের ভিড়।'
+  },
+  {
+    month: 7, title: 'জুলাই — “জনসংখ্যা ও গণঅভ্যুত্থান”', emoji: '👥',
+    rhyme: 'এগারো জুলাই জনসংখ্যা, পঁচিশে জুলাই স্বৈরাচার পতন,\nজুলাই মানে সংখ্যা, আবার জুলাই মানে নতুন দ্বার।',
+    detail: '১১ জুলাই = বিশ্ব জনসংখ্যা দিবস (১১.৭.১৯৮৭-তে জনসংখ্যা ৫০০ কোটি)। ২৮ জুলাই = বিশ্ব হেপাটাইটিস দিবস। ২০২৪-এর জুলাই গণঅভ্যুত্থানও এখন পরীক্ষায় আসছে — “জুলাই = পরিবর্তনের মাস”।'
+  },
+  {
+    month: 8, title: 'আগস্ট — “শোক ও বোমার মাস”', emoji: '🖤',
+    rhyme: 'পনেরো আগস্ট শোক, ছয়ে হিরোশিমা,\nআগস্ট মাসে ইতিহাসের গভীরতম সীমা।',
+    detail: '১৫ আগস্ট = জাতীয় শোক দিবস — বছরের সবচেয়ে বেশি আসা তারিখগুলোর একটি। ৬ ও ৯ আগস্ট = হিরোশিমা-নাগাসাকি। ১২ আগস্ট = যুব দিবস।'
+  },
+  {
+    month: 9, title: 'সেপ্টেম্বর — “শান্তি ও শিক্ষার মাস”', emoji: '🕊️',
+    rhyme: 'আটে সাক্ষরতা, ষোলোয় ওজোন, একুশে শান্তি,\nসেপ্টেম্বরের এই তিনটিই পরীক্ষার প্রাণতি।',
+    detail: '৯ মাসের সেরা ত্রয়ী: ৮ (সাক্ষরতা), ১৬ (ওজোন), ২১ (শান্তি)। ২৭ সেপ্টেম্বর = পর্যটন দিবস।'
+  },
+  {
+    month: 10, title: 'অক্টোবর — “খাদ্য—দারিদ্র্য—দুর্যোগ”', emoji: '🍚',
+    rhyme: 'ষোলোতে খাদ্য, সতেরোয় দরিদ্র, তেরোয় দুর্যোগ,\nঅক্টোবর মানে তিনটি “দ”-এর জোগ।',
+    detail: 'অক্টোবরের “৩ দ”: খাদ্য (১৬), দারিদ্র্য (১৭), দুর্যোগ (১৩)। এর সাথে ৫ (বিশ্ব শিক্ষক দিবস), ১১ (কন্যা শিশু), ২৪ (জাতিসংঘ দিবস) — খুব কমন।'
+  },
+  {
+    month: 11, title: 'নভেম্বর — “নেতা, সংবিধান, নারী”', emoji: '📜',
+    rhyme: 'তিনে জেল হত্যা, চার-এ সংবিধান,\nপনেরোতে সোনার বাংলা? না — চোদ্দোতে ইনসুলিনের দান।\nপঁচিশে নারী নির্যাতন বন্ধের শপথ।',
+    detail: 'নভেম্বরের কর্ড: ৩ (জেল হত্যা — ৪ নেতা), ৪ (সংবিধান গৃহীত), ১৪ (ডায়াবেটিস), ২০ (বিশ্ব শিশু), ২১ (টিভি+সশস্ত্র বাহিনী), ২৫ (নারী নির্যাতন) — শেষের সপ্তাহটা মুখস্থ করার সবচেয়ে লাভজনক।'
+  },
+  {
+    month: 12, title: 'ডিসেম্বর — “বিজয় ও অধিকারের মাস”', emoji: '🏆',
+    rhyme: 'এক’শে এইডস, নয়’শে দুর্নীতি, দশে মানবাধিকার,\nচোদ্দোয় বুদ্ধিজীবী, ষোলোয় বিজয় — এ জয়ের পার।',
+    detail: 'ডিসেম্বরের শেষভাগ: ১৪ (বুদ্ধিজীবী) → ১৬ (বিজয়) → ১৮ (অভিবাসী)। ১ ডিসেম্বর (এইডস), ৯ (দুর্নীতি), ১০ (মানবাধিকার) — এই ছয়টি তারিখ প্রায় প্রতি বছরই কোনো না কোনো পরীক্ষায় থাকে।'
+  }
+];
+
+/* ----------------------------------------------------------------
+   সংখ্যা-ছন্দ / Nemonic cluster টিপস (বিশেষ করে ভুল-প্রবণ জোড়া)
+   ---------------------------------------------------------------- */
+const TRAPS = [
+  { q: 'জাতীয় শিশু দিবস vs বিশ্ব শিশু দিবস', a: 'জাতীয় = ১৭ মার্চ (বঙ্গবন্ধুর জন্মদিন)। বিশ্ব = ২০ নভেম্বর (জাতিসংঘ শিশু অধিকার সনদ)।', memo: '“জাতীয় জন্মদিনে, বিশ্ব সনদে।”' },
+  { q: 'বিশ্ব শিক্ষক দিবস vs জাতীয় শিক্ষক দিবস', a: 'বিশ্ব = ৫ অক্টোবর (১৯৬৬ ইউনেস্কো সুপারিশ)। জাতীয় = ১৯ জানুয়ারি।', memo: '“৫ অক্টো বিশ্ব, ১৯ জানু জাতীয়।”' },
+  { q: 'বিশ্ব ক্যান্সার দিবস vs জাতীয় ক্যান্সার সচেতনতা দিবস', a: 'বিশ্ব = ৪ ফেব্রুয়ারি (WHO)। জাতীয় = ৭ নভেম্বর।', memo: '“ফেব্রুয়ারিতে ফুসফুস, নভেম্বরে জাতি।”' },
+  { q: 'পানি দিবস vs ধরিত্রী দিবস vs জীববৈচিত্র্য দিবস', a: 'পানি = ২২ মার্চ, ধরিত্রী = ২২ এপ্রিল, জীববৈচিত্র্য = ২২ মে।', memo: '“২২-এর ত্রয়ী: মার্চ পানি → এপ্রিল মাটি → মে প্রাণ।”' },
+  { q: 'স্বাধীনতা দিবস vs বিজয় দিবস', a: 'স্বাধীনতা = ২৬ মার্চ ১৯৭১। বিজয় = ১৬ ডিসেম্বর ১৯৭১।', memo: '“২৬-এ শুরু, ১৬-তে শেষ।”' },
+  { q: 'গণহত্যা দিবস vs জেল হত্যা দিবস', a: 'গণহত্যা = ২৫ মার্চ ১৯৭১ (কালরাত্রি)। জেল হত্যা = ৩ নভেম্বর ১৯৭৫ (চার নেতা)।', memo: '“১৯৭১ = মার্চ, ১৯৭৫ = নভেম্বর।”' },
+  { q: 'শহীদ বুদ্ধিজীবী দিবস vs শহীদ আসাদ দিবস', a: 'বুদ্ধিজীবী = ১৪ ডিসেম্বর ১৯৭১। আসাদ = ২০ জানুয়ারি ১৯৬৯।', memo: '“ডিসেম্বরে জাতি, জানুয়ারিতে ছাত্র।”' },
+  { q: 'মুজিবনগর দিবস vs স্বদেশ প্রত্যাবর্তন দিবস', a: 'মুজিবনগর = ১৭ এপ্রিল ১৯৭১ (প্রবাসী সরকার)। প্রত্যাবর্তন = ১০ জানুয়ারি ১৯৭২।', memo: '“সরকার আগে (১৭ এপ্রিল), ফেরা পরে (১০ জানু)।”' },
+  { q: 'আন্তর্জাতিক নারী দিবস vs আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস', a: 'নারী দিবস = ৮ মার্চ। নির্যাতন প্রতিরোধ = ২৫ নভেম্বর।', memo: '“৮ মার্চ উদ্যাপন, ২৫ নভে প্রতিরোধ।”' },
+  { q: 'বিশ্ব স্বাস্থ্য দিবস vs বিশ্ব মানসিক স্বাস্থ্য দিবস', a: 'স্বাস্থ্য = ৭ এপ্রিল (WHO প্রতিষ্ঠা)। মানসিক স্বাস্থ্য = ১০ অক্টোবর।', memo: '“৭ এপ্রিল শরীর, ১০ অক্টো মন।”' },
+  { q: 'জাতীয় দুর্যোগ দিবস vs আন্তর্জাতিক দুর্যোগ দিবস', a: 'জাতীয় দুর্যোগ প্রস্তুতি = ৩১ মার্চ। আন্তর্জাতিক দুর্যোগ প্রশমন = ১৩ অক্টোবর।', memo: '“মার্চে প্রস্তুতি, অক্টোবরে প্রশমন।”' },
+  { q: 'আন্তর্জাতিক যুব দিবস vs জাতীয় যুব দিবস', a: 'আন্তর্জাতিক = ১২ আগস্ট। জাতীয় (বাংলাদেশ) = ১ নভেম্বর।', memo: '“আগস্টে বিশ্ব, নভেম্বরে দেশ।”' },
+  { q: 'আন্তর্জাতিক শ্রমিক দিবস vs বিশ্ব শিশুশ্রম প্রতিরোধ দিবস', a: 'শ্রমিক = ১ মে। শিশুশ্রম = ১২ জুন।', memo: '“মে-র শুরু শ্রমিক, জুনের মাঝে শিশু।”' },
+  { q: 'মহান শহীদ দিবস vs জাতীয় শোক দিবস', a: 'শহীদ দিবস = ২১ ফেব্রুয়ারি ১৯৫২ (ভাষা)। শোক দিবস = ১৫ আগস্ট ১৯৭৫ (বঙ্গবন্ধু)।', memo: '“ফেব্রুয়ারিতে ভাষা, আগস্টে বঙ্গবন্ধু।”' },
+  { q: 'বিশ্ব পরিবেশ দিবস vs বিশ্ব জলাভূমি দিবস', a: 'পরিবেশ = ৫ জুন। জলাভূমি = ২ ফেব্রুয়ারি (রামসার)।', memo: '“২ ফেব্রু রামসার, ৫ জুন পরিবেশ।”' },
+  { q: 'আন্তর্জাতিক দুর্নীতি প্রতিরোধ দিবস vs মানবাধিকার দিবস', a: 'দুর্নীতি = ৯ ডিসেম্বর। মানবাধিকার = ১০ ডিসেম্বর।', memo: '“৯ = দুর্নীতি, ১০ = অধিকার (পাশাপাশি দিন)।”' },
+  { q: 'শহীদ বুদ্ধিজীবী দিবসের তারিখ', a: '১৪ ডিসেম্বর ১৯৭১ — বিজয়ের মাত্র দুই দিন আগে।', memo: '“১৬-এর দুই দিন আগে ১৪।”' },
+  { q: 'গণহত্যা দিবস কবে ঘোষিত হয়?', a: '২৫ মার্চকে “গণহত্যা দিবস” ঘোষণা করা হয় ১১ মার্চ ২০১৭ (জাতীয় সংসদে সর্বসম্মতিক্রমে)।', memo: '“ঘটনা ২৫ মার্চ, ঘোষণা ১১ মার্চ ২০১৭।”' }
+];
+
+/* ----------------------------------------------------------------
+   সংখ্যা-বন্ধন: একই সংখ্যায় একাধিক দিবস (পরীক্ষায় confuse করার ফাঁদ)
+   ---------------------------------------------------------------- */
+const NUMBER_CLUSTERS = [
+  { n: 1, items: ['১ জানু — বিশ্ব পরিবার দিবস', '১ ফেব্রু — উপকূলরক্ষী', '১ মার্চ — পতাকা দিবস', '১ মে — মে দিবস', '১ জুন — দুগ্ধ দিবস', '১ অক্টো — প্রবীণ দিবস', '১ নভে — যুব/ভেগান', '১ ডিসে — এইডস'], memo: '“১ তারিখ = শুরু-শুরু”: মে=শ্রমিক, ডিসে=এইডস, অক্টো=প্রবীণ — এই তিনটে মুখস্থ।' },
+  { n: 5, items: ['৫ জুন — পরিবেশ', '৫ সেপ্টে — দাতব্য (মাদার তেরেসা)', '৫ অক্টো — বিশ্ব শিক্ষক', '৫ ডিসে — স্বেচ্ছাসেবক', '৫ এপ্রিল — জাতীয় সমুদ্র দিবস'], memo: '“৫ = পাঁচ আঙুল”: পরিবেশ (গাছ), শিক্ষক (কলম), স্বেচ্ছাসেবক (হাত) — সবই সেবার দিন।' },
+  { n: 21, items: ['২১ ফেব্রু — মাতৃভাষা', '২১ মার্চ — বন ও কবিতা', '২১ মে — সাংস্কৃতিক বৈচিত্র্য', '২১ জুন — যোগ ও সঙ্গীত', '২১ সেপ্টে — শান্তি', '২১ নভে — টিভি ও সশস্ত্র বাহিনী'], memo: '“২১ = সংখ্যার সোনার ছেলে”: ফেব্রুয়ারিতে ভাষা, সেপ্টেম্বরে শান্তি — এই দুটো সবচেয়ে বেশি আসে।' },
+  { n: 22, items: ['২২ মার্চ — পানি', '২২ এপ্রিল — ধরিত্রী', '২২ মে — জীববৈচিত্র্য', '২২ অক্টো — নিরাপদ সড়ক'], memo: '“২২-এর চেইন: পানি → মাটি → প্রাণ → পথ”।' },
+  { n: 26, items: ['২৬ মার্চ — স্বাধীনতা', '২৬ এপ্রিল — মেধাস্বত্ব', '২৬ জুন — মাদকবিরোধী', '২৬ নভে — আইন দিবস'], memo: '“২৬ = ২ + ৬ = ৮?”: না — শুধু মনে রাখো ২৬ মার্চ = স্বাধীনতা (সবচেয়ে গুরুত্বপূর্ণ)।' },
+  { n: 17, items: ['১৭ মার্চ — জাতীয় শিশু দিবস (বঙ্গবন্ধুর জন্ম)', '১৭ এপ্রিল — মুজিবনগর', '১৭ মে — টেলিযোগাযোগ', '১৭ অক্টো — দারিদ্র্য', '১৭ নভে — ছাত্র দিবস'], memo: '“১৭ = বাংলাদেশের সংখ্যা”: ১৭ মার্চ ও ১৭ এপ্রিল — দুটোই জাতীয় ইতিহাস।' }
+];
+
+/* ----------------------------------------------------------------
+   Previous-exam style questions (MCQ) — for practice
+   ---------------------------------------------------------------- */
+const QUIZ = [
+  { q: 'আন্তর্জাতিক মাতৃভাষা দিবস কোন তারিখে পালিত হয়?', o: ['২১ ফেব্রুয়ারি', '২১ মার্চ', '১৭ নভেম্বর', '২১ নভেম্বর'], a: 0, e: '২১ ফেব্রুয়ারি; ইউনেস্কো ১৭ নভেম্বর ১৯৯৯ স্বীকৃতি দেয়, ২০০০ থেকে বিশ্বজুড়ে পালিত।' },
+  { q: 'জাতীয় শিশু দিবস কবে?', o: ['২০ নভেম্বর', '১৭ মার্চ', '১৪ নভেম্বর', '১ জুন'], a: 1, e: '১৭ মার্চ — বঙ্গবন্ধুর জন্মদিন। ২০ নভেম্বর = বিশ্ব শিশু দিবস।' },
+  { q: 'মুজিবনগর সরকার গঠিত হয় কবে?', o: ['১০ এপ্রিল ১৯৭১', '১৭ এপ্রিল ১৯৭১', '২৬ মার্চ ১৯৭১', '১০ জানুয়ারি ১৯৭২'], a: 1, e: '১৭ এপ্রিল ১৯৭১, মেহেরপুরের বৈদ্যনাথতলা (ভবেরপাড়া)।' },
+  { q: 'বাংলাদেশের সংবিধান গৃহীত হয় কোন তারিখে?', o: ['৪ নভেম্বর ১৯৭২', '১৬ ডিসেম্বর ১৯৭২', '২৬ মার্চ ১৯৭২', '১৭ এপ্রিল ১৯৭২'], a: 0, e: '৪ নভেম্বর ১৯৭২ গৃহীত, ১৬ ডিসেম্বর ১৯৭২ কার্যকর।' },
+  { q: 'বিশ্ব পরিবেশ দিবস কবে পালিত হয়?', o: ['২ ফেব্রুয়ারি', '৫ জুন', '২২ এপ্রিল', '১৬ সেপ্টেম্বর'], a: 1, e: '৫ জুন; ১৯৭২ স্টকহোম সম্মেলনের সিদ্ধান্তে ১৯৭৩ থেকে।' },
+  { q: 'জেল হত্যা দিবস কবে?', o: ['৩ নভেম্বর ১৯৭৫', '১৫ আগস্ট ১৯৭৫', '২৫ মার্চ ১৯৭১', '১১ মার্চ ছয় দফা'], a: 0, e: '৩ নভেম্বর ১৯৭৫ — জাতীয় চার নেতা নিহত।' },
+  { q: 'বিশ্ব পানি দিবস কোন দিন?', o: ['২২ মার্চ', '২২ এপ্রিল', '২২ মে', '২২ অক্টোবর'], a: 0, e: '২২ মার্চ; ২২ এপ্রিল = ধরিত্রী, ২২ মে = জীববৈচিত্র্য, ২২ অক্টোবর = নিরাপদ সড়ক।' },
+  { q: 'বিশ্ব স্বাস্থ্য দিবস কেন ৭ এপ্রিল?', o: ['WHO প্রতিষ্ঠার দিন', 'নেলসন ম্যান্ডেলার জন্মদিন', 'ভ্যাকসিন আবিষ্কারের দিন', 'কেনেডি স্বাক্ষরের দিন'], a: 0, e: '১৯৪৮ সালের ৭ এপ্রিল WHO প্রতিষ্ঠিত হয়।' },
+  { q: 'বিশ্ব ওজোন দিবস কোন তারিখে?', o: ['১৬ সেপ্টেম্বর', '৫ জুন', '২১ সেপ্টেম্বর', '২৪ অক্টোবর'], a: 0, e: '১৬ সেপ্টেম্বর — ১৯৮৭ মন্ট্রিল প্রোটোকল স্বাক্ষরের স্মরণে।' },
+  { q: 'আন্তর্জাতিক শান্তি দিবস কবে?', o: ['২১ সেপ্টেম্বর', '২৯ মে', '১ জানুয়ারি', '২৪ অক্টোবর'], a: 0, e: '২১ সেপ্টেম্বর (২০০১ থেকে); ২৯ মে = শান্তিরক্ষী দিবস।' },
+  { q: 'বিজয় দিবস কবে?', o: ['১৬ ডিসেম্বর', '১৪ ডিসেম্বর', '২৬ মার্চ', '১৮ ডিসেম্বর'], a: 0, e: '১৬ ডিসেম্বর ১৯৭১ — পাকিস্তানি বাহিনীর আত্মসমর্পণ; ১৪ ডিসেম্বর = বুদ্ধিজীবী, ১৮ ডিসেম্বর = অভিবাসী।' },
+  { q: 'কোন দিবস “কালরাত্রি” নামে পরিচিত?', o: ['২৫ মার্চ ১৯৭১', '১৫ আগস্ট ১৯৭৫', '৩ নভেম্বর ১৯৭৫', '২৬ মার্চ ১৯৭১'], a: 0, e: '২৫ মার্চ ১৯৭১ — অপারেশন সার্চলাইট; এখন “গণহত্যা দিবস”।' },
+  { q: 'জাতীয় নিরাপদ সড়ক দিবস কবে?', o: ['২২ অক্টোবর', '১৫ জানুয়ারি', '১১ অক্টোবর', '২২ মার্চ'], a: 0, e: 'বাংলাদেশে ২২ অক্টোবর।' },
+  { q: 'বিশ্ব খাদ্য দিবস কোন দিন?', o: ['১৬ অক্টোবর', '১৭ অক্টোবর', '১৬ সেপ্টেম্বর', '১১ অক্টোবর'], a: 0, e: '১৬ অক্টোবর — FAO প্রতিষ্ঠা ১৯৪৫; ১৭ অক্টোবর = দারিদ্র্য দিবস।' },
+  { q: 'শহীদ বুদ্ধিজীবী দিবস কবে?', o: ['১৪ ডিসেম্বর', '১৬ ডিসেম্বর', '১০ ডিসেম্বর', '২১ ফেব্রুয়ারি'], a: 0, e: '১৪ ডিসেম্বর ১৯৭১ — বিজয়ের দুই দিন আগে।' },
+  { q: 'আন্তর্জাতিক নারী দিবস কবে?', o: ['৮ মার্চ', '২৫ নভেম্বর', '১১ অক্টোবর', '২১ ফেব্রুয়ারি'], a: 0, e: '৮ মার্চ; ২৫ নভেম্বর = নারী নির্যাতন প্রতিরোধ দিবস।' },
+  { q: 'বিশ্ব দুর্নীতি প্রতিরোধ দিবস কবে?', o: ['৯ ডিসেম্বর', '১০ ডিসেম্বর', '১১ ডিসেম্বর', '৫ ডিসেম্বর'], a: 0, e: '৯ ডিসেম্বর — ২০০৩-এর সনদ ৯ ডিসেম্বর ২০০৫ কার্যকর।' },
+  { q: 'জাতীয় গণহত্যা দিবস ঘোষিত হয় কবে?', o: ['১১ মার্চ ২০১৭', '২৫ মার্চ ২০১৬', '২৬ মার্চ ২০১৭', '১১ মার্চ ২০১৬'], a: 0, e: '১১ মার্চ ২০১৭, জাতীয় সংসদে সর্বসম্মতিক্রমে।' },
+  { q: 'বিশ্ব জনসংখ্যা দিবস কবে?', o: ['১১ জুলাই', '১১ আগস্ট', '২৮ জুলাই', '১১ ডিসেম্বর'], a: 0, e: '১১ জুলাই — ১৯৮৭ সালের ১১ জুলাই জনসংখ্যা ৫০০ কোটিতে পৌঁছায়।' },
+  { q: 'বিশ্ব টিভি ও সশস্ত্র বাহিনী দিবস কোন দিন?', o: ['২১ নভেম্বর', '২১ সেপ্টেম্বর', '২১ ফেব্রুয়ারি', '২১ ডিসেম্বর'], a: 0, e: '২১ নভেম্বর — জাতিসংঘ টেলিভিশন দিবস ১৯৯৬; বাংলাদেশে সশস্ত্র বাহিনী দিবস।' }
+];
+
+const SOURCES = [
+  { name: 'মন্ত্রিপরিষদ বিভাগ — জাতীয় ও আন্তর্জাতিক দিবস পালনের তালিকা', url: 'https://www.ittefaq.com.bd/760228/' },
+  { name: 'bidyaghor.org — বাংলাদেশের জাতীয় দিবসসমূহের পূর্ণাঙ্গ তালিকা', url: 'https://bidyaghor.org/bangladesh-national-days-list/' },
+  { name: 'swapno.in — আন্তর্জাতিক দিবস সমূহ তালিকা (PDF)', url: 'https://www.swapno.in/2018/09/international-days-list-month-wise-bangla-pdf-download.html' },
+  { name: 'learninghomebd.com — বাংলাদেশের সকল দিবস সমূহ (BCS GK)', url: 'https://www.learninghomebd.com/2019/04/all-memorable-days-of-bangladesh.html' },
+  { name: 'BD High Commission — List of Important Events', url: 'https://bandarseribegawan.mofa.gov.bd/pages/static-pages/695266ab35ce18e1c05aaae6' },
+  { name: 'edarabia.com — Bangladesh Public & National Holidays 2026', url: 'https://www.edarabia.com/bangladesh/public-holidays/' }
+];
+</script>
+<script>
+/* ============================================================
+   দিবস মাস্টার — app logic (vanilla JS, offline)
+   ============================================================ */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem('dibosh_' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('dibosh_' + k, JSON.stringify(v)); } catch (e) {} }
+};
+
+let state = {
+  screen: 'today',
+  month: new Date().getMonth() + 1,
+  query: '',
+  learned: LS.get('learned', []),
+  bookmarks: LS.get('bookmarks', []),
+  quizStats: LS.get('quizStats', { right: 0, wrong: 0, best: 0 }),
+  theme: LS.get('theme', 'light'),
+  installDismissed: LS.get('installDismissed', false),
+  starOnly: false,
+  listSort: 'date',
+  evSort: 'count',
+  evFam: 'all'
+};
+
+const BN_DIGITS = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+const bn = n => String(n).replace(/\d/g, d => BN_DIGITS[+d]);
+
+const TYPE_LABEL = { national: 'জাতীয়', intl: 'আন্তর্জাতিক', un: 'জাতিসংঘ' };
+const TYPE_CLASS = { national: 'nat', intl: 'int', un: 'un' };
+
+/* ---------- helpers ---------- */
+function dayDate(d) {
+  const y = new Date().getFullYear();
+  if (typeof d.d === 'number') return new Date(y, d.m - 1, d.d);
+  return new Date(y, d.m - 1, 15);
+}
+function fmtDate(d) {
+  const m = MONTHS.find(x => x.id === d.m);
+  return `${typeof d.d === 'number' ? bn(d.d) : (d.dstr || bn(d.d))} ${m.bn}`;
+}
+function daysUntil(d) {
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  let t = dayDate(d); t.setHours(0, 0, 0, 0);
+  if (t < now) t = new Date(t.getFullYear() + 1, t.getMonth(), t.getDate());
+  return Math.round((t - now) / 86400000);
+}
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(t._tm); t._tm = setTimeout(() => t.classList.remove('show'), 1900);
+}
+
+/* ---------- theme ---------- */
+function applyTheme() {
+  document.documentElement.dataset.theme = state.theme;
+  $('#themeBtn').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+  $('#themeBtn').setAttribute('aria-label', state.theme === 'dark' ? 'লাইট মোড' : 'ডার্ক মোড');
+}
+
+
+/* দিবস-কার্ডে পরীক্ষার প্রমাণের ছোট অংশ */
+function evMatch(d) {
+  if (typeof EXAM_EVIDENCE === 'undefined') return null;
+  const first = d.bn.split(' ')[0];
+  return EXAM_EVIDENCE.find(e => {
+    const parts = e.date.split(/[\s/()]+/).filter(Boolean);
+    return e.name === d.bn || (parts[0] && parts[0] === first) ||
+      e.name.includes(d.bn.split(' ').slice(0, 2).join(' ')) ||
+      d.bn.includes(e.name.split(' ')[0]);
+  });
+}
+function evSnippet(d) {
+  const e = evMatch(d);
+  if (!e || !e.exams.length) return '';
+  const top = e.exams.slice(0, 3).map(x => `${x.e}${x.y ? ' (' + bn(x.y) + ')' : ''}`).join(', ');
+  return `<div class="block evsnip"><b>পরীক্ষায় এসেছে · ${bn(e.exams.length)}টি প্রশ্নপত্রে</b>
+    ${top}${e.exams.length > 3 ? ' …' : ''}
+    <button class="evmore" data-go="exam">সব দেখুন →</button></div>`;
+}
+
+
+/* ---------- দিবস ↔ পরীক্ষা-প্রমাণ সংযোগ ---------- */
+function evForDay(d) {
+  if (typeof EXAM_EVIDENCE === 'undefined') return null;
+  const name = d.bn.split(/[/(—]/)[0].trim();
+  const key = name.split(' ').filter(w => w.length > 2).slice(0, 3).join(' ');
+  let found = EXAM_EVIDENCE.find(e =>
+    e.name === d.bn ||
+    e.name.startsWith(name.split(' ').slice(0, 2).join(' ')) ||
+    name.startsWith(e.name.split(' ').slice(0, 2).join(' ')) ||
+    (key && (e.name.includes(key) || d.bn.includes(e.name.split(' ')[0] + ' ' + (e.name.split(' ')[1] || ''))))
+  );
+  return found || null;
+}
+function evStars(n) {
+  if (n >= 50) return { s: '★★★★★', t: 'সবচেয়ে বেশি আসে', c: '#f42a41' };
+  if (n >= 20) return { s: '★★★★', t: 'খুব বেশি আসে', c: '#f42a41' };
+  if (n >= 10) return { s: '★★★', t: 'নিয়মিত আসে', c: '#f2b705' };
+  if (n >= 4)  return { s: '★★', t: 'মাঝে মাঝে আসে', c: '#0d8f6b' };
+  if (n >= 1)  return { s: '★', t: 'কম আসে', c: '#5a6b65' };
+  return { s: '—', t: 'প্রমাণ নেই', c: '#8fa8a0' };
+}
+/* পুরো অ্যাপের দিবসগুলোকে পরীক্ষার সংখ্যা অনুযায়ী র্যাঙ্ক */
+function evidenceRanking() {
+  if (typeof EXAM_EVIDENCE === 'undefined') return {};
+  const m = {};
+  DAYS.forEach(d => { const e = evForDay(d); if (e) m[d.m + '-' + d.d] = e.n; });
+  return m;
+}
+
+/* ---------- day card render ---------- */
+function dayCardHTML(d, i) {
+  const isLearned = state.learned.includes(d.m + '-' + d.d);
+  const ev = evForDay(d);
+  const st = evStars(ev ? ev.n : 0);
+  const alts = (d.alt || []).map(a => `<span class="altname">${a}</span>`).join('');
+
+  let evBlock = '';
+  if (ev && ev.exams.length) {
+    const top = ev.exams.slice(0, 4).map(x =>
+      `<div class="evrow"><span class="evyr">${x.y ? bn(x.y) : '—'}</span><span class="evname">${x.e}</span></div>`).join('');
+    evBlock = `
+      <div class="block evblock">
+        <b>📊 কোন পরীক্ষায় এসেছে — ${bn(ev.n)}টি প্রশ্নপত্রে</b>
+        <div class="evstars" style="color:${st.c}">${st.s} <span style="color:var(--ink2);font-weight:700">${st.t}</span>
+          ${ev.years && ev.years.length ? `<span class="evrange">${bn(ev.years[0])}–${bn(ev.years[1])}</span>` : ''}</div>
+        ${top}
+        ${ev.exams.length > 4 ? `<button class="evmore" data-go="exam">আরও ${bn(ev.exams.length - 4)}টি পরীক্ষা দেখুন →</button>` : ''}
+      </div>`;
+  } else {
+    evBlock = `<div class="block evblock"><b>📊 পরীক্ষায় আসার প্রমাণ</b>
+      <span style="font-size:12.5px">এই দিবসের আলাদা প্রশ্নব্যাংক-প্রমাণ এখনো সংগ্রহ করা হয়নি। তবু দিবসটি পড়ে রাখুন — এটি তালিকায় আছে।</span></div>`;
+  }
+
+  return `
+  <article class="day imp${d.imp}" data-type="${d.type}" data-idx="${i}">
+    <div class="hd" role="button" tabindex="0">
+      <div class="dnum">${bn(d.d)}<small>${MONTHS.find(x=>x.id===d.m).en.slice(0,3).toUpperCase()}</small></div>
+      <div class="dbody">
+        <div class="dname">${d.bn}</div>
+        <div class="dmeta">
+          <span class="tag ${TYPE_CLASS[d.type]}">${TYPE_LABEL[d.type]}</span>
+          ${ev && ev.n ? `<span class="tag star" style="background:${st.c}1a;color:${st.c}">${st.s} ${bn(ev.n)} পরীক্ষা</span>` : ''}
+          ${isLearned ? '<span class="tag nat">✓ মুখস্থ</span>' : ''}
+        </div>
+      </div>
+      <span class="chev">▾</span>
+    </div>
+    <div class="more">
+      ${alts ? `<div class="block"><b>যে নামে পরীক্ষায় আসে</b>${alts}</div>` : ''}
+      <div class="block"><b>এক লাইনে</b>${d.fact}</div>
+      <div class="storybox">🧠 <b style="display:inline;font-size:inherit;text-transform:none;opacity:1;color:var(--ink)">মনে রাখার কৌশল:</b> ${d.story}</div>
+      ${evBlock}
+      <button class="learnbtn ${isLearned ? 'on' : ''}" data-learn="${d.m}-${d.d}">${isLearned ? '✓ মুখস্থ হয়েছে' : 'মুখস্থ হিসেবে চিহ্নিত করুন'}</button>
+    </div>
+  </article>`;
+}
+
+function bindDayCards(root) {
+  $$('.day .hd', root).forEach(hd => {
+    hd.addEventListener('click', () => hd.parentElement.classList.toggle('open'));
+    hd.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hd.parentElement.classList.toggle('open'); } });
+  });
+  $$('.learnbtn', root).forEach(b => b.addEventListener('click', ev => {
+    ev.stopPropagation();
+    const id = b.dataset.learn;
+    const i = state.learned.indexOf(id);
+    if (i > -1) { state.learned.splice(i, 1); b.classList.remove('on'); b.textContent = 'মুখস্থ হিসেবে চিহ্নিত করুন'; }
+    else { state.learned.push(id); b.classList.add('on'); b.textContent = '✓ মুখস্থ হয়েছে'; toast('দারুণ! প্রগ্রেস সেভ হলো'); }
+    LS.set('learned', state.learned);
+    renderStats();
+  }));
+}
+
+/* -------------------------------------------------
+   SCREEN: আজ (Today / countdown)
+   ------------------------------------------------- */
+function renderToday() {
+  const now = new Date(); const todayM = now.getMonth() + 1, todayD = now.getDate();
+  const year = now.getFullYear();
+
+  // today's days
+  const todays = DAYS.filter(d => d.m === todayM && (d.d === todayD || (d.dstr && d.d === todayD)));
+  // upcoming
+  const sorted = [...DAYS].sort((a, b) => daysUntil(a) - daysUntil(b));
+  const next = sorted.filter(d => daysUntil(d) > 0).slice(0, 5);
+  const heroDay = sorted[0];
+
+  const mName = MONTHS[todayM - 1].bn;
+  const dateStr = `${bn(todayD)} ${mName} ${bn(year)}`;
+
+  $('#todayDate').textContent = dateStr;
+
+  let heroHTML = '';
+  if (todays.length) {
+    heroHTML = `
+      <div class="hero">
+        <div class="todaychip" style="background:rgba(255,255,255,.18);color:#fff">🎉 আজকের দিবস</div>
+        <div class="dname" style="font-size:19px">${todays.map(d => d.bn).join(' · ')}</div>
+        <div class="date">আজ ${dateStr} — এই দিবসগুলো আজই পালিত হচ্ছে</div>
+      </div>`;
+  } else if (heroDay) {
+    const du = daysUntil(heroDay);
+    heroHTML = `
+      <div class="hero">
+        <div class="lab">পরবর্তী গুরুত্বপূর্ণ দিবস</div>
+        <div class="dname">${heroDay.bn}</div>
+        <div class="date">${fmtDate(heroDay)} • ${TYPE_LABEL[heroDay.type]}</div>
+        <div class="cd">
+          <div><b>${bn(du)}</b><span>দিন বাকি</span></div>
+          <div><b>${bn(Math.floor(du / 7))}</b><span>সপ্তাহ</span></div>
+          <div><b>${heroDay.imp === 3 ? '★★★' : heroDay.imp === 2 ? '★★' : '★'}</b><span>গুরুত্ব</span></div>
+        </div>
+      </div>`;
+  }
+  $('#heroBox').innerHTML = heroHTML;
+
+  // upcoming list
+  $('#upcoming').innerHTML = next.map(d => {
+    const du = daysUntil(d);
+    return `
+    <article class="day imp${d.imp}" data-type="${d.type}">
+      <div class="hd">
+        <div class="dnum">${typeof d.d === 'number' ? bn(d.d) : 'বিশেষ'}<small>${MONTHS.find(x => x.id === d.m).en.slice(0, 3).toUpperCase()}</small></div>
+        <div class="dbody">
+          <div class="dname">${d.bn}</div>
+          <div class="dmeta"><span class="tag ${TYPE_CLASS[d.type]}">${TYPE_LABEL[d.type]}</span>
+          <span class="tag ${du <= 7 ? 'star' : 'nat'}">${du === 1 ? 'আগামীকাল' : bn(du) + ' দিন পর'}</span></div>
+        </div>
+        <span class="chev">▾</span>
+      </div>
+      <div class="more">
+        <div class="block"><b>এক লাইনে</b>${d.fact}</div>
+        <div class="storybox">🧠 <b style="display:inline;font-size:inherit;text-transform:none;opacity:1;color:var(--ink)">মনে রাখার কৌশল:</b> ${d.story}</div>
+      </div>
+    </article>`;
+  }).join('');
+
+  // month hook
+  const mm = MONTHS[todayM - 1];
+  $('#monthHook').innerHTML = `
+    <div class="card" style="background:linear-gradient(135deg,rgba(242,183,5,.14),rgba(242,183,5,.04));border-left:4px solid var(--gold)">
+      <div style="font-size:11.5px;font-weight:800;letter-spacing:1.2px;color:var(--gold);text-transform:uppercase">এই মাসের সূত্র</div>
+      <div style="font-weight:700;font-size:14.5px;margin-top:3px">${mm.bn} — ${mm.hook}</div>
+      <div style="font-size:12.8px;color:var(--ink2);margin-top:5px">এই মাসে ${bn(DAYS.filter(d => d.m === todayM).length)}টি দিবস আছে। “গল্প” ট্যাবে ${mm.bn} মাসের ছড়া দেখুন।</div>
+    </div>`;
+
+  renderStats();
+  bindDayCards($('#screen-today'));
+}
+
+function renderStats() {
+  const total = DAYS.length;
+  const done = state.learned.length;
+  const pct = Math.round(done / total * 100);
+  const s = state.quizStats;
+  const acc = (s.right + s.wrong) ? Math.round(s.right / (s.right + s.wrong) * 100) : 0;
+  $$('#statTotal').forEach(e => e.textContent = bn(total));
+  $$('#statDone').forEach(e => e.textContent = bn(done));
+  $$('#statPct').forEach(e => e.textContent = bn(pct) + '%');
+  $$('#statQuiz').forEach(e => e.textContent = bn(acc) + '%');
+  $$('#progressFill').forEach(e => e.style.width = pct + '%');
+}
+
+/* -------------------------------------------------
+   SCREEN: দিবস (full list)
+   ------------------------------------------------- */
+function renderChips() {
+  const html = MONTHS.map(m => `<button class="chip ${state.month === m.id ? 'on' : ''}" data-month="${m.id}">${m.bn}</button>`).join('');
+  $('#monthChips').innerHTML = html;
+  $$('#monthChips .chip').forEach(c => c.addEventListener('click', () => {
+    state.month = +c.dataset.month; state.query = ''; $('#searchInput').value = '';
+    renderChips(); renderList();
+  }));
+  const sf = $('#starFilter');
+  if (sf) {
+    sf.classList.toggle('on', state.starOnly);
+    sf.onclick = () => { state.starOnly = !state.starOnly; sf.classList.toggle('on', state.starOnly); renderList(); };
+  }
+  const so = $('#sortByExam');
+  if (so) {
+    so.classList.toggle('on', state.listSort === 'exam');
+    so.textContent = state.listSort === 'exam' ? '📊 পরীক্ষায় বেশি আসা আগে ✓' : '📊 পরীক্ষায় বেশি আসা আগে';
+    so.onclick = () => { state.listSort = state.listSort === 'exam' ? 'date' : 'exam'; renderChips(); renderList(); };
+  }
+}
+
+function renderList() {
+  let list;
+  if (state.query) {
+    const q = state.query.toLowerCase().trim();
+    list = DAYS.filter(d =>
+      d.bn.toLowerCase().includes(q) || (d.en || '').toLowerCase().includes(q) ||
+      (d.alt || []).some(a => a.toLowerCase().includes(q)) ||
+      (d.fact || '').toLowerCase().includes(q)
+    );
+    if (state.starOnly) list = list.filter(d => d.imp === 3);
+    $('#listTitle').textContent = `“${state.query}” — ${bn(list.length)}টি ফলাফল`;
+  } else if (state.starOnly) {
+    list = DAYS.filter(d => d.imp === 3 && d.m === state.month);
+    const m = MONTHS.find(x => x.id === state.month);
+    $('#listTitle').textContent = `${m.bn} — ★ ${bn(list.length)}টি অতি গুরুত্বপূর্ণ`;
+  } else {
+    list = DAYS.filter(d => d.m === state.month);
+    const m = MONTHS.find(x => x.id === state.month);
+    $('#listTitle').textContent = `${m.bn} — ${bn(list.length)}টি দিবস`;
+  }
+  if (state.listSort === 'exam') {
+    const rk = evidenceRanking();
+    list.sort((a, b) => (rk[b.m + '-' + b.d] || 0) - (rk[a.m + '-' + a.d] || 0));
+  } else {
+    list.sort((a, b) => a.d - b.d);
+  }
+  $('#dayList').innerHTML = list.length
+    ? list.map((d, i) => dayCardHTML(d, i)).join('')
+    : `<div class="empty"><span class="big">🔍</span>এই মাসে/এই শব্দে কোনো দিবস পাওয়া যায়নি।<br><span style="font-size:12.5px">অন্য মাস বেছে নিন বা বানান বদলে দেখুন।</span></div>`;
+  bindDayCards($('#dayList'));
+  $('#listCount').textContent = bn(list.length);
+  renderMonthSummary(list);
+}
+
+
+/* -------------------------------------------------
+   SCREEN: পরীক্ষা (exam evidence — কোন দিবস কোন পরীক্ষায়)
+   ------------------------------------------------- */
+function evFamCounts(d) {
+  const c = {};
+  d.exams.forEach(e => c[e.f] = (c[e.f] || 0) + 1);
+  return c;
+}
+function renderExam() {
+  if (typeof EXAM_EVIDENCE === 'undefined') return;
+  $('#evTotal').textContent = bn(EXAM_META.totalAppearances);
+  $('#evDays').textContent  = bn(EXAM_META.daysWithEvidence);
+  $('#evAppear').textContent= bn(EXAM_META.totalAppearances);
+  $('#evQ').textContent     = bn(EXAM_META.totalQuestions);
+  $('#evSourceNote').innerHTML = '📚 ' + EXAM_META.sourceNote;
+
+  // family chips
+  const fams = ['all', 'BCS', 'প্রাইমারি', 'নিবন্ধন', 'ব্যাংক', 'জুডিশিয়াল', 'মন্ত্রণালয়/অধিদপ্তর'];
+  $('#famChips').innerHTML = fams.map(f =>
+    `<button class="chip ${state.evFam === f ? 'on' : ''}" data-fam="${f}">${f === 'all' ? 'সব' : (FAMILY_LABEL[f] || f)}</button>`
+  ).join('');
+  $$('#famChips .chip').forEach(c => c.addEventListener('click', () => {
+    state.evFam = c.dataset.fam; renderExam();
+  }));
+
+  const sb = $('#evSortBtn');
+  sb.textContent = state.evSort === 'count' ? '⇅ সংখ্যা অনুযায়ী সাজানো' : '⇅ তারিখ অনুযায়ী সাজানো';
+  sb.onclick = () => { state.evSort = state.evSort === 'count' ? 'date' : 'count'; renderExam(); };
+
+  let list = EXAM_EVIDENCE.map(d => {
+    if (state.evFam === 'all') return d;
+    return { ...d, exams: d.exams.filter(e => e.f === state.evFam) };
+  }).filter(d => d.exams.length);
+
+  list = list.map(d => ({ ...d, n2: d.exams.length }));
+  list.sort((x, y) => state.evSort === 'count' ? y.n2 - x.n2 : 0);
+
+  if (!list.length) {
+    $('#evList').innerHTML = `<div class="empty"><span class="big">🗂️</span>এই বিভাগে কোনো প্রমাণ নেই।</div>`;
+    return;
+  }
+
+  $('#evList').innerHTML = list.map(d => {
+    const fc = {};
+    d.exams.forEach(e => fc[e.f] = (fc[e.f] || 0) + 1);
+    const famBars = Object.entries(fc).sort((a, b) => b[1] - a[1]).map(([f, c]) =>
+      `<span class="famtag" style="background:${(FAMILY_COLOR[f] || '#5a6b65')}1f;color:${FAMILY_COLOR[f] || '#5a6b65'}">${FAMILY_LABEL[f] || f} · ${bn(c)}</span>`
+    ).join('');
+    const rows = d.exams.map(e => `
+      <div class="evrow">
+        <span class="evyr">${e.y ? bn(e.y) : '—'}</span>
+        <span class="evname">${e.e}</span>
+        <span class="evbadge" style="background:${(FAMILY_COLOR[e.f] || '#5a6b65')}1a;color:${FAMILY_COLOR[e.f] || '#5a6b65'}">${FAMILY_LABEL[e.f] || e.f}</span>
+      </div>`).join('');
+    return `
+    <div class="evday">
+      <div class="evhd">
+        <div class="evem">${d.emoji}</div>
+        <div style="flex:1;min-width:0">
+          <div class="evtitle">${d.name}</div>
+          <div class="evsub">${d.date}${d.years && d.years.length ? ` • ${bn(d.years[0])}–${bn(d.years[1])}` : ''}</div>
+        </div>
+        <div class="evcount">${bn(d.exams.length)}<small>পরীক্ষা</small></div>
+      </div>
+      <div class="evfams">${famBars}</div>
+      <div class="evqs">${d.questions.map(q => `<div class="evq">❓ ${q}</div>`).join('')}</div>
+      <div class="evrows">${rows}</div>
+      <button class="evtoggle">সব ${bn(d.exams.length)}টি পরীক্ষা দেখুন ▾</button>
+    </div>`;
+  }).join('');
+
+  $$('#evList .evtoggle').forEach(b => b.addEventListener('click', () => {
+    const card = b.parentElement;
+    card.classList.toggle('open');
+    const n = card.querySelectorAll('.evrow').length;
+    b.textContent = card.classList.contains('open') ? 'কমিয়ে দেখুন ▴' : `সব ${bn(n)}টি পরীক্ষা দেখুন ▾`;
+  }));
+}
+
+
+/* মাসের সারসংক্ষেপ: এই মাসের কোন দিবস কতগুলো পরীক্ষায় এসেছে — এক নজরে */
+function renderMonthSummary(list) {
+  const box = $('#monthSummary');
+  if (!box) return;
+  const rows = list.map(d => { const e = evForDay(d); return { d, n: e ? e.n : 0, e }; })
+                   .filter(r => r.n > 0).sort((a, b) => b.n - a.n);
+  if (!rows.length) { box.innerHTML = ''; return; }
+  const tot = rows.reduce((s, r) => s + r.n, 0);
+  const m = MONTHS.find(x => x.id === state.month);
+  box.innerHTML = `
+    <div class="card" style="background:linear-gradient(135deg,rgba(0,106,78,.07),rgba(0,106,78,.015));border-left:4px solid var(--green)">
+      <div style="font-size:11px;font-weight:900;letter-spacing:1.2px;color:var(--green);text-transform:uppercase">${m.bn} মাসের এক নজরে</div>
+      <div style="font-size:13.3px;margin-top:5px">এই মাসের <b>${bn(rows.length)}টি</b> দিবস মোট <b>${bn(tot)}টি</b> পরীক্ষার প্রশ্নপত্রে পাওয়া গেছে।</div>
+      <div style="margin-top:8px">${rows.slice(0, 5).map(r => {
+        const st = evStars(r.n);
+        return `<div class="msrow"><span style="color:${st.c};font-weight:800">${st.s}</span>
+          <span style="flex:1">${r.d.bn}</span>
+          <span style="font-weight:800;color:${st.c}">${bn(r.n)}</span></div>`;
+      }).join('')}</div>
+    </div>`;
+}
+/* -------------------------------------------------
+   SCREEN: গল্প (stories)
+   ------------------------------------------------- */
+function renderStories() {
+  $('#storyList').innerHTML = STORIES.map(s => `
+    <div class="story-card" data-story="${s.month}">
+      <div class="top">
+        <div class="em">${s.emoji}</div>
+        <h3>${s.title}</h3>
+        <span class="chev" style="font-size:14px;color:var(--ink2)">▾</span>
+      </div>
+      <div class="rhyme">${s.rhyme}</div>
+      <div class="detail">${s.detail}</div>
+    </div>`).join('');
+  $$('#storyList .story-card').forEach(c => c.addEventListener('click', () => c.classList.toggle('open')));
+}
+
+/* -------------------------------------------------
+   SCREEN: ফাঁদ (traps + number clusters)
+   ------------------------------------------------- */
+function renderTraps() {
+  $('#trapList').innerHTML = TRAPS.map((t, i) => `
+    <div class="trap" data-i="${i}">
+      <div class="q"><span class="ic">⚠</span><span>${t.q}</span></div>
+      <div class="a">
+        ${t.a}
+        <div class="memo">🧠 ${t.memo}</div>
+      </div>
+    </div>`).join('');
+  $$('#trapList .trap .q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+
+  $('#clusterList').innerHTML = NUMBER_CLUSTERS.map(c => `
+    <div class="card">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+        <div style="flex:0 0 auto;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(244,42,65,.12);color:var(--red);font-weight:800;font-size:16px">${bn(c.n)}</div>
+        <div style="font-size:13px;color:var(--ink2);font-weight:700">“${bn(c.n)}” সংখ্যাটি যেসব দিনে ফিরে আসে</div>
+      </div>
+      <div style="font-size:13.3px">${c.items.map(i => `<span class="altname">${i}</span>`).join('')}</div>
+      <div class="memo" style="margin-top:10px">🧠 ${c.memo}</div>
+    </div>`).join('');
+}
+
+/* -------------------------------------------------
+   SCREEN: কুইজ (practice)
+   ------------------------------------------------- */
+let quiz = { order: [], idx: 0, right: 0, answered: false };
+
+function startQuiz() {
+  quiz.order = [...QUIZ.keys()].sort(() => Math.random() - 0.5);
+  quiz.idx = 0; quiz.right = 0; quiz.answered = false;
+  renderQuestion();
+}
+function renderQuestion() {
+  const q = QUIZ[quiz.order[quiz.idx]];
+  $('#qProgress').style.width = (quiz.idx / quiz.order.length * 100) + '%';
+  $('#qCount').textContent = `${bn(quiz.idx + 1)} / ${bn(quiz.order.length)}`;
+  $('#qText').textContent = q.q;
+  $('#qOpts').innerHTML = q.o.map((o, i) => `<button class="opt" data-opt="${i}">${String.fromCharCode(65 + i)}. ${o}</button>`).join('');
+  $('#qExpl').className = 'expl';
+  $('#qExpl').textContent = 'ব্যাখ্যা: ' + q.e;
+  $('#qNext').style.display = 'none';
+  quiz.answered = false;
+  $$('#qOpts .opt').forEach(b => b.addEventListener('click', () => answerQ(+b.dataset.opt)));
+}
+function answerQ(i) {
+  if (quiz.answered) return;
+  quiz.answered = true;
+  const q = QUIZ[quiz.order[quiz.idx]];
+  $$('#qOpts .opt').forEach((b, j) => {
+    b.disabled = true;
+    if (j === q.a) b.classList.add('right');
+    else if (j === i) b.classList.add('wrong');
+  });
+  if (i === q.a) { quiz.right++; state.quizStats.right++; toast('সঠিক! 🎯'); }
+  else { state.quizStats.wrong++; }
+  LS.set('quizStats', state.quizStats);
+  $('#qExpl').classList.add('show');
+  $('#qNext').style.display = 'block';
+  $('#qNext').textContent = quiz.idx === quiz.order.length - 1 ? 'ফলাফল দেখুন →' : 'পরের প্রশ্ন →';
+  renderStats();
+}
+function nextQ() {
+  if (quiz.idx === quiz.order.length - 1) { showResult(); return; }
+  quiz.idx++; renderQuestion();
+}
+function showResult() {
+  const pct = Math.round(quiz.right / quiz.order.length * 100);
+  const msg = pct >= 90 ? 'অসাধারণ! আপনি প্রস্তুত 🏆' : pct >= 70 ? 'ভালো! আরেকটু রিভিশন 🎯' : pct >= 50 ? 'ঠিক আছে — “গল্প” ট্যাব দেখুন 📚' : 'চিন্তা নেই — ছড়াগুলো পড়ে আবার দিন 🌱';
+  $('#qBox').innerHTML = `
+    <div style="text-align:center;padding:10px 0">
+      <div style="font-size:46px">${pct >= 70 ? '🎉' : '📘'}</div>
+      <h3 style="margin:6px 0 2px">${bn(quiz.right)} / ${bn(quiz.order.length)} সঠিক</h3>
+      <div style="font-size:32px;font-weight:800;color:var(--green);margin:6px 0">${bn(pct)}%</div>
+      <p style="color:var(--ink2);font-size:13.5px;margin:4px 0 0">${msg}</p>
+      <button class="btn" id="qRestart">আবার শুরু করুন</button>
+      <button class="btn ghost" data-go="stories">ছড়াগুলো পড়ি</button>
+    </div>`;
+  $('#qRestart').addEventListener('click', () => { $('#screen-quiz').innerHTML = quizHTML(); initQuizScreen(); });
+  $$('#qBox [data-go]').forEach(b => b.addEventListener('click', () => go(b.dataset.go)));
+}
+
+function quizHTML() {
+  return `
+    <div class="stats">
+      <div class="stat"><b id="statQuiz">০%</b><span>সঠিক হার</span></div>
+      <div class="stat"><b>${bn(QUIZ.length)}</b><span>প্রশ্ন</span></div>
+      <div class="stat"><b>${bn(DAYS.filter(d => d.imp === 3).length)}</b><span>★ দিবস</span></div>
+    </div>
+    <h2 class="sec"><span class="bar"></span>অনুশীলন কুইজ</h2>
+    <div class="qbox" id="qBox">
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--ink2);font-weight:700;margin-bottom:7px">
+        <span>প্রশ্ন</span><span id="qCount">১ / ২০</span>
+      </div>
+      <div class="progress"><i id="qProgress"></i></div>
+      <div class="qtext" id="qText"></div>
+      <div id="qOpts"></div>
+      <div class="expl" id="qExpl"></div>
+      <button class="btn" id="qNext" style="display:none">পরের প্রশ্ন →</button>
+    </div>
+    <div class="note">💡 এই প্রশ্নগুলো বিসিএস/প্রাইমারি/শিক্ষক নিয়োগে আসা সাধারণ জ্ঞানের ধাঁচে তৈরি — তারিখ মুখস্থের পরেই এগুলো দেখুন।</div>`;
+}
+function initQuizScreen() { startQuiz(); $('#qNext').addEventListener('click', nextQ); }
+
+/* -------------------------------------------------
+   navigation
+   ------------------------------------------------- */
+const RENDER = {
+  today: renderToday,
+  list: () => { renderChips(); renderList(); },
+  stories: renderStories,
+  exam: renderExam,
+  traps: renderTraps,
+  quiz: () => { /* handled in go() */ }
+};
+function go(screen) {
+  state.screen = screen;
+  $$('.screen').forEach(s => s.classList.remove('active'));
+  $$('nav button').forEach(b => b.classList.toggle('on', b.dataset.go === screen));
+  if (screen === 'quiz') {
+    const el = $('#screen-quiz');
+    if (!el.dataset.built) { el.innerHTML = quizHTML(); el.dataset.built = '1'; initQuizScreen(); }
+    el.classList.add('active');
+  } else {
+    const el = $('#screen-' + screen);
+    el.classList.add('active');
+    RENDER[screen] && RENDER[screen]();
+  }
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* ---------- install prompt (Chrome/Edge/Android) ---------- */
+let deferredPrompt = null;
+let swReady = false;
+
+const isStandalone = () =>
+  window.matchMedia('(display-mode: standalone)').matches ||
+  window.navigator.standalone === true ||
+  document.referrer.startsWith('android-app://');
+
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+
+function setInstallUI(canInstall) {
+  const top = $('#installTopBtn');
+  if (top) {
+    top.style.display = isStandalone() ? 'none' : 'grid';
+    top.classList.toggle('ready', !!canInstall);
+  }
+  const big = $('#installBigBtn');
+  const box = $('#installStateBox');
+  if (big) {
+    if (isStandalone()) {
+      big.textContent = '✓ ইনস্টল করা আছে';
+      big.disabled = true;
+      big.style.opacity = '.65';
+      if (box) box.innerHTML = '<div style="font-size:13.4px;color:var(--ink2)">🎉 আপনি এখন <b>ইনস্টল করা অ্যাপ</b> থেকে দেখছেন — সম্পূর্ণ অফলাইনে কাজ করবে।</div>';
+    } else if (canInstall) {
+      big.textContent = '⬇ এখনই ইনস্টল করুন';
+      big.disabled = false; big.style.opacity = '1';
+      $('#instSub') && ($('#instSub').textContent = 'এক ট্যাপে ইনস্টল হবে — হোম স্ক্রিনে আইকন তৈরি হবে।');
+    } else {
+      big.textContent = '⬇ ইনস্টল করার নিয়ম দেখুন';
+      big.disabled = false; big.style.opacity = '1';
+    }
+  }
+}
+
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  deferredPrompt = e;
+  setInstallUI(true);
+  if (!state.installDismissed && !isStandalone() && !isFileProtocol()) {
+    setTimeout(() => showInstallCard(14000), 3200);
+  }
+});
+
+window.addEventListener('appinstalled', () => {
+  deferredPrompt = null;
+  setInstallUI(false);
+  hideInstallCard();
+  toast('✓ ইনস্টল সম্পন্ন! হোম স্ক্রিনে আইকন দেখুন');
+  LS.set('installed', true);
+});
+
+const isFileProtocol = () => location.protocol === 'file:';
+
+function showManualHelp() {
+  const help = $('#instHelp');
+  if (!help) return;
+  let msg = '';
+
+  if (isFileProtocol()) {
+    msg = `⚠️ <b>আপনি ফাইল থেকে খুলেছেন (file://)</b> — Chrome এখানে ইনস্টল বাটন দেয় না (service worker শুধু HTTPS/localhost-এ চলে)।<br><br>
+    <b>উপায় ১ — ⭐ সবচেয়ে সহজ (এখনই কাজ করবে):</b><br>
+    Chrome-এর উপরে ডান দিকের <b>⋮ মেনু</b> → <b>“Cast, save and share”</b> → <b>“Create shortcut…”</b> → নাম দিন → <b>“Open as window”</b> টিক দিন → Create।<br>
+    → ডেস্কটপে আলাদা আইকন তৈরি হবে, উইন্ডোতে খুলবে, ইন্টারনেট ছাড়াই চলবে।<br><br>
+    <b>উপায় ২ — আসল PWA ইনস্টল:</b> ফোল্ডারের <b>start-app.bat</b> (Windows) / <b>start-app.command</b> (Mac) ডাবল-ক্লিক করুন → ব্রাউজার localhost:8000-এ খুলবে → সেখানে <b>⊕ ইনস্টল</b> বাটন আসবে।<br><br>
+    <b>উপায় ৩ — Android-এ:</b> “⬇ সিঙ্গেল-ফাইল HTML” ডাউনলোড করে Chrome-এ খুলুন, তারপর ⋮ → <b>Add to Home screen</b>।`;
+  } else if (isIOS()) {
+    msg = '📱 iPhone/iPad: নিচের <b>Share (⬆️)</b> বাটন → <b>“Add to Home Screen”</b> → Add চাপুন।';
+  } else if (/android/i.test(navigator.userAgent)) {
+    msg = '📱 Android Chrome: ⋮ মেনু → <b>“Install app”</b> বা <b>“Add to home screen”</b>।<br>ইনস্টল হলে হোম স্ক্রিনে বাংলাদেশ-পতাকা আইকন আসবে, ইন্টারনেট ছাড়াই চলবে।';
+  } else {
+    msg = '💻 ডেস্কটপ Chrome: ঠিকানা বারের ডানে <b>⊕</b> আইকন → Install।<br>অথবা ⋮ → Cast, save and share → <b>Install page as app</b>।';
+  }
+  help.innerHTML = msg;
+  help.style.display = 'block';
+}
+
+async function doInstall() {
+  if (deferredPrompt) {
+    deferredPrompt.prompt();
+    const { outcome } = await deferredPrompt.userChoice;
+    deferredPrompt = null;
+    setInstallUI(false);
+    if (outcome === 'accepted') toast('ইনস্টল শুরু হয়েছে…');
+    else toast('ইনস্টল বাতিল হয়েছে — পরে আবার চেষ্টা করুন');
+  } else {
+    showManualHelp();
+    showInstallCard(15000);
+  }
+}
+
+let _instTimer = null;
+function showInstallCard(ms) {
+  const card = $('#installCard');
+  if (!card) return;
+  card.classList.add('show');
+  clearTimeout(_instTimer);
+  if (ms !== 0) _instTimer = setTimeout(() => card.classList.remove('show'), ms || 12000);
+}
+function hideInstallCard() {
+  const card = $('#installCard');
+  if (card) card.classList.remove('show');
+  clearTimeout(_instTimer);
+}
+
+function bindInstall() {
+  $('#instYes').addEventListener('click', async () => {
+    state.installDismissed = true; LS.set('installDismissed', true);
+    hideInstallCard();
+    await doInstall();
+  });
+  $('#instNo').addEventListener('click', () => {
+    hideInstallCard();
+    state.installDismissed = true; LS.set('installDismissed', true);
+  });
+  $('#instClose').addEventListener('click', hideInstallCard);
+  // বাইরে ট্যাপ করলে সরে যাবে
+  document.addEventListener('click', e => {
+    const card = $('#installCard');
+    if (!card || !card.classList.contains('show')) return;
+    if (!card.contains(e.target) && !e.target.closest('#installTopBtn') && !e.target.closest('#installBigBtn')) {
+      hideInstallCard();
+    }
+  }, true);
+  $('#installTopBtn').addEventListener('click', () => { doInstall(); });
+  $('#installBigBtn').addEventListener('click', () => { doInstall(); });
+  // initial state
+  setInstallUI(!!deferredPrompt);
+  if (!deferredPrompt) setTimeout(() => setInstallUI(!!deferredPrompt), 3000);
+
+  // file:// হলে সহায়ক ব্যানার
+  if (isFileProtocol()) {
+    const box = $('#installStateBox');
+    if (box) box.innerHTML = `
+      <div style="font-size:13.4px;color:var(--ink2);line-height:1.75">
+        আপনি এখন <b>ফাইল থেকে</b> অ্যাপ খুলেছেন। এটি <b>সম্পূর্ণ কাজ করছে</b> — সব দিবস, গল্প, পরীক্ষার তথ্য, কুইজ অফলাইনে চলবে।<br><br>
+        তবে Chrome-এর <b>“Install app” বাটন</b> আসবে না, কারণ Chrome শুধু <b>HTTPS বা localhost</b>-এ PWA ইনস্টল দেয়।<br><br>
+        <b>➜ দ্রুত সমাধান:</b> নিচের <b>“ইনস্টল করার নিয়ম দেখুন”</b> বাটনে চাপুন — ৩টি উপায় ধাপে ধাপে দেখানো আছে।
+      </div>`;
+    const big = $('#installBigBtn');
+    if (big) big.textContent = '⬇ ইনস্টল করার ৩টি উপায় দেখুন';
+  }
+}
+
+/* ---------- single-file: নিজেকেই সেভ করে ডাউনলোড ---------- */
+function saveSelf() {
+  try {
+    const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+    const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'DiboshMaster.html';
+    document.body.appendChild(a); a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1200);
+    toast('⬇ ফাইল ডাউনলোড হচ্ছে…');
+  } catch (e) { toast('ডাউনলোড সম্ভব হয়নি'); }
+}
+window.saveSelf = saveSelf;
+
+/* ---------- first-run overlay ---------- */
+function bindFirstRun() {
+  const ovl = $('#firstRun');
+  if (!ovl) return;
+  // PWA (http/https) হলে ইনস্টল-কার্ড, file:// হলে শর্টকাট-কার্ড দেখাও
+  const http = !isFileProtocol();
+  const cHttp = $('#ovlHttp'), cFile = $('#ovlFile');
+  if (cHttp) cHttp.style.display = http ? '' : 'none';
+  if (cFile) cFile.style.display = http ? 'none' : '';
+  const seen = LS.get('firstRunSeen', false);
+  if (!seen) setTimeout(() => ovl.classList.add('show'), 700);
+  const close = (remember) => {
+    ovl.classList.remove('show');
+    if (remember) LS.set('firstRunSeen', true);
+  };
+  $('#firstRunGo').addEventListener('click', () => close(true));
+  $('#firstRunSkip').addEventListener('click', () => close(true));
+  // top install button → overlay ফেরত দেখাও (file:// হলে)
+  const top = $('#installTopBtn');
+  if (top) top.addEventListener('click', () => {
+    if (!deferredPrompt && isFileProtocol()) { ovl.classList.add('show'); }
+  });
+}
+
+/* ---------- online / offline ---------- */
+function bindNetwork() {
+  const upd = () => document.body.classList.toggle('offline', !navigator.onLine);
+  window.addEventListener('online', () => { upd(); toast('🌐 অনলাইনে ফিরেছেন'); });
+  window.addEventListener('offline', () => { upd(); toast('📴 অফলাইন — অ্যাপ চলবে'); });
+  upd();
+}
+
+/* ---------- init ---------- */
+function init() {
+  applyTheme();
+  $('#themeBtn').addEventListener('click', () => {
+    state.theme = state.theme === 'dark' ? 'light' : 'dark';
+    LS.set('theme', state.theme); applyTheme();
+  });
+  $$('nav button').forEach(b => b.addEventListener('click', () => go(b.dataset.go)));
+  $$('[data-go]').forEach(b => b.addEventListener('click', () => go(b.dataset.go)));
+
+  const si = $('#searchInput');
+  let t;
+  si.addEventListener('input', e => {
+    clearTimeout(t);
+    t = setTimeout(() => {
+      state.query = e.target.value;
+      if (state.query) { go('list'); }
+      else { renderList(); }
+    }, 220);
+  });
+
+  bindInstall();
+  bindFirstRun();
+  bindNetwork();
+  $('#resetBtn').addEventListener('click', () => {
+    if (!confirm('সব মুখস্থ-চিহ্ন ও কুইজ স্কোর মুছে যাবে। নিশ্চিত?')) return;
+    state.learned = []; state.quizStats = { right: 0, wrong: 0, best: 0 };
+    LS.set('learned', []); LS.set('quizStats', state.quizStats);
+    renderStats(); renderList(); go('today'); toast('প্রগ্রেস রিসেট হয়েছে');
+  });
+
+  // sources
+  $('#sourceList').innerHTML = SOURCES.map(s => `<div class="src"><a href="${s.url}" target="_blank" rel="noopener">${s.name}</a></div>`).join('');
+
+  const hashScreen = (location.hash || '').replace('#', '');
+  const startScreen = ['today','list','stories','traps','exam','quiz','about'].includes(hashScreen) ? hashScreen : 'today';
+  go(startScreen);
+  renderChips();
+  window.addEventListener('hashchange', () => {
+    const h = (location.hash || '').replace('#', '');
+    if (['today','list','stories','traps','exam','quiz','about'].includes(h) && h !== state.screen) go(h);
+  });
+
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    navigator.serviceWorker.register('sw.js').then(reg => {
+      swReady = true;
+      reg.addEventListener('updatefound', () => {
+        const nw = reg.installing;
+        if (!nw) return;
+        nw.addEventListener('statechange', () => {
+          if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+            toast('নতুন ভার্সন পাওয়া গেছে — রিফ্রেশ করুন');
+          }
+        });
+      });
+    }).catch(() => {});
+    navigator.serviceWorker.addEventListener('controllerchange', () => { swReady = true; });
+  }
+}
+document.addEventListener('DOMContentLoaded', init);
+
+</script>
+
+</body>
+</html>

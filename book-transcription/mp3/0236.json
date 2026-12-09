@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 236,
+  "text": "২,                         ay\nMey awET ব্যাং\nবাংলা অস্কার FATE বা রীতিত্ডেগ এসবে. pea যায় :\nনাংলা 2m\n—\n—              r\nলোথক                                cit\nBE J |\nmy                                  চলত                             স্রাঞ্ছলক (Prem,\nEE যতি স্পা   =e চিত চুমা\nসুা্দরঙ TICE Fam DRC কাছে ATT তাত নাত ও    আত\nএব গদবিন্যান Ape ও KEE ।       ame FEIT ইহা fares 1,\nTy লেখ্বিক 59                       শৈথিক ও nr উতর কলক্াছে। _ _\n৷ কন ল\n fv Gracia\n'নাটকেৰ সংলাপ, FFE এবং TE. JAB সংলাগ, ARE এক TA\nস্রাল্মচনায় FIR |                      ভালেছেলার হপ্সোণ ,\nEGE       ভয়ে | সর্ধথলাম 2 TA TET © Tree 31\nCoq)                                দাত বরে ag fang ও বিশেচণের ক্ষ)\nচা    এমনহযে।   রর\nMgr FETE অং বাবহান কেন Fyne বিদালাগর্ ।॥\nr সাধ্রীতিতে Tax পদাটির Naw qv না।\nRifts প্রতিযোগিতাব্ললক পরীক্ষার Ao 5                   -\n$7 Tom সাফ ও TPA পূরণরূপ TRY Troy চক ee a রান কগয\n* wml!\n= my deri                 স্ব. bina BETTIS                        wet\n*. কথা Fares               স্ব. বনাম তাধারীতিততে                    rt\n$ oF ভাষা রীতিৰ ক্ষেত্র কোন বৈশিষ্ট Bergen বশ meet পিষর fon « SEE\nSTAR দলে সন THREE away\nএ. পরিবর্তনশীম                  1, খকিজাতোরে se                wf\n+    Lid                  9 অপরিবর্তমীয়               দক মিন গা\nসাঃ গু চলত কাদা Wf 3m ara কেনে রূপে Fara চল বণ!\n৬\n5; ova                                                                                 os\nকথা                             «\n9, Wate                        Ld\nnom                        9, prt                                &\n.                       &\niS\nSl\n&\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 431,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 22,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 39,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:02:39.937Z"
+}

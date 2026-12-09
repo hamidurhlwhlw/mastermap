@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 315,
+  "text": "JE EE ..  বাংলান্যার\n[2=    peng AA      Pe      [14 es        __\n= } লে! a          Arn 1®        TA নল\n£2-  ET Th        fall       GER ER        -\nএ চন চু             চা | Sree\nfai get pT]           Pr      Fo TET\nচর সি না মম | । । |]\nfog শত Em Ra দুটো পর স্ত্রীবাচক শব রয়েছে যথা -\nও                                            =\n(oo EC\nEE Ca      frre) bm eR)\nTT ne             _       শিক্ষতণতুু Sree ₹) _\nমই [বেন                  বড় | বায (যেয়ে ক)\nভাবি (ঙাইয়ে £1                   HE (বদর ই)      _\nনদ [Mazes _ ক নদ      (= Fo\nনৌণি [দাদার 3p                 mR (mone টা)\now      TOA] (440 wid)\nIRAN (৭2 aT)\nfos Mona wie voit oir om oR TE Tn :\nLda নভে oll\nMn Mew wm\nhi       i                     i ছেলে        |\ni rd নতাদা হলো সাজ          রা\nপাত তরফে শাদা হু                                                       |\n3— | FE                 «TA        | owed             i\nxm       Slot          End       | sort\n|      .\nBar B04 meq gan\n7, Laser           az TE —     A\nei       EE SL        =          Tas      s\nদাত খত               হব, ._ তা    JX\nEe Eb nt\nন্ট]                |                                <\nKd\n&\nকী\n",
+  "engineConfidence": 37,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 164,
+      "confidence": 37
+    },
+    {
+      "rotation": 90,
+      "bnChars": 19,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 46,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:17:40.873Z"
+}

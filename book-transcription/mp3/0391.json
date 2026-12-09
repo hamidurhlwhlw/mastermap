@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 391,
+  "text": "কী          2m\n'-এক কথায় কী ER LTT\n'    Ter =         www. Ringo. com FR Tr obs ot ঘন ।০\n17%                        NITY\nখে কার FAY RR 0 Se Rant 53 rep ag we\n4   7. fee                       AR\nগ. জিন্দীবিবা               ong                     উর গ\n₹ 'ঘনন কবার ইচ্ছাকে' এব কথায় ঝি বলে? [রিদম ভবন nde: oe are\nowt wero হাদি দেন]\nFARE             1 fico\n(hwy            tos               toma\n} 'তোজ্কন করার ইচ্ছা'- এক ফথায় কী হ্ষে? ede ve দল কিয় এ: রা\n7, (MF%                               ক. ডোস্দনবিলাদী\nqT                         ছ. থাদক                              উন্ত্ূপ\n| এফ কথায় প্রকাশ করুণ: \"অনুকরণ করার ইচ্ছা [en Ween ww Wa oy\n=. aot             ৭. elo dt\nগ. ওণুচিকীরৰ            ম. উপচিকীর্ূ                             tw\n৯ লান্ড করাব ছছোফে এক কথায় ফি বলে? Bien Ew\nক.লোপ                বব. লোভ\noo, লিন্সা                           সম. কুতুক্যা                                তরঃণ\n॥ 'জানযায় Amo বাকাতির বাকা সংকোচন কি: er\n¥, fit            «forum\no, farms                        ©. How                               উত্তর «\n॥ 'দেখযার ইচ্ছার এককথায় প্রকাশ. জিনিনিন্যর্চেদীষতও                  .\nক, বিবস্কা               খথ. পিতিক্ষা\nগ.গীক্ষ                           fire                    Ten\nbie করার Tony এককথাতত ERAS সহ\nথা. effi                  ৭. fod\nMSE                   য়. এপকারী ৮\nSNE news যোগ্য                 I cl    —\nযা চিনিয়ে wart aon ' 64         ma [= চা\nMod Aare | os gE —   |\nPNR ক্লাব qn       পেরে         খন্যবাদেব Ey পন\nTN ব্রার Ar       wr         ঘৃণার যোস          ro\nযা ব্বিতয় কৰা car | fan Jl TT   aT         A\nTaman | ww BRIO CC        wv wn |\nTAT) Fata মোণা         yo        a ছা            5\nTA যোগ            লা ইনচন পের যেনা    Er\nvir ঘে্য Lon ll ESR be\nEman aes J * 00              5\nr\n",
+  "engineConfidence": 41,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 454,
+      "confidence": 41
+    },
+    {
+      "rotation": 90,
+      "bnChars": 48,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 48,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:37:11.706Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "shekor",
+  "pdfPage": 279,
+  "text": "lL                                                                                     \"তর\n-পাঠ\nব্য বাগ! প্রন                                    ২৮৫\noR শব্দের সন্ধি বিচ্ছেদ- /৩০তম দিসিওস![\nফ.ব্যা+অদ্বর                    খ. বাগ+আড়মর\nof, AHIR              গে. ATG                Fo\nv.  “সাহচর্য শব্দের শুদ্ধ গঠন কোনটি? [৩০তম দিসিএস!                                                                                                                   নে\nক.সহ+চরনর্য                শখ. সহচর+ৎ                                                                                                            E\nof, সহচর+য়                    দঘ. কোনটিই নয়                                                                                    So\nর্যা: সইচর+্যল সাহচর্য!                                           Be: গ                                                                  £\n৯. 'জনৈক' শব্দের সন্ধি বিচ্ছেদ- /২৯তম বিসিএস!                                                                                                                                        =\nক, জন+ইক                   A, জন+এক                                                                                                                   চু\nof, ছনৈব এক                 ঘ, জন+ঈক                       উতর: খ                                                                         3\nতাখা। অ-কার Flt আ-কারের পরে এ-ক[র কিংবা এ-কার থাকলে উভয়ে মিলে এ-কার হয়।                                                                                      £\nএত RE বযজনের সাথে যুক্ত হয় । OTR অন+ একস জনৈক, সদা+এবস RA ৷                                                                                                 3\n১০, ফোন AE নিপাতনে সিদ্ধ? [২৭তম বিসিএস!                                                                                                                গা\nক,বাক+দান- বাগদান         খ. উৎ+ ছেদল উচ্ছেদ\nদ.পর+প্রল পরস্পর         ঘ. সম+সারস AEE               উত্তর: গ\na: Fear নিপাতনে সিদ্ধ AW. পর্ঃ-পরণ পরস্পর, won dus মনীষা, Wis\n(wT) বাক+দান- বাগদান, Ger ছেদ- উচ্ছেদ, সমঃসার- সংসার সঙ্কেত TS সন্ধির\nদিবে সািত !\n১১. 'ধ্রাতরাপ'-এর সন্ধি [২৩তম বিসিএস]\n.. ক.প্রাত+রাশ                   খ. প্রাতঃ+রাশ\nLE আপ               ম. প্রাত+আশ                     উত্তর: গ\n১২. সন্ধির প্রধান সুবিধা fy soy বিসিএস! .\nক. পড়ার                                 খ. লেখার সুবিধা\nগ. উচ্চারণে সুবিধা            v. fox                           উত্তর : গ্‌\nwn. x শব্দের অর্থ মিলন HEE দুটি ধ্বনির মিলনের নাম সি ৷ সরি এধান সুবিধা-\nVol উচ্ছারণে RIGA], ধ্বনিগত AE সম্পাদন ৷\nYo. সন্ধি ব্যাকরণের কোন অংশে আলোচিত হয়? /১৮তম বিসিএস, ৭য বিজেএস\nনিহকারী জঅ)-১২/\nক. Smeg                    খ. FSH\nগ. ধানিতনে                   সম. বাক্যতত্ে                        উত্তর: গ\nvies আলোচ্য বিষয়, wa উদ্চারণপ্রণ্যলি, উচ্চারণ স্থান, WE প্রতীক বায\n“AI, সি, ধ্বনি পরিবর্তন, ণ-তু ও ষ-তৃ বিধান ইত্যাদি।\n১৪. 'ফড়ধতু' শের সন্ধি বিচ্ছেদ- [১৭তম বিসিএস!\nFwy                    o, যড়+খতু\nco                                       +9\nwy, my                         ঘ. WIG                                 উত্তর\nTRICE Tw, যট+যনতর- TEE\n",
+  "engineConfidence": 59,
+  "orientationDecision": "rotated-270",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 27,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 333,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 883,
+      "confidence": 59
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:03:27.283Z"
+}

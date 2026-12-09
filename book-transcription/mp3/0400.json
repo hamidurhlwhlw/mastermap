@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 400,
+  "text": "bos\nmez see a\n—\nপুল ভনুসাহে wn ow Ri | এমতযায়া       যে বয়ে TTL পুরাবোধ org  চু\nTA wie an বলেছ ন লন _ এম্িত্বাদী MT Eke ডেল বাম\nwl peng করতে বত A হয়_ TARE       —       C= SL\nTdi wT AOE            জনুখাদ          দল সী            >\nMam Fg ~onge        fm _\" 7          রা =\nজা মান ogame fi. Sx aw সাপ              ৭০০ ——\nTigi ATES TY        S93 /উিওয়াদ     Wola\nBRT করতে এমন         চু               পুনে Ea.30 ]দেটীপলল TRFl\nTeYIAT WITS ATA      উপচীয়মান         TE erry      ৮০৬৭ 1\n-ব্যাদ ear এমন       বিলল্মাল   Oe পেপে পারে রন L\nTR Yop OC ATIC | TEATS       দেদ ২২:1১ তা               1\nZin Fore                     Fora  _\nরা বুল্ল - Sw 4            a         eid    v     সদ\nকুলে বলব লেগল Isa | ফুল বক্ষ, | 7 oe aki | Fel\nTRAIT crm ews | gama           El | কুলরিলঙ\nদর ভারি এনগব যেতেন | সুলপ্রণীগ  ফ্ঞ্জীব ০-০ এ        ূ\nজজ পগামন/ চলা এজন ——————ad\nAI Te TR যে                       \"fem বি গোর) ___--\nযুগের IT STE নে      - হ্মঙ্গ বা ভূহণ সা) _----\nসু) OF, ও rea যে                    Bonny ee\nTERA য়ে            _         সা\nfrm করতে পা ছে                 wm (oael      PE\nSAT গমন বে য়ে                            por»      — - রাজা\nEL                 vam 2    mn\nAhm Senta নাজ লা             -\n-— *. 3:\nEERT                      mame        —\nFe Fr aig           mo              দে\n”                                            eS\nরে fry 3A ag                 শা          ts\nLA EET লনেনে      Ct Teen    UE\n=                                            ০০ তা\nজা জাত meee      ন্শে          —_—    &\n&\n",
+  "engineConfidence": 35,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 331,
+      "confidence": 35
+    },
+    {
+      "rotation": 90,
+      "bnChars": 38,
+      "confidence": 40
+    },
+    {
+      "rotation": 270,
+      "bnChars": 32,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:38:02.116Z"
+}

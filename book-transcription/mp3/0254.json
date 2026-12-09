@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 254,
+  "text": "আত ১০৮ পা Toray,\n+ পার? ENTE দ্বারা EEL TO\nvue            IG\nrE.                 রে\nক ঝাজনদিকতির EE EE                    LN\nCami ang        ২২৮9৭ ১২চ০\nETE]             Foam      ]              I.\n¥    wre ৯ 'তদ্ধিও কোন খবি ARE ATR EES Trg             A\nCatan’         [RIDE\nদঃ             য় জা ও                  চ্জায\nণ_ত্ম ও ষ-ত্মু বিধান  ]\n\ni I.ড় শদে PEO এবং দক্ষ ন এর TOI.\nকু বাংলাহ Wipe ভাবে Fr হয/তিসসেহ TSF বানানে ৭ এর সঠিক ব্যবজ্রের fast প্‌\nYam\n+ 4 YOR নিয়ম :\n\n» Daf wii আগে FY ন TET হায় যুক AA গঠিত চালে , সব সম EA\nWATT . লম্তন ms বছটল ইত্যাদি :\nVOUT FTN মুলা CTR IAN Te A বর্ন, করা TEM, Hee,\nFeet wre Ea Te\n+ WF RAR পরে awe 3 ফ, ₹, ২ এমং TARE ও 9 খানি থাকলে EE\nAT TIT যেমন : কৃপণ (২ কারের পাবে প, কাব পারে |, হর্বিণ ।র এব পড়েই, আঃ\nপরে Ap, FT গু Re গু), FRAT - Gp Fe ণ); a HE, EA\nFO, 539 Fano ইতযাদ্দে :\n» কতকগলো XT ্বলাখতই 7 ur | মিথ er. ৭)$\nBy wi গণ        Th Fe মণ\nনে Pa wa wT\nTE ph দ্বণি          ar ৩৭ পুণ৷ বেলী\noR অণু বিণদি tim\nI লবণ বাণী             Seg efor oft\nNT কোণ ma পণ শাগ।\nচিক fear ge              কাফোণি Zw গণ       :                  A\n’           পণনা পিথাক পণ্য বাণ।                           Ss\nRi .\n&\nরণ\n&\n&\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 357,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 40,
+      "confidence": 34
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:06:34.374Z"
+}

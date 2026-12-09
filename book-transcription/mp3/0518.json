@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 518,
+  "text": "|\n4 স্কাটা ফেরি wm কেন ........ EE চা খপ\n\nFIN                       BA od\n\nগ কমল                   n, গোলাপ                         one\nWEE সানি মলিল হলে স্বাদ ..... . .. ডালি শূন্যস্থান পূণ করুন। dram\n\nGRA\n\nক. (NI জল               ARCO)\n\nশপ. বুকের কলে                    un, নদীর ফলে                              ছ্রত্রস\n₹$ \"আপ কালো CR -- আলো | TTI কি Ty Eb Sma\n\n=, বাড়ি                        ERT]\n\n1 Am                  ane                           Tw\n4 Tew সালে অমান নদ্ধ।' TATA পূরণ করুন 1১১ han Torrey of রন কোন ছাল\n\nFw (জামান) ১০/৩ না OR es Sea «com vy 100K WI pre kaze)\n\n=, WT             = মুক্তি\n\no fies                     Tarn                              [775\n[৫    IRE BUT পুষ্প অপেক্ষা -- বেশী ৷” open লঠিক শব্টি Dra. oe দেনা মনে\nfi         HR ve লনা\n\n= ¥o                    বক. =\n\n\"4 qw                      দক                             Gm\nLe CE TE CE বসবে. জন ডিন সমলিব!\n\nF ব্সঘাক্ষনো wer                A OTRAS,\n\nগ. IE বাবে                 T, TM খালে                           Fam\n* দেশের - প্র করছে হচ্ সকলের Tf প্রচেষ্টা দরকর | (wr তা নত pat Te\n\nped\n\nক. দাগিগ্য                 T wy\n\nশ mifRETH                পা                          ক্র\n\nWINE SAR ও nifH Fen TY সড়ক । সুত্রঃ বাংল ward বাংলা-ইংলিশ'\n\nSE; পৃষ্ঠা ৩০০ 1\n\nরর\nKS\nরর\n&\n",
+  "engineConfidence": 46,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 315,
+      "confidence": 46
+    },
+    {
+      "rotation": 90,
+      "bnChars": 39,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 34,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:47:25.757Z"
+}

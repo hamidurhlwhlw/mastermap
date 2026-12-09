@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 424,
+  "text": "Mey পা\noom Te অথ: zie RE RE yy,\nক. FEW                            ua\nvga                  খ.ীতিহ্থান\nক 'রাজসো্টক' Tels AES হয় কোন Wd: mY oF টে ane so wo 1\nere. দন জা PA RA TR orl                        ho]\n₹ চমতকার fs            ০১১ ৮৮১\nEARLE]                           BGI\n3, ATT                         i                                              [2\n& 'লেক্কাফা পূর্ণ বাণধরাটটিব অর্থ কিঃ. কালে যা অল i do ey,   3\n% eR ব্যক্তি               ৭. সৌখিন ব্যক্তি                       ঠ\nগ. পোষাক সর্ব                   Wu ন্মাইরের ঠাট Rm বেঝে চল্য           Ber\n¢ Ina কবাত' Tem অর্থ কি? চলা oom mae)\n3. Aol              x, বিপদ\n=. উড়য় সংকট           ঘ. অপিষ্ট                   Te\n++ বে বাগখারাটি TEE So প্রকাশ করে? IN RT TT ET STF (AE ১৪০৬\nFREE T পাও না         WF\nn. সাপে-পেছিলে                        ঘ. খদায় কাচকলায়                            E10)\n& কোন ADE WR 'সুসময়েৰ TF বোধালো চয়? ani Aas Fv Gord vw ans\nদন i 2 on SR\n.        ক. সত CI                     2. পুখের পায়রা\nগ.মোল আনা                    ম্‌ কোনোপিই লয়                         Li\n4 DEAT ব্যাধারটির অর্থ ফি? wT Re AT ae\n= As                            18g\na, mer                              am                                               ko]\n& ory mw বাগখারা্টির Fo JR rR A AT ২5৭\n=. শুরুকরা                      +. তাড়াতাতি শেষ কল\n1. Foamy কৰা           =. শেছ বিদয়                en\nক খায় কোনো যুল্য নেই' -এর RN বাগখারা কোনটি ? ৭ দ্ং Em AE ১৮\nক₹. ডাক্কা বুক্কো                    <BR বসের বাস                           নি\nগা কাটের পুড়ল                      OEE বায়া                       ট         fa\n& Tre EO FT bar য্যাধারাটির সঠিক wd কোনসি ? lm Ae পা”\nকফ. যায় কোনো ক্ষমতা নেই         Tq HE       a                           x\nT, WALITRR 4 mem         ছ. gv ৯:১৭ Tm            ba\n¢ TT বাগধারাটির অর্থ 'কি? জনমে চাচা শা eT গেট ০৫\nFer                   +. তাড়াতাড়ি শেষ করা                সু.\nnfo aa                  গন. শেষ faa                              রী\nক TER নির্ণয YR : “হক fr ey eR TE ধন বাদ ১১              &\n:  বাতি নিক                      re                                  et\n. প্রাচীন পদ                        © 5%                                     &\nক কণ্ঠ হাসি' কাগধারায় ond ren nic vec oil            &\n¥ owed                         ৰ বিত্তশালী                       ৷\nগ শুকনো হাসি                       © aed                    &\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 586,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 35,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 15,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:40:11.014Z"
+}

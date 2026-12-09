@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 22,
+  "text": "মালা সাহিতা\nদি, ০০\nare এ es সময\nনিন\nগোলক নই প্রতিতি\nwren বাংলা Ae ea বটি অনুষদ এ   rod are, দল TT, TTL\n= pic gpl TTR TR fra ww দে\nonesfra Toe হা WRIT\n«om লাসা -                        ares, 377 Yale '\n“mga কে we. co TAL or ie ET]\nJRA EL Td oad          রত\nayes ner wit\nIEEE\nCe         আআ\nঅনুবাদ সাহকঃ\n                                  crf রচদা\nটি     দা    মামবো  1 ্্ ডন 1     রন\n। pwr Efi TREY লোকমমিডা ATR মিয়া\nsf                        আরৰি-কারাসি fof =m cee           পেত ডে\noF AF TT বৃদ্ধায় বৈদ্ধ এ rmdty ধর্মের গছ Trem aor সি cel\nসাহিত্য DTI FTE | red AK FREE CE ফসল 2am me) Toes\nপালা এখনান | সার FED তথ (STUD প্রকাশ WEE ATs Tr | 415 wT.\nলীলার amd প্ষাহ্বদীপাদেষ Soke Arve DIATE বৈ্ছন পদানদী med ATR এবং\nTemn oF TORR নাসগে পরিচিত\nfC TRS RL]\n= STF : কিলাপত্ি (১৩৭%৯-১৪৬০) MW asf ME A ল্স্বেও TRG কাছে 966A\nren IR, Tofen ER ও WER FRG বামে G8 Tene trea আবি ও পনসী ক\nwn sm oh few dondl pw fof are wen Tad aig BA\nofa ছিল করিশেখব . Head. Saswm. afiz ngs rohan, Tae arf\nFafa কৰি fmf tem পদানন্দীর IIE itn | তার weg Ton\nwar রচিত Tm রচিত ob পদ.\nBANE qa ate ea                                      «\nEER LT]        oT ym                                       o&\nA Wem qm                                            &\noF\n&\nIS\nSl\n&\n",
+  "engineConfidence": 36,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 296,
+      "confidence": 36
+    },
+    {
+      "rotation": 90,
+      "bnChars": 27,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 27,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:17:01.953Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 488,
+  "text": "MP3                                  ana\nTT =m\nwn farm বিশেষণ:তাপে dtr) niyog.com\n\nTAN : আমি তোমার আগমন,সংস্যদে সঙ্কোবে হইয়াছি «\n\noe      £ আমি তোমার আগমন,সংবাদে we eta\n\nUE 3 আদি খপমাল aE\n\nwg      t আমি ওপয়ণনঙ হষঁয়াস্ি।\n\nজওদ্ধ Fe was Three\n\nos      হ£ তিনি লীরোগ লহ্যাচ্ছিলেন ।\n\nআশুদ্ধ 4 oF SEE হইবেন।\n\nক      t দেবী RET যইবেন।\n\nWATE NE ফ্রাস হইয়াছে\n\nwe        £ WRT ATR WEEE\n\navs 4 ইয়া মাপ IE ।\n\n\"™      $ ইহা were বইযান্ছে।\n\nos    41 গৌরব (re SUE\n\noe    1 পৌরৰ লোপ পারয়াছে .                             রা\n\nww তিনি এখন ছোন আছেন ।\n\nue       £ তিনি aw oi =a\n\naw% 1 ত্ষীম XG [AEC শক্তিঘাক্ছে ।\n\nue       + রন et TEs পড়িয়াছে ।                                  .\n\nঅন্ধ 4 wn পরিক্ষার থাকিবে ।\n\nপক      ২ wn wage থাকিবে 1\n\nআ বিশেষের বিশেষোরে ন্যায় ব্যবছাব :\n\nwx 1        লিখিত xm |\n\nos     :  = লিদ্বিত 33%\n\nwk এ হতাব আবশাকু AE\n\nনত      $ WOR SEER নাই\n\nwor 5 Bor xa নাই ।\n\nক্ষ      3 ইদানিং অন্ল্যাশ লাই ।\n\nআছে £ সে সাক্ষী Frew,\n\nনত     3 শে সাক্ষা Fe\n\nছজ বচছলঘটিত oie £\n\nএকট সঙ্গে পুবার AA বড Se বা শব্দ TSS বয় না। একটি বাকো একাধিক.\n\nMRE ATTY যা শব্দ ‘dlgrd. (a ঘটে | যেমন -\n\nঅন্ধ  £ সকল WEEE জংণপাল ।                                        N\n\non    1 মানুষ rhe ।                                   oF\n\nws 1 সকল আলেমগণ ame 3S                      $V\n\n©%  ॥ সকল আলেম আজ ইত / আলেমগণ আজ চপস্থিত।       &\n\nকী\n",
+  "engineConfidence": 50,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 478,
+      "confidence": 50
+    },
+    {
+      "rotation": 90,
+      "bnChars": 4,
+      "confidence": 27
+    },
+    {
+      "rotation": 270,
+      "bnChars": 19,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:45:08.749Z"
+}

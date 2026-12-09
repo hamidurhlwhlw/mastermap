@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 109,
+  "text": "MEd          muy\n33 দেশে দেখিয়াছি বহ নদ ।         dni\nLJ                           jyog.com\nfey সে GT Fol ft eh    ae নদ সবনময   ae\n৪   জন্যিলে ঘবিতে হবে, অয়ব কে কোথা ছবে? -. ..... IT PT ——.\na 2dws সি FIA ধনে:\nFREI ঘৃণা TA WEAR THM এ দব্ণপাতিকা, মাইকেল      যর\nআদ যান দেশেতে TFT\nrow দেশের চাইতে MTT\nকেন দেশেতে চলতে গেলেই\nGRE TTR TAT কয়? connie AEorm দয\n§ TOT IE মধুর CITA এই দেশেত মাটি\nভামাস্ন দেশেব স্বথের fT খাটি সোনার চেয়ে খাটি; . ...............সাতোন্দমাত্ম দত\n§ ক্ষোটে পদ মোটে একটি ew\nদাদা কিলিও gym «iT\nদুটি =f me\nফুল, কিনে নেখও ছে অনুরাণী — 1 i ab]\nছ। ক্ছিশপান ভিন দাড় তিনন্ডন mn\nপর দিন ভর লায় দূর পাল্লা । ------....     - -.-- OR TIEN দ্ধ\nআছ কুকুরের TE 4 বেছে\nwag দিয়েছে পায়,\nFTN ফুকুরে কামড়ান কি             .\nমানুষকে IT CL tL]\nছ বদ্ধ ত্েযার ছাও উদ্বেগ, ye কর চিত.\nTT মা pen দান বুঝে নিক দুরৃ্ত।'*--------------- gram sw SI\n\"Aww কত wy ধন্য য়ে সরে\n=k\nTATE রানার যাবেম্ব পৌছে ডোর্নে জজ তিতা গা গালা, চৃরস্\n.    রা মুন Fm তাকে ছেড়ে fod হাখে স্থান.                                      «\nপৃথিবীতে বঃথ, ys wo. Fic                                     ste\nচলে COC হালে WR 1m ০০০২২ তত তত HE সখ 5\n₹ ও বিশ্বকে এ শিশুর mesma og pi am\nFORTE কাছে এ আমার দৃঢ় ANA oe            &\n5\n",
+  "engineConfidence": 49,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 506,
+      "confidence": 49
+    },
+    {
+      "rotation": 90,
+      "bnChars": 28,
+      "confidence": 44
+    },
+    {
+      "rotation": 270,
+      "bnChars": 26,
+      "confidence": 44
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:34:06.077Z"
+}

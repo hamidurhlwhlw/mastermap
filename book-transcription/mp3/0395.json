@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 395,
+  "text": "a\npr 13, ঘা গে whos ঘামেvem [amy\nI Fo em EE TIT                FTE থেকে mrp ছয়  [oh\nee MR AAD | Sm         WIRE A Toe 1\n| SRT fe প্রতিযোগিতায়লফ্ণ        Ee SE —\nI ed of যে-এক কথায় কী হবে? চলা RE দিক STR ae nd (দ্র প্র) i!\n7. rime                   FW\n৷ গ্রগছি                      u. পছো                          উতর ॥\n§ ছল গালে বে TE ছায়া যায়-  Persad\n৯ ay                    +. awit\nERY                               q. owe                                      21]\n3 ww দিয়ে যে গা মার মায়- জ্রুদ্টটন্ ear rol\n3, <raift                       1, wei\n!    sl                 v ak                     [3:0\n| ¢ omen ধবে বিন ফুল AQ, STE এক কথায় ঝি বলে? RRsও শি দে নক\n!   a0 on মম ov ৭\nরঃ    [RTL]               Lun\nse              PRT                woe\nছা একই       টাrO—\nEk I               yw             ৬২ DFT শি TTT জা\nকই সদায় Fm. _      pe      একস মাতার উদথে লাত যার | BE ]\nEASIER FoR a কী             রা :    —\nya                  ভিন্ন afer hirer পরীক্ষার STIR                 ]\nA568 সমতে TH ও যাকো্যের এক কথা প্রকাশ এন - ARE SE\nক. সমসাময়িক                      দন\nসা                        ও যত                            করবাক\nচেকার চার\nতথ TH RT we বাজ সাজে   | rd gl ones ডোজ জা\nCena [ews MT —————\nAME বে পাওত মনে কর      তেন পচ আআ 2\nফলকে সভায় তত A |                   ফ্রড TEA ও ও হতkid 7\nLITE সে কালে থান foe      জাত্ববকেম্রিক J তাগলকে একের Todt _\nRT Rca PY Fie বেড JIE\nTTT _ fig dmv wie SAE                       SS\n®  যোনযক্তি (Fw নিজের বিছয্বেই fg কাকে তাতে কলা YO. Rd Poet eal oF\nকু mFS               শখ. আন্মাকজো EE                      , ত\nগ. WE                    n. আসব                       hc\nFS\n&\nকী\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 396,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 20,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 40,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:37:32.840Z"
+}

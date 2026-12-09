@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 524,
+  "text": "AP3       293   ffs প্রশ্রোরক  |\nwww.bdniyog. Com 0 ay\nবিসিএস প্রিলিসিন|:\n’\nকী\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 26,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 0,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 11,
+      "confidence": 21
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:47:47.830Z"
+}

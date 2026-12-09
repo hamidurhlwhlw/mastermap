@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 57,
+  "text": "লা লস মেনে    nm ar\nডিলপ্মইজ' AUTH WRT) অনুযামর কে (63 HF শিক্ষা FO ৯৯।\n\n$ গিলে TGR abe\n\no urd খন                    qm                         স্তর: «\nPEE ary রচিত প্রথম AGE THE foe পন্দ Yar ১৫\n\nক. =f           a, শ্রীলদপত\n\n«. “fe                       x ou                              ETO\n» we ROR নাটিফ-- [nr ¢ কনে ও From gos bowl খুমিস৫ :০%\n\nক. স্রাহ্থ্ন                   এ. FHF নাটক\n\nn we                      9. res                          [SA]\n4 কোন বাঝালি ATTETT Te GTA Ap wd ariel (wt |\n\n3 WEN APPR দত          o Gray fo\n\nESR           স. লরি om                [re\n$ প্রথম সার্থক বাংলা AE. [oa OR wp মান faa\n\n=, পাচা                    +, Fort\n\n«, শল্যহান           শখ. TR                Tow\n& নাংল৷ TITS env GRD নাটকের নায়- Gre eR ol\n\nLS বুল্টীনবৃল্য স্বীয়               গ. gwd\n\nof, Fw দখল                    সস. wfimie vA                      Tv\n\n&\n5\nKi\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 184,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 16,
+      "confidence": 42
+    },
+    {
+      "rotation": 270,
+      "bnChars": 10,
+      "confidence": 38
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:22:32.560Z"
+}

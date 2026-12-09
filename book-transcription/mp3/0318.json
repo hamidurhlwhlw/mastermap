@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 318,
+  "text": ".                            ওই ০০                    বা\nরর         Ty,\nক নিচের oom পুরুষ্বাচক সমর RATER হা Seow তন;rn,\n\nart   Py রঃ                 a, TE                   গ. নবীন       ্\nMon ’                x FARE নয়           ER\n~                                                      Ir\nPREC Ta Ld] দুটি প্র jadi) WARS ডি Maill\nক. কবিরা                     - $                         a\n&. কোনোটিই নয়\nক     কপ রা কৌন শদ্দটিরঃ ad WET a!                           .       Bn\n3 wR            hn\nণ. কেনো                    x. Tne                            Ty\nক নিচেন বেট নিশা Soma খন্দ দেশRR শিক্ষৰ Fe € CTR HT (pesay\nTon\n§ TT              বল\n«Tet                        খ. তয়ো (এতে )।                        trey\n++ নিচের ন্দলাট Wa @ বাচক লন্দ! ঢল দনFR € তত Wi OF) oly\n* রাষ্ট্রপতি          «=\nগ.যোদ্ধা             wa                  [পে\n¢ নিকট $row (Aly ode ERT\n3. WEA            <. ঠাকুরানী\now             ©. Eq                  war\n& ন্দেনটি নিত রীবাচক নাংলা শব্দ? Lov TR (rer Ane ও বাদ পা চস পা]-২১৭6\nven wrk শিক্ষক নিয়েছ W200, RTT SIRE ঘরে SR (G15 wy SOT ডে মেলা Pow\nWo Woes fog সং or!\nI মতীন              সুবিধা\nLES]             wll                 ws\n₹ ER Fone Fen চি xR ges সন dE ম।\n4 ap              vam\nAR EL               € 33H                  -\nbatty dvr ভিন শখ? [093 Fre দিচ্ছে nbs pmo 3) - ol\n“ ফ. বিদ্বান               খ গায়ক                       3\n\"cuties             ন্. দাদা                    Led\nL]    TR তিরাখক Say ver wi < Ec wm sed Dn\nক্কলাটিকা              সব পূরিকা\nA. wh             x =                  ac\nক oe cm awe ro sy\nক. কালীয়েমু                 * সূচরিতেু                         চকখা\n$    arm                 ছ. গাতিলোভজনেমু                      টা!\n৮ re AW শখকে কি বলে? fa Fhatew দফার)                &\n2 fav                 &    ক\n« fe                      আয়া                      রং    we\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 369,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 30,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 32,
+      "confidence": 35
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:18:19.668Z"
+}

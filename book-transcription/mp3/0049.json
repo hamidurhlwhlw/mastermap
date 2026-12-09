@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 49,
+  "text": "Mey ewww\nভাছার খথম Brats কোনটি:                     বন্ড Gn (oe\n\nOe wie fo SN LT eames eg mr ke\n\nSOR FH FT দস FR TOV 0! নে ch de ol\n\nক. aE? BRA নকশা          ৭. আলালের শের দুলাল\n\na ute নন্দিনী                  8. পাথের দাবী                         wR\nক 'মালালের ঘরের দৃলাল'-এয় লেখক কে? মাপ rd mp কল ye pend\n\n৪\n\npiel RANA        ¥ mie fa\n\n+ BAER WINNT         AR LLILY ছে                 Eo.\n4 mbm মিত্রের ay ফোলাটি? মির fw অঞল্মন SF 2 ০০]\n\nTE               ¥ Cog\n\n+. ভালাচের NE দুলাল       দ. (wm fier                   (ST\n§ বাংলা সাছিতোব প্রথম টপনাল EEN ঠাকুরের WTR WER লুলাল' কেল সালে\n\nwT Twp dave ভবের wad favre saa\n\nক ১৮৩৪                  খ১)৮৫৮\n\n+. ১৯৫৭                     rae                          sr\n+ 'ছাল্যলের ঘরের দূলাল'- RPE, TERR ও 9 চরে PETE পরিমল ol)\n\nক. বাস্ধিমচন্ড, গ্লং সিক্ত oy «fm ane যা          —\n\n© wg হশংসিড ny       ছ. কালি 4g সিংহ eves ০০০০০\nক বালা Semon defi পর্যায়ে ফোন বিষ্টি fee ame কির      ॥ চাদ ধরণ\n\nLo\n\nক. সাথাঙগিক wid            o md axel চিত্র\n\nগ. মামাম্িক fram             ম. ef drm কদিন                LA\nwe RTRs প্রথম clin IR কে তাড়া হ Oe ev Ae\n\nক. বেগম Awan                ৭. en দেবী\n\nA. EET ont                «, afin v=                      TR:\n\nNl\n&°\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 338,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 32,
+      "confidence": 43
+    },
+    {
+      "rotation": 270,
+      "bnChars": 32,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:21:22.292Z"
+}

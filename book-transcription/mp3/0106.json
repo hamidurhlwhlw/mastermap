@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 106,
+  "text": "স্পা\nMp ০ পাপী শা           LEY\noh mon sf WARD RY GOTT কে SOT Roy,\nrede etreof   © am TERT? VIER\nমম\n$  তাকেগোকের প্রতিষ্ঠা সম্পাদকের নাম fire 'মিগে ঢালেও প্রকৃত A fw চন ৪.\nজা বালে Ea সখ       an\nEE oT          « Wn ফেলেন\nvTHEA (TNE           সখ. FEE হেলেন                লে\nIris লক্ষ কি ব্য dam কপ fr eR AEG\nক Tum পক্ষ              ₹. দেখ বিশোগে দুবে FET\nnmin                  T TOM (= ও TATRA            Try\nmem Ar AER gn FES mg. প্রচীন ছু. মধ্য ও কাধুনিক Tob\nI BF ছল AE ও সমান্ধকীষন os, (on ed খিল গৌল। wags ol\nI, দুদ হযে পাড়ে গৌদ nid pr TERE আবেদন TT WE SA Tv না\nTEE সাুনিত TR অলতম an\nক কোন সাহিত্যের TART WE TE aT ay\n3 afta          © স্যাধুলিলতাবাদ\n1 STR         \"aT                      লছ।\n+ rl পে wd NY ২য়. জমে বে দম ৬\n3. Sey ws al          ¥ WR dye শাছিতা আখ\n৭. CE Re           স্ব. ৬মন্দণয় জনয দচিক সাহিত] wd Em\n&\n5\nS\n&\n&\niS\nSl\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 259,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 34,
+      "confidence": 31
+    },
+    {
+      "rotation": 270,
+      "bnChars": 16,
+      "confidence": 40
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:33:18.987Z"
+}

@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 259,
+  "text": "নস   1\nতা পপ সস LK Li\nসির Bee কোনটি? [2 ঘ্রান না\n+   tL)                7\no war ang সৃষ্নি  o   Aa\nকোন বাংলা পের সাথে সন্ধি তয় না? foamELE                      ii\n[]   fe                                  oR 69 4111 of sg Pe\n3 kent              1 Una\n৭ ঠা                      ₹ জং                          ক\nতু\n§ af? পন্দটি “ff হয়েছে W700 সে মত Ered) খেক যন -২৭৬\n3. of দ্বারা                        ২. হপদর্গ ছায়\n+. EY ছায়া                      'ঘ. বিদক্তি\nTlie সঙ্গে TAR TOM য়ে FE রয় Be Town বালে;\nsent          wets    + ma\nAIRE = TERT                 পরি - ঈইক্ষ্য re\nপ্‌ননpo = errr         রসি + We=TS\n= Jpin                  আনে\nবিন + এক - দৈহিক         Nowe\nFrs3 am - [raw                   four + 37 = fag\nTN + WS = per        © AF « 3A = [|\nM+ oh = TY          oes T= .\nজল + GF - WE                   =.ক্র a\nপু + eT = vey                  «হল\nদেw=      :      =we\n+ =                                         = Par\nWeng vo                  Ji pte  =\n=                           I+    bd\nপল:          গো + WE = mf\nE         5 Tn                          =\nনৌ+রক গদি          cpa\ni Jp                  যাহা + ই - মধ্য\nহস 4 wifi দবেলেমি               pow এ শিয়া\nহর wo fies = Tein               fa. fis = fife\nন্‌{=               wip + জাগি = ইল্সাদি\nএ 5 মাখার                          তল স্বোবক\nটে B= aiid                  hd N pat en\n3 AER                                                              &\nটি\n5\nKS\nকী\n2১\n&\n5\n",
+  "engineConfidence": 45,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 243,
+      "confidence": 45
+    },
+    {
+      "rotation": 90,
+      "bnChars": 34,
+      "confidence": 36
+    },
+    {
+      "rotation": 270,
+      "bnChars": 70,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:07:41.930Z"
+}

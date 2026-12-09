@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 374,
+  "text": "ক শা ইস\n$ \"হাতাতে কোন সমাসঃ (Fmদাতা স্পট\nতক. afer                          A.                                        গণ\nব. উপপদ উৎপূরুধ              য. FA                                  !\n& ve কোন সমাস EA DD Pt                        ৮০  |\nIV সমাস                     +. fas সমস\nপ. বৃহ্যীহি সমান                  স্ব, স্রবায়ীডাব সমস                              '\n4+ cot Fw অর্থে অবাষ্ীভাব স্যাম? (RRS RT aw         el\n* wilted                           খ. WEE                                             1\nগ.স্বাণাছ              wa                   প্লে\n& ERS শব্দ AE কোন সমাসের উদারণ/ (জপদেন পান: fiers oboeryN\nক. Fite             ৭. adam                  Ad\nপ. TE              গদি\n৬ অনায্নাতাব                                                                br.\n§ TIP WEE কোন TROT ERE? Hm AR অগ্নিচন Ro day\n» wif             ৭. কর্মধারয়\nণ. সূপসূপা                        '. wir                            [TT\n+ ow সমীপে = Bem, এটি কোন সমাস? [রদ ar foe লন” wet oh\n121\n% fim             v=\nপ. অব্াযীডার                  ছ₹. বীচি                           টুর\n৫ উপশহর ofl কোন সম্মস। ER dn xd fern\nকদম                            1 wm\no SETH                     w, কর্মবারছ্ব                              ne\n4 ডপকথা' wh কোন সমাসা WREST\nভ্ব.ব্যল্যয়াতার                     খ তৎসুরুদ্\n1. fem                           nm                                    ট্রয়\nক ক্মেনা্ট wer সমাগে উদাহরণ? তত্র RE\nক. (NPT                    খ. প্রতিদিন\nww              0. Hen                   we\nথে FA কোনো সমসামান পদের বিস্তক্তি (লস হয় লা, তাফ্ষে অনুকু সমাস বলে WT সদা\nকোন স্বাতন্ত্র। সা নয়, যে ফোন qa সমাস pr চাক 0 |\nTE\nদুধে ও TE = দুখে-হাতে                 ছাতে ও কলমে -হাতে কলমে |\nকলে ও FA = জলে.-ছুলে                দেলে ও বিদেশে - দেচ্ছেবিদেশে ০\nDc ALT)                                                                 &\nFR বলদ = কপূর vm                                     &\nমী হত্ুরুষ wor fw, মাটি n,m পাচ, ew TE ””\nCe TOR মানুষ, কলের ক্ষন, গরুর গাড়ি, on বলদ তযাদি 1\n",
+  "engineConfidence": 49,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 535,
+      "confidence": 49
+    },
+    {
+      "rotation": 90,
+      "bnChars": 19,
+      "confidence": 38
+    },
+    {
+      "rotation": 270,
+      "bnChars": 43,
+      "confidence": 41
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:35:17.140Z"
+}

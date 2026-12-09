@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 496,
+  "text": "৮১ ৬৮  .  স্ব্যাব্যক্ব\n) সঠিক TR কোনটি? পারা দ্য 00. com\nফ.্জাকু                           ৰ.ড্িতু\n\"fg                            <. কোলোতিষই নয়                           টয় ক\n’      কেৰ্লটি I বানান? ba FT £455 ERT TR IRR ig\nফ. শ্রাবন              A gat\nJ                                       _\n9 wm যনোনের Foret অনুগায়ে নিচের কেনেটি অদ্ধ? সড় SER দড় 277 fy nn fic fen ap\nwed\nx mh                     «v5\nবা. seh                                                           NE\n@ ON TAR TE Ld A বা SUR ৫ পালি wn ৩০১০\n= fm              =. man\n«. Har              x. Frm                   ফর ক\nও কোনটি শুদ্ধ বালান» ld ARG ধমক ET pr she ২২৩।\nক. me               + শক্োট\n৬. ST                  দম. সক                        mR ক\nক ছু TARDY শব্দ কোনটা\nক্ষ, আসাদ                    +. কৃবিদাৎ\nof, দীর্ঘলীপর                    সখ. পিপিলীহণা                         নল\n4 কোন ARG TH ERAGE ফাদ ue\n=. Tt               2 Trea\nশা. tend                       wn. সচিন                               চে\n& ক্ষ বান্টি শুদ্ধ! খন TET TH LM oe একা ছা কর্ম দেড় গল ১৭\nক. Arm             +. শীতল\n. frmafe                   41                         mart\n& ow বান্যলটি চিহ্নিন্ত TR | ঘা কল্যা/ ety\n=, yd              =.\nLL              ERTS                 —\nTwn যান্যল (RTA SOREN ay\nক. a=             \"৭ অরীশাপ\no, অস্িসাণ                         © স্রলিহাণ                                  নমল\n1      rm AA Te NTR ডানলাঠি ve i WR ls wn my cc ev 1 119°\nফ্ষ. afd                    খাচ্ছি\n{wm     hit       wn\nনারি Ei path ref re we পাচ্ছ ০১১\nA      ০৮১৫৭    সং Y       শ.সরবর্টী\nw wf                    wwe                          ——\nry   car TOA TE > li Th a fa দর লাম Ew he গল              «\nx wana            ER                  &°\nn, rE                LR “৬                a\nকী\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 372,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 44,
+      "confidence": 41
+    },
+    {
+      "rotation": 270,
+      "bnChars": 17,
+      "confidence": 32
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:45:49.023Z"
+}

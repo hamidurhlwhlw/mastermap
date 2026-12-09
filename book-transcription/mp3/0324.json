@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 324,
+  "text": "৷ একই Sop বিভিন্ন শব্দের ভাগে বসে অর্থের বিভিন্ন জপ Reem করে।\n১. আ Bed\nপর অর্থে ২ VS {REY আমরণ (মরণ পর)\nPee অর্থে        £ জারক্তিয় (ঈহং রক্তিম)\nFoie অরে $ আদান (দানের বিপরীত). TR (গমনের So\n|\n3, জব উপসগ\nনিন্দিত এগ £ SITET, অপয়া\nwar তে     ; দিন. অন্মানা ,\nFATE I ৫: SCAM ।\n0. জব উপস্প\nসীনত্য ছার্থয TA, অবমাননা, Tras\nTUE ATA জে £ ARAN HINER, FAL, অবদাদ ।\nCME WE অবতরণ, RR ।\nঅদ্ভুত! অর্থে 3 SIR, অবসান, অবেল। ।\n| A ভাষায় তিন dort Bow জাচ্ছে 5\n১. খাটি ৰাংল উপস ২. Tom (সংস্কৃত) উপসর্গ ৩. বিদেশী Bed\n* বাংলা উপসর্গঃ বাংলা উপদর্ণ মোট একৃশট ₹\n=,     nT, ww,    জনা.\nসজ্জা,    স্বাড়, ww, জৰ,\nইতি, কল.      হ্দ._      3,\nলি, পাতি, বি.     =.\nwm, ম,     সা.     x,\nছা- ২১টি ।\n+ THT (mys) উপসগ £\nTom Sept ci বিশ $\nপু. পর, ভন, সম, নি.\nআজ.    5,    fz,    দ্র.     fa\nKS      ই,     =k. wy     প্রতি\nTY, wm   অপি, অভি, অভি- ২০টি      .\n* Tr mo STL সংখ্যা এখনও fife হয় দি 4             rs\nসা হা   ten x নিয়, ফি, যদ, বে, WET\n* Ef     IAM ঘা, লা \"|  ’       &\n* ইংরেজি Jemd \"  weE সস             &\nনো fe CL ১ হর র্‌     .    . সাব ।       &\nকী\n",
+  "engineConfidence": 54,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 412,
+      "confidence": 54
+    },
+    {
+      "rotation": 90,
+      "bnChars": 29,
+      "confidence": 45
+    },
+    {
+      "rotation": 270,
+      "bnChars": 34,
+      "confidence": 33
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:19:13.905Z"
+}

@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+
+android {
+  namespace 'bd.shobdokosh.examapp'
+  compileSdk 35
+  defaultConfig {
+    applicationId 'bd.shobdokosh.examapp'
+    minSdk 23
+    targetSdk 35
+    versionCode 2
+    versionName '2.0-preview'
+  }
+  buildTypes {
+    release { minifyEnabled false }
+  }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  // No third-party runtime dependency: the whole app is bundled assets read by a WebView.
+}

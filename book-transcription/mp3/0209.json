@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 209,
+  "text": "       SEAT কিনার প্রধান বিশ্বয় 50 ধা সর জমে\n+   ape                    দেখ          Fain ori\ngreed CAE       ww. BAY ROT <f,\noe offs 7 ডটাচার্য কর্কৃক রচিত {som um        Tm           Ey\nLg         বধ. Em\n৭. TE Aur              _ঘব. SRY স্বদেশ                    Pe.\n| et কায রচিও এছ? ROT দম ধসওও\n| IT বু                  Cav) = sch\n17) 5 FRE                     Fea                           [_.\nজিন মুন আবুল কালাম পল\n2\n+ gaat সালে বশে rT দর AR বাদে ZT TR WR       i      a\n+ ১৯৭ ET ১৮ ge ₹ তল পৌছে aleve SRR)\n14g বাংলা ATE অবদান               |\nPAR | 8 কালববেছ এল              + Fw\n| * আলমনগরের Grew         » Spam\nABEL CR                       ক পদ আনা TR\n— tT di\nTE OWL কন্যা. 'কুচবরদ AT, ধানকনাা' প্রহৃওুলোর রুয়িতা ভার?\nTA: কাশবসেও এনা] (উপনাাস)       3 ATRIA I PE\nTOI কনা | FARE)          3 wm fi\n           ERT (গছ)              .        3 আলাইদিন আস IS\nবিডি পরক্চিযোগিতাসুলক পরীক্ষার ser\n+       f                   ld\n'বাশবনেয কণ্যা' কোন 2rd যন? fade ay vee Wech xd সক ৭         H\noo Tire ও rd Xe oz? de! নে দা নি ছক, TTT                ;\nRok AR                                                              i\n7 নাটক                 a                            '\nem                       য খেক                      or         ‘\nbedকন্যা afta লেখক কে? (Wor 2TH                                   [4\nMN- লালায় শামসুদ্দিন সব. il hg                    (20          i\nbE ফলস                 ঘ জসীম aT                                 :\noA কটি “or রচনা? (wa fof eo                                  to\nN TI maha          A hn          LL        &\nTTA আবুল কাশম       © আলাউদ্দিন জলি                          &\nক\n",
+  "engineConfidence": 42,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 346,
+      "confidence": 42
+    },
+    {
+      "rotation": 90,
+      "bnChars": 28,
+      "confidence": 33
+    },
+    {
+      "rotation": 270,
+      "bnChars": 21,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:57:11.130Z"
+}

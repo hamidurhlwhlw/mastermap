@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 336,
+  "text": "রা ay,\n“রেলে এর        Fer RAMEY    ER. atin\n  3 Tneoo        13 09        he\no, weal                  যয. F™+a\n$ ET কোন প্রতাতের উদাহরণ 6 HE TV ঘন oh, নিলি par PE\n3 (4 6A        1 7M 81            Wty,\nER LERT           LLY\n* TOY ee শরকৃতি oem ভি! ane)                                      Sony\nTNR                 খ শ্রেছ+ও\nশ.য়াস্ছি « উদ্ে 2৩            স্ব. মাছ + SW ১ ও\n+ ব্দেলটি নিদেশী STI শব সর! এ: কলমে লীন ব্য সাদ: এ,                Ban\nক. FETA                   স্ব, সমিদারী\nLR]                          u, Sle                                   fu.\nক কোন পক্ষের EY BoE SOE TRE হযেছে? (i Te a imag\nক. গেয়ো                           vor                   Mile.\nগ. den                         দ্ব,:গছো                                   Pe\n*+ কোনটিতে SRE ARTE প্রতায় যুক্ত ছয়? ai Sn ie fre)                       N\n¥ a             van\nগ.গেয়ো                      নেয়ে                               ees\n&\n&\n&\nNy\n&\n",
+  "engineConfidence": 40,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 173,
+      "confidence": 40
+    },
+    {
+      "rotation": 90,
+      "bnChars": 8,
+      "confidence": 49
+    },
+    {
+      "rotation": 270,
+      "bnChars": 12,
+      "confidence": 30
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:21:31.850Z"
+}

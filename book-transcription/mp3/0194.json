@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 194,
+  "text": "২০০                          বাংল\nMP3                   AE We\nTaf\nFFE নাটফ - RAT,         Le Pl\n4     we              TA BY 6০7\na gee ait               or afi                     P—\nও কোন করিত RTE ঢাকা বিশ্ববিদালত্বেও একটি ছাত্রাবাসের নামকরণ sy, a\nfare a ea স্যর fay        নন\nক ah EE           সব ddan 5172\n©, (aon STI তাম।ল         ছু (ATTA CHET                   Ea.\nmE কবি অসীমইদাচানের পল গান সমুহ সংকলিত TE কে গড? নু বররন দর\noe                               .\nz Thm দামের মাঝি         3, mH\nশ এর wwe A           % নান্বে জননী TH                Foo\n৫ wR 'ভাসমানী' চবিতাটির বাড়ি cme wed in ৭২০ ফোন pg\nLRU GR]                 3 wien\na ETE            AEs                 Tawa\n[A 2 72 আলী ARNG: |\n» ১৯০৪ FIER ১৩ SAVE সিলেট (জেলাং Fes Tole                 F\n* 2১৯% সালের ১১ ফেব্রুয়ারি CTT মৃত্যুবরণ TTA                        3\nনর             র্‌         AN\n|                              FA সাহিতো শুবদাস পাত\n 4 fem                 som __ _\nTHES CTT ORD কারু are SAN av [GT _-\n+ AWE 7 3303 WR STIS ভয় | দুই পে ras যোট ৬৫টি BT\nসংকলন এই ব্যারচনাটি। _                      ট         _\ni                 som FRE awed         RR) 1.8\n= ee            -\na rer            Awa\nও কাষ্বী Tr ইসলামের AAD) TR বেশি আরবি Bip AT কষে”\nবালক TTY week on sg)\nক a সাদ rea          % দৈলে ToE আলী\nগ wn Gets           < oom ti                 salt\n*       vada ku LB SLE ETE\n\"পেল চর স্য         UME tame canis                poy\nক    + সৈদে নৃ্ধতৰ ডল         TR an ২৪                We ২\nTT কাছিনী'র লেখক কে? 395 wR av জান অন gm Ra SATIRE\nTT Me wR Tn লাস of                                         &\nক Fle wap gy          d                   S$\nMes anan.        ATE RTE               ’\nSEAL SLR ES     য 24435216056       >»  \\\nKR\n&\n&\n",
+  "engineConfidence": 38,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 358,
+      "confidence": 38
+    },
+    {
+      "rotation": 90,
+      "bnChars": 23,
+      "confidence": 35
+    },
+    {
+      "rotation": 270,
+      "bnChars": 43,
+      "confidence": 37
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T12:53:36.347Z"
+}

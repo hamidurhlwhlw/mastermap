@@ -1,0 +1,31 @@
+{
+  "bookId": "mp3",
+  "pdfPage": 485,
+  "text": "mS —\nCE ——\n|   wz 65% www.bdniyog.com\nqe বীতিখাচ 2 == 7\nPRA            ——\nawe | TAF    A | sn BE\nwn      Crm            TH       fo র্যা\nmI —tST    SANS        তথাপি\n[pre | TER        যদ্যাণও       ! IT\nFRET . আগাখাদল্য        RY [wR re\n। hill      | ro          Eng      | প্রাচীন\n!                           -\nAE al, :\n[TT Tm\nপা    \"তত     পত্রু (তুর ত) 1 ও =F 5০৫\n| [পা তক লন:\noh   aE             ame         1 করের\nচস         বি             No       ও মন্দ\n| তার  x       joes YET\nময় rE      ECE. রা BN\n-              rT                            fr en |\n_— , ন[  -  চে   পা পা তা\nwe” an fT Cf —\nFHT [awry                     d\nছ্ 2...\n8 এবং x\nচয়েজ যত ঢায C—\nজে Fa       ঢা\nEms      { mies           Fa        cer          )\nsie যকত Mes       =\n॥ একই শদ্দেব fig eed দুর eT শে      পাকে তং eee\nSET: pemfire       i font            rae\nকি্পলয়/কিসপয়             ria)                   fs পড়া\nofa gt       hor       HN\n৩বাল/ ait            ps pra           ford                       0\nFeta fw               rar ad                      mee                            &\nis ag                 pe                    fa; ox                       $\nry                  was art                     hav                     &\n৷\n&\nকী\n",
+  "engineConfidence": 34,
+  "orientationDecision": "upright",
+  "orientationComparison": [
+    {
+      "rotation": 0,
+      "bnChars": 157,
+      "confidence": 34
+    },
+    {
+      "rotation": 90,
+      "bnChars": 19,
+      "confidence": 32
+    },
+    {
+      "rotation": 270,
+      "bnChars": 19,
+      "confidence": 39
+    }
+  ],
+  "lowYieldPossibleBlankOrDivider": true,
+  "reviewStatus": "ocr-unverified",
+  "questionStructureVerified": false,
+  "examReferencesVerified": false,
+  "renderScale": 2,
+  "method": "tesseract.js 7 ben+eng LSTM, grayscale whole-page render at higher scale, orientation chosen by confident Bengali text yield",
+  "completedAt": "2026-12-09T13:44:55.142Z"
+}
